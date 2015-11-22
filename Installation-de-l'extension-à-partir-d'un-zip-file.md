@@ -1,5 +1,5 @@
 
-Vous pouvez utiliser cette démarche d'installation, si vous avez une bonne raison de ne pas utiliser la version du [dépôt standard Qgis](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/Qgis-Physiocap-Plugin-usage-&-installation).
+Vous pouvez utiliser cette démarche d'installation, si vous avez une bonne raison de ne pas [installer la version du dépôt standard Qgis](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/Qgis-Physiocap-Plugin-usage-&-installation).
 
 **Ouvrir le fichier zip** envoyé par jhemmi.eu ou télécharger depuis gitHub.
 
