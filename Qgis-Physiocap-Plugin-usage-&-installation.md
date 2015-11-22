@@ -6,27 +6,17 @@ Pour mieux connaitre Qgis, vous pouvez consulter [une petite introduction sur le
 ## Installation de l'extension (plugin) 
 
 Depuis la version 1.2.3, l'extension s'installe depuis le dépôt standard de Qgis.
-L'[outils d'installation des extensions](http://docs.qgis.org/2.8/fr/docs/user_manual/plugins/plugins.html) est accessible depuis le menu Extension, sous menu "Gérer les extensions"
+L'[outils d'installation des extensions](http://docs.qgis.org/2.8/fr/docs/user_manual/plugins/plugins.html) est accessible depuis le menu Extension, sous menu "Installer/Gérer les extensions"
 
-comme un extension Ouvrir le fichier zip envoyé par jhemmi.eu ou télécharger depuis gitHub.
+Trouvez dans les extensions non installés, celle de [Physiocap].
 
-Extraire le répertoire contenu dans "Qgis Physiocap Plugin zip" dans $HOME/.qgis2/python/plugins
-* Si vous n'avez jamais installé aucune extension sous Qgis, il faut créer le répertoire "plugins".
-* $HOME est le chemin à vos données utilisateur :   
-
-== sous Windows >= 7, il s'agit du chemin C:\Utilisateur\votre_propre_nom_utilisateur , par exemple pour l’utilisateur "toto" le chemin devient C:\Utilisateur\toto\.qgis2\python\plugins  
-== sous Windows < 7, l'exemple devient C:\Documents and Settings\toto\.qgis2\python\plugins  
-== sous Linux, l'exemple devient /home/toto/.qgis2/python/plugins  
-
-Renommer le nouveau répertoire "QgisPhysiocapPlugin-1.X.X" en "PhysiocapAnalyseur".
+Sélectionnez-là et cliquer sur le bouton Installer (en bas à droite). Dans la fenêtre des extensions installées, vérifiez que la [version](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Plugin%20Physiocap%20Version.png) est bien 1.2.3.
 
 Relancer Qgis. Dans la barre d'outils, l'icone !["Phy"](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/icon.png) permet de lancer Physiocap Analyseur. Dans le menu Extension, le menu Physiocap permet aussi d’accéder à Physiocap Analyseur.
 
-Si vous n'avez jamais installé aucune extension sous Qgis, ouvrir le menu Extension, puis "Installer/Gérer les extensions" (onglet "Toutes") retrouver l'extension Physiocap et la cocher pour la rendre active.
+Si vous n'avez jamais installé aucune extension sous Qgis, ouvrir le menu Extension, puis "Installer/Gérer les extensions" (onglet "Toutes") et vérifiez que vous pointer vers le [dépôt standard de Qgis.](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Ecran%20Parametres%20Extensions.png)
 
 Note : l'extension tourne sous Qgis 2.x. Aucune installation de librairie Python n'est requise. Celles présentent dans Qgis 2.x sont suffisantes (ogr, csv, numpy, mapplotlib, shutil, qgis et pyQT4). 
-
-L'extension n'est pas encore déposé sous le dépôt standard Qgis.
 
 ## Utilisation
 
