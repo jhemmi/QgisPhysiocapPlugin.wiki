@@ -16,3 +16,4 @@ $HOME est le chemin à vos données utilisateur :
 **Relancer Qgis**. Dans la barre d'outils, l'icone "Phy" permet de lancer Physiocap Analyseur. Dans le menu Extension, le menu Physiocap permet aussi d’accéder à Physiocap Analyseur.
 
 Si vous n'avez jamais installé aucune extension sous Qgis, ouvrir le menu Extension, puis "Installer/Gérer les extensions" (onglet "Toutes") **retrouver l'extension Physiocap et la cocher** pour la rendre active.
+Vérifier que c'est la bien la version du Zip File qui est active.
