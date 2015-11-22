@@ -5,7 +5,10 @@ Pour mieux connaitre Qgis, vous pouvez consulter [une petite introduction sur le
 
 ## Installation de l'extension (plugin) 
 
-Ouvrir le fichier zip envoyé par jhemmi.eu ou télécharger depuis gitHub.
+Depuis la version 1.2.3, l'extension s'installe depuis le dépôt standard de Qgis.
+L'[outils d'installation des extensions](http://docs.qgis.org/2.8/fr/docs/user_manual/plugins/plugins.html) est accessible depuis le menu Extension, sous menu "Gérer les extensions"
+
+comme un extension Ouvrir le fichier zip envoyé par jhemmi.eu ou télécharger depuis gitHub.
 
 Extraire le répertoire contenu dans "Qgis Physiocap Plugin zip" dans $HOME/.qgis2/python/plugins
 * Si vous n'avez jamais installé aucune extension sous Qgis, il faut créer le répertoire "plugins".
