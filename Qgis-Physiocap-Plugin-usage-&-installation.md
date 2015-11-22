@@ -8,10 +8,10 @@ Pour mieux connaitre Qgis, vous pouvez consulter [une petite introduction sur le
 Depuis la version 1.2.3, l'extension s'installe depuis le dépôt standard de Qgis.
 L'[outils d'installation des extensions](http://docs.qgis.org/2.8/fr/docs/user_manual/plugins/plugins.html) est accessible depuis le menu Extension, sous menu "Installer/Gérer les extensions"
 
-Trouvez dans les extensions non installés, celle de Physiocap.
+Trouvez dans les extensions non installés, celle de Physiocap. Sélectionnez-là et cliquer sur le bouton Installer (en bas à droite).
 ![Extensions non installées](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Physiocap%20Non%20Installe.png)
 
-Sélectionnez-là et cliquer sur le bouton Installer (en bas à droite). Dans la fenêtre des extensions installées, vérifiez que la version est bien 1.2.3.
+Dans la fenêtre des extensions installées, vérifiez que la version est bien 1.2.3.
 ![version](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Plugin%20Physiocap%20Version.png) est bien 1.2.3.
 
 Relancer Qgis. Dans la barre d'outils, l'icone !["Phy"](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/icon.png) permet de lancer Physiocap Analyseur. Dans le menu Extension, le menu Physiocap permet aussi d’accéder à Physiocap Analyseur.
