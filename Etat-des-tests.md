@@ -1,3 +1,5 @@
+L'extension nécessite une version Qgis >=2.4
+
 Les tests d’août 2015 ont été réalisés par jhemmi.eu sous 
 * Fedora 20 (Heisenbug) & Qgis 2.6.0-Brighton 
 * Windows 7 & Qgis 2.6.1- Brighton (32 bits)
