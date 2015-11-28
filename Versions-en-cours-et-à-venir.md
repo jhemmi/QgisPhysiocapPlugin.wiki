@@ -21,6 +21,8 @@ Pour la **Version 1.2.3**, une couche "moyennes d'une seule parcelle" n'est plus
 Modification de forme pour la livraison du plugins dans le dépot standard Qgis.
 
 Pour la **Version 1.3.0 INTRA **, intégration du calcul Intra parcellaire. 
+- Apparition d'un répertoire "raster" dans l'ardre d'un projet Physiocap
+- Affichage des vignettes Intra Parcellaire dans le panneaux des couches dans un sous groupe vignette
 
 Points mineurs : 
 - La couche Vitesse n'est plus affichée lors du traitement initial.
