@@ -17,7 +17,14 @@ Pour la **Version 1.1.5** (début novembre), voici les évolutions majeures :
 Pour la **Version 1.2.0 puis 1.2.2** (mi novembre), voici l'évolution majeure :
 - Comparaison Inter parcellaire : extractions à partir d'un contour de parcelles des valeurs moyennes : sarment/m2, diamètre et biomasse. On extrait aussi les points de mesures contenus dans chaque parcelle.
 
-Pour la **Version 1.2.3**, une couche moyennes d'une parcelle n'est pas créé. La création de cette couche sera optionnelle à partir de 1.3
+Pour la **Version 1.2.3**, une couche "moyennes d'une seule parcelle" n'est plus affiché.
+Modification de forme pour la livraison du plugins dans le dépot standard Qgis.
+
+Pour la **Version 1.3.0**, intégration du calcul Intra parcellaire.
+Points mineurs : 
+La couche Vitesse n'est plus affichée lors du traitement initial.
+Choix optionnel dans inter de l'affichage des points d'une seule parcelle vignettes
+
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Évolutions prévues pour la **Version 1.5** (fin décembre 2015)
