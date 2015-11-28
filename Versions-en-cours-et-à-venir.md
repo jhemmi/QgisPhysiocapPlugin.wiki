@@ -20,10 +20,10 @@ Pour la **Version 1.2.0 puis 1.2.2** (mi novembre), voici l'évolution majeure :
 Pour la **Version 1.2.3**, une couche "moyennes d'une seule parcelle" n'est plus affiché.
 Modification de forme pour la livraison du plugins dans le dépot standard Qgis.
 
-Pour la **Version 1.3.0**, intégration du calcul Intra parcellaire.
+Pour la **Version 1.3.0**, intégration du calcul Intra parcellaire. 
 Points mineurs : 
-La couche Vitesse n'est plus affichée lors du traitement initial.
-Choix optionnel dans inter de l'affichage des points d'une seule parcelle vignettes
+- La couche Vitesse n'est plus affichée lors du traitement initial.
+-Choix optionnel dans inter de l'affichage des points d'une seule parcelle vignettes
 
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
