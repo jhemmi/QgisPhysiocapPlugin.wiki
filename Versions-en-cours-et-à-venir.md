@@ -20,18 +20,18 @@ Pour la **Version 1.2.0 puis 1.2.2** (mi novembre), voici l'évolution majeure :
 Pour la **Version 1.2.3**, une couche "moyennes d'une seule parcelle" n'est plus affiché.
 Modification de forme pour la livraison du plugins dans le dépot standard Qgis.
 
-Pour la **Version 1.3.0 INTRA **, intégration du calcul Intra parcellaire. 
-- Apparition d'un répertoire "raster" dans l'ardre d'un projet Physiocap
+Pour la **Version 1.3.0 INTRA**, intégration du calcul Intra parcellaire par interpolation. 
+- Apparition d'un répertoire "raster" dans l'arbre d'un projet Physiocap
 - Affichage des vignettes Intra Parcellaire dans le panneaux des couches dans un sous groupe vignette
+- Affichage des Isolignes pour chaque parcelle
 
 Points mineurs : 
-- La couche Vitesse n'est plus affichée lors du traitement initial.
-- Choix optionnel dans inter de l'affichage des points d'une seule parcelle vignettes
+- La couche Vitesse n'est plus affichée par défaut.
+- Choix optionnel des l'affichage pour les différents shapes et information détaillées à la parcelle
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Évolutions prévues pour la **Version 1.5** (fin décembre 2015)
+Évolutions prévues pour la **Version 1.5** (janvier 2016)
 * Composeur de compte rendu pour l'inter et l'intra parcellaire.
-* Carte de zones intra parcellaire. Il s'agit d’intégrer dans le plugin le processing Physiocap développé par le CIVC.
 
 Évolutions non planifiées
 * Liste paramétrable de cépage et des modes de conduites
