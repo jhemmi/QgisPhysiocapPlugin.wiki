@@ -1,6 +1,8 @@
-Le plugin nécessite une version 2.4 de Qgis au minimum.
-La méthode des tests mais tout d'abord les plateformes de tests : 
+La méthode des tests mais tout d'abord les plateformes de tests (machines et version dans Qgis).
+
 Toutes les installations Qgis sont réalisés en natif. 
+
+Le plugin nécessite une version 2.4 de Qgis au minimum.
 Une version installée par OSGeo 2.12 a été testée, mais n'est pas décrite dans les plateformes de tests courantes.
 
 *Liste des systèmes d'exploitation de tests du projet
@@ -30,9 +32,12 @@ Vous voulez proposer une machine de test (un Mac serait Super !) : merci d'envoy
 
 
 Jeux de test du code 
+
 make test lève les problèmes de codages et ouvre les chemin OK et close.
 Todo : environnement pour faire un Inter et Intra automatiquement
 
 Jeux de test sous Qgis 
-Ils sont libres et non formalisées.
-Mais un jeu noté dans ce fichier signifie un passage par les onglets Paramètres, Parcelle Inter et Intra
+
+Ils sont libres et non formalisées. Un jeu noté dans ce fichier signifie un passage par les onglets Paramètres, Parcelle Inter et Intra avec vos propres données. 
+
+Le nombre de points bruts et interpolés dans Intra serait une bonne notation à l'avenir.
