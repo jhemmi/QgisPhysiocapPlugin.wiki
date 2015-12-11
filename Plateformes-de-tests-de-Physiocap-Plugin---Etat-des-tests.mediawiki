@@ -33,11 +33,11 @@ Vous voulez proposer une machine de test (un Mac serait Super !) : merci d'envoy
 
 Jeux de test du code 
 
-make test lève les problèmes de codages et ouvre les chemin OK et close.
-Todo : environnement pour faire un Inter et Intra automatiquement
+"make test" lève les problèmes de codages. Il lance les boutons OK et close sur le jeu de données intégré dans le plugin.
+Todo : environnement pour faire un Inter et Intra automatiquement.
 
 Jeux de test sous Qgis 
 
-Ils sont libres et non formalisées. Un jeu noté dans ce fichier signifie un passage par les onglets Paramètres, Parcelle Inter et Intra avec vos propres données. 
+Ils ne sont pas formalisées. Un jeu noté dans ce fichier signifie un passage par les onglets Paramètres, Parcelle Inter et Intra avec vos propres données. 
 
-Le nombre de points bruts et interpolés dans Intra serait une bonne notation à l'avenir.
+Le nombre de points bruts et interpolés dans Intra sera noter à partir de 1.3.1.
