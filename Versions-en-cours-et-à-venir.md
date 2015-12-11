@@ -17,19 +17,23 @@ Pour la **Version 1.1.5** (début novembre), voici les évolutions majeures :
 Pour la **Version 1.2.0 puis 1.2.2** (mi novembre), voici l'évolution majeure :
 - Comparaison Inter parcellaire : extractions à partir d'un contour de parcelles des valeurs moyennes : sarment/m2, diamètre et biomasse. On extrait aussi les points de mesures contenus dans chaque parcelle.
 
-Pour la **Version 1.2.3**, une couche "moyennes d'une seule parcelle" n'est plus affiché.
-Modification de forme pour la livraison du plugins dans le dépot standard Qgis.
+Pour la **Version 1.2.3 Inter**, une couche "moyennes d'une seule parcelle" n'est plus affiché.
+Modification de forme pour la livraison du plugins dans le dépôt standard Qgis.
 
-Pour la **Version 1.3.0 INTRA**, intégration du calcul Intra parcellaire par interpolation. 
+Pour la **Version 1.3.0 Intra**, intégration du calcul Intra parcellaire par interpolation. 
 - Apparition d'un répertoire "raster" dans l'arbre d'un projet Physiocap
-- Affichage des vignettes Intra Parcellaire dans le panneaux des couches dans un sous groupe vignette
-- Affichage des Isolignes pour chaque parcelle
+- Création d'un sous groupe pour les entité Intra parcellaire - Attribut (DIAM, SARM, BIOM)
+- Affichage des vignettes Intra Parcellaire et de Isolignes pour chaque parcelle 
+- Apparition de l'onglet Affichage pour le choix des entités affichées dans le panneau des couches. Dans 
+cet onglet, le nom des thématiques de chaque couche apparaît.
 
 Points mineurs : 
-- La couche Vitesse n'est plus affichée par défaut.
-- Choix optionnel des l'affichage pour les différents shapes et information détaillées à la parcelle
+- la couche Vitesse n'est plus affichée que si elle est demandé dans Affichage.
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Évolutions prévues pour la **Version 1.3.1** (fin décembre 2015)
+* Dans l'onglet Affichage, possibilité de choisir le répertoire des thématiques du plugin. Ainsi, chaque utilisateur pourra affiner et conserver leurs thématiques modèles
+
 Évolutions prévues pour la **Version 1.5** (janvier 2016)
 * Composeur de compte rendu pour l'inter et l'intra parcellaire.
 
