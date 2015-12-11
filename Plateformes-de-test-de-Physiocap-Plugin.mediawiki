@@ -29,9 +29,10 @@ Une version installée par OSGeo 2.12 a été testée, mais n'est pas décrite d
 Vous voulez proposer une machine de test (un Mac serait Super !) : merci d'envoyer vos versions à  jean@jhemmi.eu
 
 
-Jeux de test du code
+Jeux de test du code 
 make test lève les problèmes de codages et ouvre les chemin OK et close.
 Todo : environnement pour faire un Inter et Intra automatiquement
 
-Jeux de test sous Qgis sont libres et non formalisées.
+Jeux de test sous Qgis 
+Ils sont libres et non formalisées.
 Mais un jeu noté dans ce fichier signifie un passage par les onglets Paramètres, Parcelle Inter et Intra
