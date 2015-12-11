@@ -1,1 +1,1 @@
-jhemmi.eu & CIVC - Décembre 2015 - V1.2.3 Inter et V1.3.OBeta - Voir la [licence ](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/LICENSE)
+jhemmi.eu & CIVC - Décembre 2015 - V1.2.3 Inter et V1.3.0Beta - Voir la [licence ](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/LICENSE)
