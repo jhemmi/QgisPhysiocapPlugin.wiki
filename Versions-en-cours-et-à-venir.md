@@ -20,6 +20,7 @@ Pour la **Version 1.2.0 puis 1.2.2** (mi novembre), voici l'évolution majeure :
 Pour la **Version 1.2.3 Inter**, une couche "moyennes d'une seule parcelle" n'est plus affiché.
 Modification de forme pour la livraison du plugins dans le dépôt standard Qgis.
 
+----------------------------------------------------------------------------------
 Pour la **Version 1.3.0 Intra**, intégration du calcul Intra parcellaire par interpolation. 
 - Apparition d'un répertoire "raster" dans l'arbre d'un projet Physiocap
 - Création d'un sous groupe pour les entités Intra parcellaires - Attribut (DIAM, SARM, BIOM)
