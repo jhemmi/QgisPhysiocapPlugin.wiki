@@ -29,8 +29,8 @@ interpolation.
 - Affichage des vignettes Intra Parcellaire et de Isolignes pour chaque parcelle 
 - Apparition de l'onglet Affichage pour le choix des entités affichées dans le 
 panneau des couches. 
-- Dans l'onglet Affichage, possibilité de choisir le répertoire des thématiques 
-du plugin. Ainsi, chaque utilisateur pourra affiner et conserver ses propres thématiques. 
+- Dans l'onglet Affichage, possibilité de choisir le répertoire des thématiques du 
+plugin. Ainsi, chaque utilisateur pourra affiner et conserver ses propres thématiques. 
 
 Points mineurs : 
 - la couche Vitesse n'est plus affichée que si elle est demandé dans Affichage.
