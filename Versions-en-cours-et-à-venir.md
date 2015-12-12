@@ -22,19 +22,19 @@ Modification de forme pour la livraison du plugins dans le dépôt standard Qgis
 
 Pour la **Version 1.3.0 Intra**, intégration du calcul Intra parcellaire par interpolation. 
 - Apparition d'un répertoire "raster" dans l'arbre d'un projet Physiocap
-- Création d'un sous groupe pour les entité Intra parcellaire - Attribut (DIAM, SARM, BIOM)
+- Création d'un sous groupe pour les entités Intra parcellaires - Attribut (DIAM, SARM, BIOM)
 - Affichage des vignettes Intra Parcellaire et de Isolignes pour chaque parcelle 
-- Apparition de l'onglet Affichage pour le choix des entités affichées dans le panneau des couches. Dans 
-cet onglet, le nom des thématiques de chaque couche apparaît.
+- Apparition de l'onglet Affichage pour le choix des entités affichées dans le panneau des couches. 
+- Dans l'onglet Affichage, possibilité de choisir le répertoire des thématiques du plugin. Ainsi, chaque utilisateur pourra affiner et conserver ses propres thématiques. 
 
 Points mineurs : 
 - la couche Vitesse n'est plus affichée que si elle est demandé dans Affichage.
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Évolutions prévues pour la **Version 1.3.1** (fin décembre 2015)
-* Dans l'onglet Affichage, possibilité de choisir le répertoire des thématiques du plugin. Ainsi, chaque utilisateur pourra affiner et conserver leurs thématiques modèles
+Évolutions prévues pour la **Version 1.3.1** (début janvier 2016)
+* Aucune 
 
-Évolutions prévues pour la **Version 1.5** (janvier 2016)
+Évolutions prévues pour la **Version 1.4** (fin janvier 2016)
 * Composeur de compte rendu pour l'inter et l'intra parcellaire.
 
 Évolutions non planifiées
