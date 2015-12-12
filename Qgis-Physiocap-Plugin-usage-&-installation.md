@@ -1,5 +1,5 @@
 Qgis Physiocap Extension installation & utilisation (version 1.2.3).
-La documentation 1.3.0 Intra sera  disponible dans la semaine de noël 2015.
+La documentation 1.3.0 Intra sera  disponible dans la semaine de Noël 2015.
 
 Voici la documentation de l'extension Physiocap pour Qgis qui permet de traiter les données brutes du capteur Physiocap et de visualiser les résultats filtrés sous Qgis. A partir de la version 1.2.2, activation du calcul des moyennes inter parcellaire à partir de votre contour de parcelles.
 Pour mieux connaitre Qgis, vous pouvez consulter [une petite introduction sur les SIG](http://docs.qgis.org/testing/en/docs/gentle_gis_introduction/index.html) ou [le Manuel Utilisateur de Qgis.](http://docs.qgis.org/2.8/fr/docs/user_manual/)
