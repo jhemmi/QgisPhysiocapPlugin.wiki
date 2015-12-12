@@ -20,17 +20,18 @@ Pour la **Version 1.2.0 puis 1.2.2** (mi novembre), voici l'évolution majeure :
 Pour la **Version 1.2.3 Inter**, une couche "moyennes d'une seule parcelle" n'est plus affiché.
 Modification de forme pour la livraison du plugins dans le dépôt standard Qgis.
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Pour la **Version 1.3.0 Intra**, intégration du calcul Intra parcellaire par interpolation. 
 - Apparition d'un répertoire "raster" dans l'arbre d'un projet Physiocap
 - Création d'un sous groupe pour les entités Intra parcellaires - Attribut (DIAM, SARM, BIOM)
 - Affichage des vignettes Intra Parcellaire et de Isolignes pour chaque parcelle 
 - Apparition de l'onglet Affichage pour le choix des entités affichées dans le panneau des couches. 
-- Dans l'onglet Affichage, possibilité de choisir le répertoire des thématiques du plugin. Ainsi, chaque utilisateur pourra affiner et conserver ses propres thématiques. 
+- Dans l'onglet Affichage, possibilité de choisir le répertoire des thématiques du plugin. 
+Ainsi, chaque utilisateur pourra affiner et conserver ses propres thématiques. 
 
 Points mineurs : 
 - la couche Vitesse n'est plus affichée que si elle est demandé dans Affichage.
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 ----------------------------------------------------------------------------------
 Évolutions prévues pour la **Version 1.3.1** (début janvier 2016)
