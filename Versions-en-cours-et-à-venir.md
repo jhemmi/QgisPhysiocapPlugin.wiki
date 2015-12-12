@@ -30,6 +30,7 @@ Pour la **Version 1.3.0 Intra**, intégration du calcul Intra parcellaire par in
 
 Points mineurs : 
 - la couche Vitesse n'est plus affichée que si elle est demandé dans Affichage.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 ----------------------------------------------------------------------------------
 Évolutions prévues pour la **Version 1.3.1** (début janvier 2016)
