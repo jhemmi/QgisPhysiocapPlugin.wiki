@@ -29,7 +29,7 @@ Une version installée par OSGeo 2.12 a été testée, mais n'est pas décrite d
     >> 1.3.0q Intra Gdal                      6577 / 4810         15/21/2015
 * Ubuntu  14.04.3 LTS (Trusty) - 64 bits    
     2.8.1 (Wien)          2.10.3      2.2.0   1.11.2    -         jhemmi.eu      
-    >> 1.3.0 (Intra Gdal)     
+    >> 1.3.0q Intra Gdal                       663 / 446          15/12/2015     
 
 Vous voulez proposer une machine de test (un Mac serait Super !) : merci d'envoyer vos versions à  jean@jhemmi.eu
 
