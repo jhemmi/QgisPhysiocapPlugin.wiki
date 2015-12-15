@@ -35,7 +35,7 @@ plugin. Ainsi, chaque utilisateur pourra affiner et conserver ses propres théma
 Points mineurs : 
 - la couche Vitesse n'est plus affichée que si elle est demandé dans Affichage.
 
-Cette version est testé avec deux plateforme Windows et trois plateforme Linux ([voir détails](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/Plateformes-de-tests-de-Physiocap-Plugin---Etat-des-tests))
+Cette version est testée sur deux plateforme Windows et trois plateformes Linux.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 ----------------------------------------------------------------------------------
