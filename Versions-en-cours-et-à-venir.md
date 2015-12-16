@@ -40,10 +40,10 @@ Cette version est testée sur deux plateforme Windows et trois plateformes Linux
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 ----------------------------------------------------------------------------------
-Évolutions prévues pour la **Version 1.3.2** (début janvier 2016)
+Évolutions prévues pour la **Version 1.3.2** (janvier 2016)
 * Aucune 
 
-Évolutions prévues pour la **Version 1.4** (fin janvier 2016)
+Évolutions prévues pour la **Version 1.4** (Février 2016)
 * Composeur de compte rendu pour l'inter et l'intra parcellaire.
 
 Évolutions non planifiées
