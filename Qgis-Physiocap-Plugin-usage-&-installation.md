@@ -1,18 +1,20 @@
-Qgis Physiocap Extension installation & utilisation (version 1.2.3).
-La documentation 1.3.0 Intra sera  disponible dans la semaine de Noël 2015.
+Qgis Physiocap Extension installation & utilisation (version 1.3.1).
+Les copies d'écran 1.3.1 seront intégrées dans la semaine de Noël 2015.
 
 Voici la documentation de l'extension Physiocap pour Qgis qui permet de traiter les données brutes du capteur Physiocap et de visualiser les résultats filtrés sous Qgis. A partir de la version 1.2.2, activation du calcul des moyennes inter parcellaire à partir de votre contour de parcelles.
 Pour mieux connaitre Qgis, vous pouvez consulter [une petite introduction sur les SIG](http://docs.qgis.org/testing/en/docs/gentle_gis_introduction/index.html) ou [le Manuel Utilisateur de Qgis.](http://docs.qgis.org/2.8/fr/docs/user_manual/)
 
 ## Installation de l'extension (plugin) 
 
-Depuis la version 1.2.3, l'extension s'installe depuis le dépôt standard de Qgis (version >= 2.4).
+Depuis la version 1.3.1, l'extension s'installe depuis le dépôt standard de Qgis (version >= 2.4).
 L'[outils d'installation des extensions](http://docs.qgis.org/2.8/fr/docs/user_manual/plugins/plugins.html) est accessible depuis le menu Extension, sous menu "Installer/Gérer les extensions"
+
+Réalisez une mise à jour si la version 1.2.1 était déjà installée.
 
 Trouvez dans les extensions non installés, celle de Physiocap. Sélectionnez-là et cliquez sur le bouton Installer (en bas à droite).
 ![Extensions non installées](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Physiocap%20Non%20Installe.png)
 
-Dans la fenêtre des extensions installées, vérifiez que la version est bien 1.2.3.
+Dans la fenêtre des extensions installées, vérifiez que la version est bien 1.3.1
 ![version](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Plugin%20Physiocap%20Version.png) 
 
 Dans la barre d'outils, l'icone !["Phy"](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/icon.png) permet de lancer Physiocap Analyseur. Dans le menu Extension, le menu Physiocap permet aussi d’accéder à Physiocap Analyseur.
@@ -25,10 +27,13 @@ Note : l'extension tourne sous Qgis 2.x. Aucune installation de librairie Python
 ## Utilisation
 
 ### Vos repères et outils
+-------------------------------------------------------------------
 A tout moment vous pouvez accéder aux boutons : 
 * "Aide" pour retrouver les liens vers la documentation de l'extension Physiocap.
 * "Fermer" pour quitter l'extension 
 * "Ok" pour lancer une itération de calculs dans un nouveau projet Physiocap.
+---------------------------------------------------------------------------------
+
 
 Dans la log Qgis, deux onglets (Physiocap Information - visible au tiers haut dans la copie d'écran de l'onglet Paramètres et Physiocap Erreurs) permettent de suivre le déroulement du traitement et d'éventuelles erreurs).
 *la Log Qgis peut être visualisée en appuyant sur l'icone ! à bas à droite ou par le menu Vues => Panneaux => Journal des messages. 
