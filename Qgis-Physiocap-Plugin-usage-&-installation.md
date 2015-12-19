@@ -27,12 +27,12 @@ Note : l'extension tourne sous Qgis 2.x. Aucune installation de librairie Python
 ## Utilisation
 
 ### Vos repères et outils
--------------------------------------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 A tout moment vous pouvez accéder aux boutons : 
 * "Aide" pour retrouver les liens vers la documentation de l'extension Physiocap.
 * "Fermer" pour quitter l'extension 
-* "Ok" pour lancer une itération de calculs dans un nouveau projet Physiocap.
----------------------------------------------------------------------------------
+* "OK" pour lancer une itération de calculs dans un nouveau projet Physiocap.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 Dans la log Qgis, deux onglets (Physiocap Information - visible au tiers haut dans la copie d'écran de l'onglet Paramètres et Physiocap Erreurs) permettent de suivre le déroulement du traitement et d'éventuelles erreurs).
