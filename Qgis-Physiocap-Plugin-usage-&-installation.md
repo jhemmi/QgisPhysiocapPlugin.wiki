@@ -129,3 +129,4 @@ Le "projet Qgis" n'est pas sauvé, mais vous pouvez le faire vous même (à vous
 
 ##  Vos retours et votre contribution
 L'extension Physiocap pour Qgis est open source. Il est important de faire vos retours de tests ou proposition d'améliorations directement [sur les issues sur GitHub](https://github.com/jhemmi/QgisPhysiocapPlugin/issues). N'oubliez pas de [contribuer](https://plus.payname.fr/jhemmi?type=9xwqt) si l'extension vous est utile. Vous pourrez ainsi apparaître dans l'onglet "A propos".
+Enfin vous pouvez "liker" [l'extension Physiocap dans Qgis.](http://plugins.qgis.org/plugins/PhysiocapAnalyseur/)
