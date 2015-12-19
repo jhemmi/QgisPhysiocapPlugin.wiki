@@ -113,11 +113,12 @@ Vous pouvez aussi reprendre les min et max proposés pour "centrer" vos isoligne
 
 L'analyse Intra parcellaire doit être utilisé par quelqu'un d'averti sur les risques d'interpoler des données. L'analyse agronomique qui en résultera doit être pratiquée par une agronome ou un technicien averti.
 
-### Onglet Parcelles
-Cet onglet vous permet de choisir les affichages de couches en fin des traitements. Il est organisé pour les 3  cas suivants :
+### Onglet Affichages
+Cet onglet vous permet de choisir les couches à afficher en fin des traitements. Il est organisé pour les 3 cas suivants :
 * calculs initiaux et filtrage 
 * résultats Inter parcellaire
 * images Intra parcellaire
+
 ![Onglet Affichage]
 
 A droite de chaque affichage, vous trouvez le nom de thématique utilisé par l'extension Physiocap.
