@@ -5,7 +5,7 @@ Toutes les installations Qgis sont réalisés en natif.
 Le plugin nécessite une version 2.4 de Qgis au minimum.
 Une version installée par OSGeo 2.12 a été testée, mais n'est pas décrite dans les plateformes de tests courantes.
 
-La version 1.3.0 testée est "identique" à 1.3.1 (qui ne contient que des améliorations de forme par rapport à 1.3.0
+La version 1.3.0 testée est "identique" à 1.3.1 (qui ne contient que des améliorations de forme par rapport à 1.3.0)
 
 *Liste des systèmes d'exploitation de tests du projet
     QGIS                  Processing  SAGA    GDAL      Postgres  Compilation    
@@ -31,7 +31,7 @@ La version 1.3.0 testée est "identique" à 1.3.1 (qui ne contient que des amél
     >> 1.3.0q Intra Gdal                      6577 / 4810         15/21/2015
 * Ubuntu  14.04.3 LTS (Trusty) - 64 bits    
     2.8.1 (Wien)          2.10.3      2.2.0   1.11.2    -         jhemmi.eu      
-    >> 1.3.0q Intra Gdal                       663 / 446          15/12/2015     
+    >> 1.3.1 Dépot Qgis - Intra Gdal           663 / 446          19/12/2015     
 
 Vous voulez proposer une machine de test (un Mac serait Super !) : merci d'envoyer vos versions à  jean@jhemmi.eu
 
