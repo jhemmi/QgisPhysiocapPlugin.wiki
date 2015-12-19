@@ -72,10 +72,7 @@ A la racine, vous trouvez le fichier de synthèse du traitement : nom-projet-phy
 
 **Dans panneaux de couches de Qgis, les shapefiles créés sont dans un groupe qui porte le nom du projet Physiocap**. L'organisation est semblable à celle des fichiers.
 
-Trois thématiques sont ouvertes dans Qgis et sont mises en forme avec les styles qui se trouvent dans $HOME/.qgis2/python/plugins/physiocap_analyseur/modeleQgis
-* "Vitesse.qml" pour le shapefile non filtré nom-projet-physiocap_0_L93.shp qui se nomme VITESSE (copie d'écran de l'onglet Synthèse)
-* "Sarment 4 Jenks.qml" pour le shapefile filtré nom-projet-physiocap_L93.shp qui se nomme SARMENT 
-* "Diametre 6 Jenks.qml" pour le shapefile filtré nom-projet-physiocap_L93.shp qui se nomme DIAMETRE (copie d'écran de l'onglet Histogramme)
+Trois thématiques sont ouvertes dans Qgis et sont mises en forme avec les styles qui se trouvent dans $HOME/.qgis2/python/plugins/physiocap_analyseur/modeleQgis. Le détails des thématiques utilisées est décrit dans l'onglet Affichage.
 
 ### Onglet Synthèse
 Dans l'onglet Synthèse, vous pouvez consulter le "résultat" du dernier traitement effectué.
@@ -87,7 +84,7 @@ Dans l'onglet Histogrammes, vous devez demander la création des histogrammes av
 ![Onglet Histogrammes](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%201.2%20Histogrammes.png)
 
 ### Onglet Parcelles
-Dans l'onglet Parcelles, vous devez rafraîchir la liste avant de demander le calcul des moyennes inter parcellaire ou Intra Parcellaire à partir d'un contour des parcelles qui vous intéressent. 
+Dans l'onglet Parcelles, vous devez rafraîchir la liste avant de demander le calcul des moyennes inter parcellaire ou Intra Parcellaire à partir d'un contour des parcelles qui vous intéressent et d'un jeu de mesures à comparer.
 ***Le shapefile de Contour doit être ouvert dans Qgis - Menu Couche => Ajouter un vecteur et donnez le nom de votre shapefile de contour***. Choisissez un contour avec la même projection que celle demandée lors des traitements initiaux.
 Vous pouvez efficacement, vous appuyer sur le couche Vitesse pour dessiner vos contours. Une photo aérienne (accessible par l'extension "OpenLayers Plugin") est le meilleur support pour être précis au rang.
 
@@ -116,11 +113,16 @@ Vous pouvez aussi reprendre les min et max proposés pour "centrer" vos isoligne
 
 L'analyse Intra parcellaire doit être utilisé par quelqu'un d'averti sur les risques d'interpoler des données. L'analyse agronomique qui en résultera doit être pratiquée par une agronome ou un technicien averti.
 
+### Onglet Parcelles
+Cet onglet vous permet de choisir les affichages de couches en fin des traitements. Il est organisé pour les 3  cas suivants :
+* calculs initiaux et filtrage 
+* résultats Inter parcellaire
+* images Intra parcellaire
 ![Onglet Affichage]
-Cet onglet vous permet de choisir les affichages en fin de traitements. Il est organisé pour les sorties :
-* des calculs initiaux et filtrage 
-* des résultats Inter parcellaire
-* des résultats Intra parcellaire
+
+A droite de chaque affichage, vous trouvez le nom de thématique utilisé par l'extension Physiocap.
+
+En bas de l'onglet, vous pouvez choisir de prendre la main sur ces thématiques. Vous n'utilisez alors pas les thématiques de l'extension, mais leurs copies dans votre propre répertoire. Vous pourrez ainsi les affiner et les utilisez par la suite.
 
 Le "projet Qgis" n'est pas sauvé, mais vous pouvez le faire vous même (à vous de gérer la conservation des répertoires de calcul et des shapefile utilisés).
 
