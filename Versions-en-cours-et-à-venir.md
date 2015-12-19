@@ -1,4 +1,4 @@
-La dernière version est décrite dans l'encadré gris en bas du document.
+La dernière version est décrite dans l'encadré gris en bas du document. Elle est déposé dans le dépôt Qgis.
  
 La **Version 1.0** est la version initiale : testé et distribuable. Elle permet de sauvegarder les paramètres utilisateurs. La gestion des cas erreurs est précise.
 
