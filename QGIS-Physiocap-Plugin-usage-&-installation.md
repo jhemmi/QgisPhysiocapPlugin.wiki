@@ -109,8 +109,9 @@ Dans l'onglet Parcelles de l'extension Physiocap, le bouton Intra est devenu acc
 Dans l'onglet Parcelles et seulement après le calcul de "Moyenne Inter Parcellaire", la zone Intra parcellaire devient accessible. 
 **L'analyse Intra parcellaire doit être utilisé par quelqu'un d'averti sur les risques d'interpoler des données. L'analyse agronomique qui en résultera doit être pratiquée par une agronome ou un technicien averti.**
 
-Il vous reste à choisir le champ à interpoler. Dans un premier temps interpolez les données de diamètre : 
-Pour le rayon des mesures que vous voulez interpoler. Plus vos captures sont proches (tous les rangs) et plus ce rayon pourra être réduit pour avoir une interpolation proche du réel. A l'inverse si vous êtes passés tout les 4 rangs, ouvrez le rayon d'interpolation à 20 m pour lisser l'information.
+Il vous reste à choisir le champ à interpoler. Dans cet exemple, vous interpolez les données de diamètre.
+ 
+Pour le rayon des mesures que vous voulez interpoler : plus vos captures sont proches (tous les rangs) et plus ce rayon pourra être réduit pour avoir une interpolation proche du réel. A l'inverse si vous êtes passés tout les 4 rangs, ouvrez le rayon d'interpolation à 20 m pour lisser l'information.
  
 La taille du pixel règle le grain de l'image interpolée. 1 mètre en Lambert 93 est l'optimum.
 
@@ -120,17 +121,18 @@ _Vous pouvez préciser les min et max proposés pour "centrer" vos isolignes sur
 
 ![Onglet Parcelle après Intra Diamètre](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%20%201.3.1%20Intra%20Parcelles.png)
 
-Pour voir les différences intra parcellaire, vous pouvez ouvrir les propriétés de raster et "charger" les min et max de cette image. L'affichage deviendra optimal pour comprendre les différences dans cette parcelle.
+Pour voir les différences Intra parcellaire, vous pouvez ouvrir les "Propriétés" du raster (bouton droit sur l'entités dans le Panneau des Couches). "Charger" les min et max de cette image (bouton en bas à droite de la copie d'écran). Choisissez "Discret" dans le choix "interpolation des couleurs" (en haut à gauche). Conservez le mode "Intervalles égaux" et 4 ou 5 classes (en haut à droite). Rafraîchir l'affichage par le bouton "Classer" puis "Appliquer". L'affichage deviendra optimal pour comprendre les différences dans cette parcelle.
 
 ![Proprité raster](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%20%201.3.1%20Rafraichir%20Thematiques.png)
 
-_Pour comparer plusieurs intra parcellaire entre eux, utilisez la même démarche pour un intra global de l'ensemble de vos parcelles et appliquez cette nouvelle propriété aux raster de chaque parcelle._ 
+_Pour comparer plusieurs intra parcellaire entre elles, utilisez la même démarche pour un intra global de l'ensemble de vos parcelles et appliquez cette nouvelle propriété aux raster de chaque parcelle._ 
 
-Réitérez votre interpolation pour les sarment ou la biomasse 
+Réitérez votre interpolation pour les sarments ou la biomasse (choisir le champ à interpoler).
+Dans le panneaux des couches affichez l'ensemble de vos calcul Intra Parcelaire regroupé par thèmes.
 
 ![Pour les sarments](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%20%201.3.1%20Intra%20Parcelles%20Sarments.png)
 
-Dans chaque cas les isolignes sont calculés
+Dans chaque cas les isolignes sont calculées. Ces shapefiles sont dans le groupe PROJET_CHAMP_INTRA.
 
 ### Onglet Affichages
 Cet onglet vous permet de choisir les couches à afficher en fin des traitements. Il est organisé pour les 3 cas suivants :
@@ -138,11 +140,13 @@ Cet onglet vous permet de choisir les couches à afficher en fin des traitements
 * résultats Inter parcellaire
 * images Intra parcellaire
 
+Vos choix seront activés lors du prochain calcul.
+
 ![Onglet Affichage](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%20%201.3.1%20Choix%20Affichage.png)
 
 A droite de chaque affichage, vous trouvez le nom de thématique utilisé par l'extension Physiocap.
 
-En bas de l'onglet, vous pouvez choisir de prendre la main sur ces thématiques. Vous n'utilisez alors pas les thématiques de l'extension, mais leurs copies dans votre propre répertoire. Vous pourrez ainsi les affiner et les utilisez par la suite.
+_En bas de l'onglet, vous pouvez choisir de prendre la main sur ces thématiques. Vous n'utilisez alors pas les thématiques de l'extension, mais leurs copies dans votre propre répertoire. Vous pourrez ainsi les affiner et les utilisez par la suite._
 
 Le "projet QGIS" n'est pas sauvé, mais vous pouvez le faire vous même (à vous de gérer la conservation des répertoires de calcul et des shapefile utilisés).
 
