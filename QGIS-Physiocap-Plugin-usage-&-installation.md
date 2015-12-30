@@ -69,6 +69,8 @@ A la racine, vous trouvez le fichier de synthèse du traitement : nom-projet-phy
 - "fichier_textes" contient deux cvs "nom-projet-physiocap_OUT.cvs" données filtrées et moyennées et "nom-projet-physiocap_OUT0.cvs" données sans filtre (les vitesses nulles sont conservées). Les autres cvs sont utiles pour le calcul des histogrammes ("nbsarm*" et "diam*" tous les nombres de sarments et les diamètres bruts et filtrés). "Erreur.cvs" contient la trace des erreurs que vous pouvez aussi retrouver dans la log Physiocap Erreur.
 - "histogrammes" contient les fichiers image des histogrammes des sarments, des diamètres bruts et des diamètres filtrés.
 - "shapefile" contient les deux fichiers shapefiles résultants du filtrage des données brutes (avec ou sans 0).
+Ce répertoire contient un sous répertoire INTER_PARCELLAIRE qui contient les shapefile de moyennes et de points de chaque parcelle.
+- depuis 1.3.1, un répertoire "IntraParcelles" contient les rasters et le shapefile d'isoligne de chaque parcelle.
 
 **Dans panneaux de couches de QGIS, les shapefiles créés sont dans un groupe qui porte le nom du projet Physiocap**. L'organisation est semblable à celle des fichiers.
 
