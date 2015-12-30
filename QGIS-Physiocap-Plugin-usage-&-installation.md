@@ -79,7 +79,7 @@ Trois thématiques sont ouvertes dans QGIS et sont mises en forme avec les style
 ### Onglet Synthèse
 Dans l'onglet Synthèse, vous pouvez consulter le "résultat" du dernier traitement effectué.
 ![Onglet Synthèse](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%201.2%20Synthese.png)
-La synthèse commence par une liste des MIDs pris en compte. Cette liste peut vous permettre d'identifier des doublons car pour chaque MID, il est présenté date et heure de début et fin de capture, moyenne de vitesse et sarment. Lorsque ces informations sont identiques, il s'agit de MID en doublons.
+La synthèse commence par une liste des MIDs pris en compte. Cette liste peut vous permettre d'identifier des doublons car pourhttps://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%20%201.3.1%20Choix%20Affichage.png chaque MID, il est présenté date et heure de début et fin de capture, moyenne de vitesse et sarment. Lorsque ces informations sont identiques, il s'agit de MID en doublons.
 
 ### Onglet Histogrammes
 Dans l'onglet Histogrammes, vous devez demander la création des histogrammes avant de lancer le traitement. Les derniers histogrammes sont affichés.
@@ -121,7 +121,7 @@ Cet onglet vous permet de choisir les couches à afficher en fin des traitements
 * résultats Inter parcellaire
 * images Intra parcellaire
 
-![Onglet Affichage]
+![Onglet Affichage](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%20%201.3.1%20Choix%20Affichage.png)
 
 A droite de chaque affichage, vous trouvez le nom de thématique utilisé par l'extension Physiocap.
 
