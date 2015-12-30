@@ -1,12 +1,12 @@
-Qgis Physiocap Extension installation & utilisation (version 1.3.1).
+QGIS Physiocap Extension installation & utilisation (version 1.3.1).
 Les copies d'écrans 1.3.1 seront intégrées dans la semaine de Noël 2015.
 
-Voici la documentation de l'extension Physiocap pour Qgis qui permet de traiter les données brutes du [capteur Physiocap](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/C'est-quoi-Physiocap-%3F) et de visualiser les résultats filtrés sous Qgis. A partir de la version 1.2.2, activation du calcul des moyennes inter parcellaire à partir de votre contour de parcelles.
-Pour mieux connaitre Qgis, vous pouvez consulter [une petite introduction sur les SIG](http://docs.qgis.org/testing/en/docs/gentle_gis_introduction/index.html) ou [le Manuel Utilisateur de Qgis.](http://docs.qgis.org/2.8/fr/docs/user_manual/)
+Voici la documentation de l'extension Physiocap pour QGIS qui permet de traiter les données brutes du [capteur Physiocap](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/C'est-quoi-Physiocap-%3F) et de visualiser les résultats filtrés sous QGIS. A partir de la version 1.2.2, activation du calcul des moyennes inter parcellaire à partir de votre contour de parcelles.
+Pour mieux connaitre QGIS, vous pouvez consulter [une petite introduction sur les SIG](http://docs.qgis.org/testing/en/docs/gentle_gis_introduction/index.html) ou [le Manuel Utilisateur de QGIS.](http://docs.qgis.org/2.8/fr/docs/user_manual/)
 
 ## Installation de l'extension (plugin) 
 
-Depuis la version 1.3.1, l'extension s'installe depuis le dépôt standard de Qgis (version >= 2.4).
+Depuis la version 1.3.1, l'extension s'installe depuis le dépôt standard de QGIS (version >= 2.4).
 L'[outils d'installation des extensions](http://docs.qgis.org/2.8/fr/docs/user_manual/plugins/plugins.html) est accessible depuis le menu Extension, sous menu "Installer/Gérer les extensions"
 
 _Réalisez simplement une mise à jour si la version 1.2.1 est déjà installée._
@@ -19,12 +19,12 @@ Dans la fenêtre des extensions installées, vérifiez que la version est bien 1
 
 Dans la barre d'outils, l'icone !["Phy"](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/icon.png) permet de lancer Physiocap Analyseur. Dans le menu Extension, le menu Physiocap permet aussi d’accéder à Physiocap Analyseur.
 
-Si vous n'avez jamais installé aucune extension sous Qgis, ouvrir le menu Extension, puis "Installer/Gérer les extensions" (onglet "Paramètres") et vérifiez que vous pointer vers le dépôt standard de Qgis.
-![dépôt standard de Qgis.](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Ecran%20Parametres%20Extensions.png)
+Si vous n'avez jamais installé aucune extension sous QGIS, ouvrir le menu Extension, puis "Installer/Gérer les extensions" (onglet "Paramètres") et vérifiez que vous pointer vers le dépôt standard de QGIS.
+![dépôt standard de QGIS.](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Ecran%20Parametres%20Extensions.png)
 
-Avec 1.3.1, il est nécessaire d'installer le plugin Processing (qui est installé par défaut avec Qgis). Si vous avez un menu "Traitement", Processing est installé. Sinon installer ou cocher le plugin Processing (même démarche que pour le plugin Physiocap).
+Avec 1.3.1, il est nécessaire d'installer le plugin Processing (qui est installé par défaut avec QGIS). Si vous avez un menu "Traitement", Processing est installé. Sinon installez ou cochez le plugin Processing (même démarche que pour le plugin Physiocap).
  
-Note : l'extension tourne sous Qgis > 2.4. Aucune installation de librairie Python n'est requise. Celles présentent dans Qgis 2 sont suffisantes (ogr, csv, numpy, mapplotlib, shutil, qgis, saga et pyQT4). 
+Note : l'extension tourne sous QGIS > 2.4. Aucune installation de librairie Python n'est requise. Celles présentent dans QGIS 2 sont suffisantes (ogr, csv, numpy, mapplotlib, shutil, qgis, saga et pyQT4). 
 
 ## Utilisation
 
@@ -37,9 +37,9 @@ A tout moment vous pouvez accéder aux boutons :
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-Dans la log Qgis, deux onglets (Physiocap Information - visible au tiers haut dans la copie d'écran de l'onglet Paramètres et Physiocap Erreurs) permettent de suivre le déroulement du traitement et d'éventuelles erreurs). La Log Qgis peut être visualisée en appuyant sur l'icone ! à bas à droite ou par le menu Vues => Panneaux => Journal des messages. 
+Dans la log QGIS, deux onglets (Physiocap Information - visible au tiers haut dans la copie d'écran de l'onglet Paramètres et Physiocap Erreurs) permettent de suivre le déroulement du traitement et d'éventuelles erreurs). La Log QGIS peut être visualisée en appuyant sur l'icone ! à bas à droite ou par le menu Vues => Panneaux => Journal des messages. 
 
-Pour activer Physiocap Analyseur,ouvrir Qgis & activer l'icone Physiocap (en haut à gauche sur la copie d'écran de l'onglet Paramètres). Vous pouvez aussi utiliser le menu Extension et le sous menu Physiocap. Dans le dialogue Physiocap, vous pouvez accéder aux onglets Paramètres, Synthèse, Histogrammes, Inter, A propos.
+Pour activer Physiocap Analyseur,ouvrir QGIS & activer l'icone Physiocap (en haut à gauche sur la copie d'écran de l'onglet Paramètres). Vous pouvez aussi utiliser le menu Extension et le sous menu Physiocap. Dans le dialogue Physiocap, vous pouvez accéder aux onglets Paramètres, Synthèse, Histogrammes, Inter, A propos.
 
 ### Onglet Paramètres
 ![Onglet Paramètres](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%201.2%20Parametres.png)
@@ -47,7 +47,7 @@ Pour activer Physiocap Analyseur,ouvrir Qgis & activer l'icone Physiocap (en hau
 Dans l'onglet Paramètres (visible à droite dans la copie d'écran ci dessus), vous pouvez préciser vos paramètres  pour les calculs : 
 - Le Répertoire des données brutes (MIDs bruts issus du capteur).
 - En option, vous pouvez choisir de chercher les MIDs dans les sous répertoires.
-- Le nom de votre projet Physiocap qui sert de répertoire de base pour le stockage des résultats, de préfixe pour les fichiers générées et pour nommer le groupe dans le panneau de couches Qgis. ***Un nom concis et un préfixe "PHY_" est conseillé***.
+- Le nom de votre projet Physiocap qui sert de répertoire de base pour le stockage des résultats, de préfixe pour les fichiers générées et pour nommer le groupe dans le panneau de couches QGIS. ***Un nom concis et un préfixe "PHY_" est conseillé***.
 - Choisir votre projection en L93 ou en GPS. Tous les shapefiles générés sont nommés en finissant par "_PROJECTION.shp" (par exemple _L93.shp).
 - Les cartes de points et polygones sont générées au format shapefile uniquement.
 - Les filtres permettant de nettoyer les données brutes.
@@ -70,9 +70,9 @@ A la racine, vous trouvez le fichier de synthèse du traitement : nom-projet-phy
 - "histogrammes" contient les fichiers image des histogrammes des sarments, des diamètres bruts et des diamètres filtrés.
 - "shapefile" contient les deux fichiers shapefiles résultants du filtrage des données brutes (avec ou sans 0).
 
-**Dans panneaux de couches de Qgis, les shapefiles créés sont dans un groupe qui porte le nom du projet Physiocap**. L'organisation est semblable à celle des fichiers.
+**Dans panneaux de couches de QGIS, les shapefiles créés sont dans un groupe qui porte le nom du projet Physiocap**. L'organisation est semblable à celle des fichiers.
 
-Trois thématiques sont ouvertes dans Qgis et sont mises en forme avec les styles qui se trouvent dans $HOME/.qgis2/python/plugins/physiocap_analyseur/modeleQgis. Le détails des thématiques utilisées est décrit dans l'onglet Affichage.
+Trois thématiques sont ouvertes dans QGIS et sont mises en forme avec les styles qui se trouvent dans $HOME/.qgis2/python/plugins/physiocap_analyseur/modeleQgis. Le détails des thématiques utilisées est décrit dans l'onglet Affichage.
 
 ### Onglet Synthèse
 Dans l'onglet Synthèse, vous pouvez consulter le "résultat" du dernier traitement effectué.
@@ -85,18 +85,18 @@ Dans l'onglet Histogrammes, vous devez demander la création des histogrammes av
 
 ### Onglet Parcelles
 Dans l'onglet Parcelles, vous devez rafraîchir la liste avant de demander le calcul des moyennes inter parcellaire ou Intra Parcellaire à partir d'un contour des parcelles qui vous intéressent et d'un jeu de mesures à comparer.
-***Le shapefile de Contour doit être ouvert dans Qgis - Menu Couche => Ajouter un vecteur et donnez le nom de votre shapefile de contour***. Choisissez un contour avec la même projection que celle demandée lors des traitements initiaux.
+***Le shapefile de Contour doit être ouvert dans QGIS - Menu Couche => Ajouter un vecteur et donnez le nom de votre shapefile de contour***. Choisissez un contour avec la même projection que celle demandée lors des traitements initiaux.
 Vous pouvez efficacement, vous appuyer sur le couche Vitesse pour dessiner vos contours. Une photo aérienne (accessible par l'extension "OpenLayers Plugin") est le meilleur support pour être précis au rang.
 
 ![Onglet Parcelles avant](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%201.2%20Choix%20Contour.png)
 
-Le bouton "Rafraîchir la liste des vecteurs" permet de lister les polygones de contours disponibles dans votre projet Qgis mais aussi le jeu de mesures à comparer (shapefiles de points) qui serviront de  base au calcul des moyennes. Le jeu de données de point est identifié par le nom du projet Physiocap.
+Le bouton "Rafraîchir la liste des vecteurs" permet de lister les polygones de contours disponibles dans votre projet QGIS mais aussi le jeu de mesures à comparer (shapefiles de points) qui serviront de  base au calcul des moyennes. Le jeu de données de point est identifié par le nom du projet Physiocap.
 
 Le champ de la moyenne Inter parcellaire est le champ de votre contour qui désigne le mieux vos données et que vous désirerez voir avec vos moyennes. Il sera affichable dans vos thématiques ou compte rendu dans l'attribut NOM_PHY.
 
 Après le choix du contour et du jeu de mesures, vous lancez le traitement par le bouton "Moyenne Inter Parcellaire". 
 ![Onglet Parcelle près pour Inter](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%201.2%20Inter%20Parcellaire.png)
-Dans panneaux de couches de Qgis :  
+Dans panneaux de couches de QGIS :  
 * dans le groupe du projet Physiocap, il est ajouté un shapefile des points de mesures incluses chaque parcelle. 
 * en haut du panneaux de couche, un shapefile PROJET_PHYSIOCAP_MOYENNE_INTER_nom_contour permet de visualiser les moyennes spécifiques de chaque parcelle.
 
@@ -106,7 +106,7 @@ Il vous reste à choisir le champ à interpoler.
 
 Pour le rayon des mesures que vous voulez interpoler. Plus vos captures sont proches (tout les rang) et plus ce rayon pourra être réduit pour avoir une interpolation proche du réel. A l'inverse si vous êtes passés tout les 4 rangs, ouvrez le rayon d'interpolation à 20 m pour lisser l'information.
  
-La taille du pixel règle le grain de l'image interpolée. 1 mètre en lambert 93 est l'optimum.
+La taille du pixel règle le grain de l'image interpolée. 1 mètre en Lambert 93 est l'optimum.
 
 Le paramétrage des isolignes tient compte des min et max de vos données. Choisissez un nombre d'isolignes (4 ou 5 est le bon compromis). L'extension calcule la distance entre les interlignes.
 Vous pouvez aussi reprendre les min et max proposés pour "centrer" vos isolignes sur votre cœur de données.
@@ -125,8 +125,8 @@ A droite de chaque affichage, vous trouvez le nom de thématique utilisé par l'
 
 En bas de l'onglet, vous pouvez choisir de prendre la main sur ces thématiques. Vous n'utilisez alors pas les thématiques de l'extension, mais leurs copies dans votre propre répertoire. Vous pourrez ainsi les affiner et les utilisez par la suite.
 
-Le "projet Qgis" n'est pas sauvé, mais vous pouvez le faire vous même (à vous de gérer la conservation des répertoires de calcul et des shapefile utilisés).
+Le "projet QGIS" n'est pas sauvé, mais vous pouvez le faire vous même (à vous de gérer la conservation des répertoires de calcul et des shapefile utilisés).
 
 ##  Vos retours et votre contribution
-L'extension Physiocap pour Qgis est open source. Il est important de faire vos retours de tests ou proposition d'améliorations directement [sur les issues sur GitHub](https://github.com/jhemmi/QgisPhysiocapPlugin/issues). N'oubliez pas de [contribuer](https://plus.payname.fr/jhemmi?type=9xwqt) si l'extension vous est utile. Vous pourrez ainsi apparaître dans l'onglet "A propos".
-Enfin vous pouvez "liker" [l'extension Physiocap dans Qgis.](http://plugins.qgis.org/plugins/PhysiocapAnalyseur/)
+L'extension Physiocap pour QGIS est open source. Il est important de faire vos retours de tests ou proposition d'améliorations directement [sur les issues sur GitHub](https://github.com/jhemmi/QgisPhysiocapPlugin/issues). N'oubliez pas de [contribuer](https://plus.payname.fr/jhemmi?type=9xwqt) si l'extension vous est utile. Vous pourrez ainsi apparaître dans l'onglet "A propos".
+Enfin vous pouvez "liker" [l'extension Physiocap dans QGIS.](http://plugins.qgis.org/plugins/PhysiocapAnalyseur/)
