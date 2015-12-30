@@ -9,7 +9,7 @@ Pour mieux connaitre Qgis, vous pouvez consulter [une petite introduction sur le
 Depuis la version 1.3.1, l'extension s'installe depuis le dépôt standard de Qgis (version >= 2.4).
 L'[outils d'installation des extensions](http://docs.qgis.org/2.8/fr/docs/user_manual/plugins/plugins.html) est accessible depuis le menu Extension, sous menu "Installer/Gérer les extensions"
 
-**Réalisez simplement une mise à jour si la version 1.2.1 est déjà installée.**
+_Réalisez simplement une mise à jour si la version 1.2.1 est déjà installée._
 
 Trouvez dans les extensions non installés, celle de Physiocap. Sélectionnez-là et cliquez sur le bouton Installer (en bas à droite).
 ![Extensions non installées](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Physiocap%20Non%20Installe.png)
