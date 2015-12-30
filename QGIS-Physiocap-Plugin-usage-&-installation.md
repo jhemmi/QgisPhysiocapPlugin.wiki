@@ -91,14 +91,14 @@ Dans l'onglet Parcelles, vous devez rafraîchir la liste avant de demander le ca
 Vous pouvez efficacement, vous appuyer sur le couche Vitesse pour dessiner vos contours. Une photo aérienne (accessible par l'extension "OpenLayers Plugin") est le meilleur support pour être précis au rang.
 
 ![Onglet Parcelles avant](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%20%201.3.1%20Inter%20Parcelles.png)
-![Onglet Parcelles avant](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%201.2%20Choix%20Contour.png)
 
 Le bouton "Rafraîchir la liste des vecteurs" permet de lister les polygones de contours disponibles dans votre projet QGIS mais aussi le jeu de mesures à comparer (shapefiles de points) qui serviront de  base au calcul des moyennes. Le jeu de données de point est identifié par le nom du projet Physiocap.
 
 Le champ de la moyenne Inter parcellaire est le champ de votre contour qui désigne le mieux vos données et que vous désirerez voir avec vos moyennes. Il sera affichable dans vos thématiques ou compte rendu dans l'attribut NOM_PHY.
 
 Après le choix du contour et du jeu de mesures, vous lancez le traitement par le bouton "Moyenne Inter Parcellaire". 
-![Onglet Parcelle près pour Inter](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%201.2%20Inter%20Parcellaire.png)
+
+![Onglet Parcelle près pour Inter](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%20%201.3.1%20Rafraichir%20Parcelles.png)
 Dans panneaux de couches de QGIS :  
 * dans le groupe du projet Physiocap, il est ajouté un shapefile des points de mesures incluses chaque parcelle. 
 * en haut du panneaux de couche, un shapefile PROJET_PHYSIOCAP_MOYENNE_INTER_nom_contour permet de visualiser les moyennes spécifiques de chaque parcelle.
