@@ -103,6 +103,8 @@ Dans panneaux de couches de QGIS :
 * dans le groupe du projet Physiocap, il est ajouté un shapefile des points de mesures incluses chaque parcelle. 
 * en haut du panneaux de couche, un shapefile PROJET_PHYSIOCAP_MOYENNE_INTER_nom_contour permet de visualiser les moyennes spécifiques de chaque parcelle.
 
+Dans l'onglet Parcelles de l'extension Physiocap, le bouton Intra est devenu accessible.
+
 ### Onglet Parcelles (partie Intra)
 Dans l'onglet Parcelles et seulement après le calcul de "Moyenne Inter Parcellaire", la zone Intra parcellaire devient accessible. 
 **L'analyse Intra parcellaire doit être utilisé par quelqu'un d'averti sur les risques d'interpoler des données. L'analyse agronomique qui en résultera doit être pratiquée par une agronome ou un technicien averti.**
@@ -112,11 +114,23 @@ Pour le rayon des mesures que vous voulez interpoler. Plus vos captures sont pro
  
 La taille du pixel règle le grain de l'image interpolée. 1 mètre en Lambert 93 est l'optimum.
 
-Le paramétrage des isolignes tient compte des min et max de vos données. Choisissez un nombre d'isolignes (4 ou 5 est le bon compromis). L'extension calcule la distance entre les interlignes.
-Vous pouvez aussi reprendre les min et max proposés pour "centrer" vos isolignes sur votre cœur de données.
+Le paramétrage des isolignes tient compte des min et max de vos données. Choisissez un nombre d'isolignes (4 ou 5 est le bon compromis). L'extension calcule la distance optimale entre les interlignes.
+
+_Vous pouvez préciser les min et max proposés pour "centrer" vos isolignes sur votre cœur de données._
 
 ![Onglet Parcelle après Intra Diamètre](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%20%201.3.1%20Intra%20Parcelles.png)
 
+Pour voir les différences intra parcellaire, vous pouvez ouvrir les propriétés de raster et "charger" les min et max de cette image. L'affichage deviendra optimal pour comprendre les différences dans cette parcelle.
+
+![Proprité raster](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%20%201.3.1%20Rafraichir%20Thematiques.png)
+
+_Pour comparer plusieurs intra parcellaire entre eux, utilisez la même démarche pour un intra global de l'ensemble de vos parcelles et appliquez cette nouvelle propriété aux raster de chaque parcelle._ 
+
+Réitérez votre interpolation pour les sarment ou la biomasse 
+
+![Pour les sarments](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%20%201.3.1%20Intra%20Parcelles%20Sarments.png)
+
+Dans chaque cas les isolignes sont calculés
 
 ### Onglet Affichages
 Cet onglet vous permet de choisir les couches à afficher en fin des traitements. Il est organisé pour les 3 cas suivants :
