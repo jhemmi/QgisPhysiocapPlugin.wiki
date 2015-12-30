@@ -85,7 +85,7 @@ La synthèse commence par une liste des MIDs pris en compte. Cette liste peut vo
 Dans l'onglet Histogrammes, vous devez demander la création des histogrammes avant de lancer le traitement. Les derniers histogrammes sont affichés.
 ![Onglet Histogrammes](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%201.2%20Histogrammes.png)
 
-### Onglet Parcelles
+### Onglet Parcelles (partie Inter)
 Dans l'onglet Parcelles, vous devez rafraîchir la liste avant de demander le calcul des moyennes inter parcellaire ou Intra Parcellaire à partir d'un contour des parcelles qui vous intéressent et d'un jeu de mesures à comparer.
 ***Le shapefile de Contour doit être ouvert dans QGIS - Menu Couche => Ajouter un vecteur et donnez le nom de votre shapefile de contour***. Choisissez un contour avec la même projection que celle demandée lors des traitements initiaux.
 Vous pouvez efficacement, vous appuyer sur le couche Vitesse pour dessiner vos contours. Une photo aérienne (accessible par l'extension "OpenLayers Plugin") est le meilleur support pour être précis au rang.
@@ -103,18 +103,20 @@ Dans panneaux de couches de QGIS :
 * dans le groupe du projet Physiocap, il est ajouté un shapefile des points de mesures incluses chaque parcelle. 
 * en haut du panneaux de couche, un shapefile PROJET_PHYSIOCAP_MOYENNE_INTER_nom_contour permet de visualiser les moyennes spécifiques de chaque parcelle.
 
-Après le calcul de "Moyenne Inter Parcellaire", la zone Intra parcellaire devient accessible. 
-![Onglet Parcelle près pour Intra]
-Il vous reste à choisir le champ à interpoler.
+### Onglet Parcelles (partie Intra)
+Dans l'onglet Parcelles et seulement après le calcul de "Moyenne Inter Parcellaire", la zone Intra parcellaire devient accessible. 
+**L'analyse Intra parcellaire doit être utilisé par quelqu'un d'averti sur les risques d'interpoler des données. L'analyse agronomique qui en résultera doit être pratiquée par une agronome ou un technicien averti.**
 
-Pour le rayon des mesures que vous voulez interpoler. Plus vos captures sont proches (tout les rang) et plus ce rayon pourra être réduit pour avoir une interpolation proche du réel. A l'inverse si vous êtes passés tout les 4 rangs, ouvrez le rayon d'interpolation à 20 m pour lisser l'information.
+Il vous reste à choisir le champ à interpoler. Dans un premier temps interpolez les données de diamètre : 
+Pour le rayon des mesures que vous voulez interpoler. Plus vos captures sont proches (tous les rangs) et plus ce rayon pourra être réduit pour avoir une interpolation proche du réel. A l'inverse si vous êtes passés tout les 4 rangs, ouvrez le rayon d'interpolation à 20 m pour lisser l'information.
  
 La taille du pixel règle le grain de l'image interpolée. 1 mètre en Lambert 93 est l'optimum.
 
 Le paramétrage des isolignes tient compte des min et max de vos données. Choisissez un nombre d'isolignes (4 ou 5 est le bon compromis). L'extension calcule la distance entre les interlignes.
 Vous pouvez aussi reprendre les min et max proposés pour "centrer" vos isolignes sur votre cœur de données.
 
-L'analyse Intra parcellaire doit être utilisé par quelqu'un d'averti sur les risques d'interpoler des données. L'analyse agronomique qui en résultera doit être pratiquée par une agronome ou un technicien averti.
+![Onglet Parcelle après Intra Diamètre](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%20%201.3.1%20Intra%20Parcelles.png)
+
 
 ### Onglet Affichages
 Cet onglet vous permet de choisir les couches à afficher en fin des traitements. Il est organisé pour les 3 cas suivants :
