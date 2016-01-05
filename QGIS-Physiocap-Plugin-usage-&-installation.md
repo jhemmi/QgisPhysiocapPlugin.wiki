@@ -4,8 +4,7 @@ Les copies d'écrans 1.3.1 sont intégrées.
 Voici la documentation de l'extension Physiocap pour QGIS qui permet de traiter les données brutes du [capteur Physiocap](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/C'est-quoi-Physiocap-%3F) et de visualiser les résultats filtrés sous QGIS. A partir de la version 1.2.2, activation du calcul des moyennes inter parcellaire à partir de votre contour de parcelles.
 Pour mieux connaitre QGIS, vous pouvez consulter [une petite introduction sur les SIG](http://docs.qgis.org/testing/en/docs/gentle_gis_introduction/index.html) ou [le Manuel Utilisateur de QGIS.](http://docs.qgis.org/2.8/fr/docs/user_manual/)
 
-_Préambule : si vous manquez de données de test, un petit jeu fictif est disponible dans ~/.qgis2/python/plugin/data  
-mais n'hésitez pas à acheter un capteur._
+_Préambule : si vous manquez de données de test, un petit jeu fictif est disponible dans ~/.qgis2/python/plugin/data (mais n'hésitez pas à acheter un capteur)._
 
 ## Installation de l'extension (plugin) 
 
