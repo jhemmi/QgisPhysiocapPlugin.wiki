@@ -5,7 +5,8 @@ Physiocap est un capteur laser qui géolocalise des mesures de diamètre des sar
 
 Le concept a été défini par le CIVC et industrialisé par Ereca qui s'appuie sur son boitier Tiny.
 Physiocap est breveté en 2013 par le CIVC.
-jhemmi.eu (dont l'objectif est de Valoriser vos données) a pour axe stratégique la diffusion de cette technologie afin que tous accèdent librement au traitement de ses données géographiques.
+
+Dans l'objectif est de "Valoriser vos données", jhemmi.eu a pour axe stratégique la diffusion de cette technologie afin que tous accèdent librement au traitement de ses données géographiques. L'utilisation de QGIS autant que l'extension Physiocap fait partie du projet que le CIVC a publié sous licence Common Creative 
 
 ### Quelques détails sur le capteur
 Le capteur laser est embarqué sur un portique. Il se compose de deux cellules (émettrice et réceptrice) qui traitent le rayon laser et réalise une mesure du diamètre des sarments. Il s'agit de mesures directes de la fréquence et du diamètre des sarments : indicateurs fidèles de l'expression végétative et de la vigueur de la vigne.
