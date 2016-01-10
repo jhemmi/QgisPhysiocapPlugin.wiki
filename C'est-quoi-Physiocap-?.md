@@ -16,7 +16,7 @@ Le capteur est embarqué sur m'importe quel engin agricole. La mesure est rapide
 Les mesures annuelles permettront de valider l'adéquation du conseil et l’évolution de votre vignoble vers votre projet.
 
 ### Quelques détails sur le capteur
-Le capteur laser est embarqué sur un portique. Il se compose de deux cellules (émettrice et réceptrice) qui traitent le rayon laser et réalise une mesure du diamètre des sarments. Il s'agit de mesures directes de la fréquence et du diamètre des sarments : indicateurs fidèles de l'expression végétative et de la vigueur de la vigne.
+Le capteur laser est embarqué sur un portique. Il se compose de deux cellules (émettrice et réceptrice) qui traitent le rayon laser et réalise la mesure du diamètre des sarments. Il s'agit de mesures directes, indicateurs fidèles de l'expression végétative et de la vigueur de la vigne.
 Chaque seconde, un GPS capture la position de chaque lot de mesures.
 Les différents fichiers bruts (MID de 15 minutes de capture) sont récupérés sur une clé USB.
 
@@ -27,11 +27,11 @@ Le capteur a été industrialisé par Ereca et s'appuie sur son robuste boitier 
 ### Quelques détails sur l'extension Physiocap dans sa version 1.3.1
 L'extension Physiocap est dédié au métier "Agronomie de la vigne".
 
-Elle permet de faire l'analyse des données brutes sous Qgis. Les paramètres précisent les seuils du filtre de données. Les résultats de chaque itération de calcul sont présentés sous forme de shapefiles thématisées. Une synthèse et des histogrammes permettent de valider la traitement des données brutes.
+Elle permet de faire l'analyse des données brutes sous QGIS. Les paramètres précisent les seuils du filtre de données. Les résultats de chaque itération de calcul sont présentés sous forme de shapefiles thématisées. Une synthèse et des histogrammes permettent de valider la traitement des données brutes.
 
-A partir de votre contour de parcelles de vigne, des **moyennes inter parcellaires** sont calculées et présentées sous Qgis. Ces extractions de moyennes et de points à la parcelle permettent comprendre les grandes différences entre parcelles.
+A partir de votre contour de parcelles de vigne, des **moyennes inter parcellaires** sont calculées et présentées sous QGIS. Ces extractions de moyennes et de points à la parcelle permettent comprendre les grandes différences entre parcelles.
 Une interpolation des points de chaque parcelle dans une image **intra parcellaire** permet de détailler les différences à l'intérieur de la parcelle.
-Ces différents résultats (Inter ou Intra) permettent de de réaliser une interprétation agronomique. En réponse à la problématique envisagée, nous conseillons l'appui d'un agronome ou d'un technicien vigne averti.
+Ces différents résultats (Inter ou Intra) permettent de de réaliser une interprétation agronomique. En réponse à la problématique envisagée, nous conseillons l'appui d'un agronome ou d'un technicien vigne averti pour utiliser les résultat de Physiocap.
 
 Le [manuel d'utilisation](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/QGIS-Physiocap-Plugin-usage-&-installation) détaille par l'exemple et des copies d'écran la simplicité d'utilisation.
 
