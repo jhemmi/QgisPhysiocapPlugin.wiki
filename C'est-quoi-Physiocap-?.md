@@ -4,14 +4,14 @@ Physiocap est un capteur laser qui géolocalise des mesures de diamètres et du 
 Le concept a été défini par le CIVC et publié sous licence Common Creative CC-BY-NC-SA. 
 Physiocap est breveté en 2013 par le CIVC.
 
-**L'extension (plugin) Physiocap pour Qgis n'intéresse que le métier "Agronomie de la vigne". Pas contre, sa diffusion en temps que logiciel libre autorise à tous l'accés à ce savoir.**
+**L'extension (plugin) Physiocap pour QGIS n'intéresse que le métier "Agronomie de la vigne". Sa diffusion en temps que logiciel libre autorise à tous l’accès à ce savoir.**
 
-Dans l'objectif de "Valoriser vos données", jhemmi.eu a pour axe stratégique la diffusion de cette technologie afin que tous accèdent librement au traitement de ses données géographiques. L'utilisation de QGIS autant que de l'extension Physiocap fait partie du projet que le CIVC a initié.
+Dans l'objectif de "Valoriser vos données", jhemmi.eu a pour axe stratégique la diffusion de cette technologie mais aussi de l'ensemble de l'offre QGIS, afin que tous accèdent librement au traitement de ses données géographiques. 
 
 ### Les atouts de la mesure Physiocap
-Le capteur est embarqué sur m'importe quel engin agricole. La mesure est rapide, fidèle car directe est la plus précise aujourd'hui pour évaluer l'équilibre des vos vignes.
+Le capteur est embarqué sur m'importe quel engin agricole. La mesure est rapide, fidèle car directe. C'est la plus précise aujourd'hui pour évaluer l'équilibre des vos vignes.
 
-**Première mesure de la physiologie de la vigne, Physiocap par sa proximité et sa précision optique est répetable. La mesure est compréhensible par n'importe quel acteur au vignoble.** 
+**Première mesure de la physiologie de la vigne, Physiocap par sa proximité et sa précision optique est répétable. La mesure est compréhensible par n'importe quel acteur au vignoble.** 
 
 Les mesures annuelles permettront de valider l'adéquation du conseil et l'évolutioin de votre vignoble vers votre projet.
 
