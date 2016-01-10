@@ -9,11 +9,11 @@ Physiocap est breveté en 2013 par le CIVC.
 Dans l'objectif de "Valoriser vos données", jhemmi.eu a pour axe stratégique la diffusion de cette technologie mais aussi de l'ensemble de l'offre QGIS, afin que tous accèdent librement au traitement de ses données géographiques. 
 
 ### Les atouts de la mesure Physiocap
-Le capteur est embarqué sur m'importe quel engin agricole. La mesure est rapide, fidèle car directe. C'est la plus précise aujourd'hui pour évaluer l'équilibre des vos vignes.
+Le capteur est embarqué sur m'importe quel engin agricole. La mesure est rapide. L'optique confère une forte exactitude. Le grand nombre assure la fidélité. Mais les deux atouts maîtres sont que la mesure est directe et compréhensible par tous. 
 
-**Première mesure de la physiologie de la vigne, Physiocap par sa proximité et sa précision optique est répétable. La mesure est compréhensible par n'importe quel acteur au vignoble.** 
+**Première mesure de la physiologie de la vigne, Physiocap est la mesure la plus précise aujourd'hui pour évaluer l'équilibre des vos vignes. Elle compréhensible par n'importe quel acteur au vignoble.** 
 
-Les mesures annuelles permettront de valider l'adéquation du conseil et l'évolutioin de votre vignoble vers votre projet.
+Les mesures annuelles permettront de valider l'adéquation du conseil et l’évolution de votre vignoble vers votre projet.
 
 ### Quelques détails sur le capteur
 Le capteur laser est embarqué sur un portique. Il se compose de deux cellules (émettrice et réceptrice) qui traitent le rayon laser et réalise une mesure du diamètre des sarments. Il s'agit de mesures directes de la fréquence et du diamètre des sarments : indicateurs fidèles de l'expression végétative et de la vigueur de la vigne.
@@ -31,7 +31,7 @@ Elle permet de faire l'analyse des données brutes sous Qgis. Les paramètres pr
 
 A partir de votre contour de parcelles de vigne, des **moyennes inter parcellaires** sont calculées et présentées sous Qgis. Ces extractions de moyennes et de points à la parcelle permettent comprendre les grandes différences entre parcelles.
 Une interpolation des points de chaque parcelle dans une image **intra parcellaire** permet de détailler les différences à l'intérieur de la parcelle.
-Ces différents résultats (inter ou intra) permettent de de réaliser une interprétation agronomique. Selon la problématique envisagée, nous conseillons l'appui d'un agronome ou d'un technicien vigne averti.
+Ces différents résultats (Inter ou Intra) permettent de de réaliser une interprétation agronomique. En réponse à la problématique envisagée, nous conseillons l'appui d'un agronome ou d'un technicien vigne averti.
 
 Le [manuel d'utilisation](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/QGIS-Physiocap-Plugin-usage-&-installation) détaille par l'exemple et des copies d'écran la simplicité d'utilisation.
 
