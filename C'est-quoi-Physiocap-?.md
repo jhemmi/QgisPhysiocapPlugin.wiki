@@ -1,5 +1,5 @@
 ### L'essentiel
-Physiocap est un capteur laser qui géolocalise des mesures de diamètre des sarments d'une vigne. Ces mesures permettent de comparer des potentiels parcellaires entre eux, mais aussi de cartographier la vigueur et l'expression végétative de la vigne. Les actions impactées par ces analyses concernent la taille de la vigne, la fertilisation, les conduites sous le rang ou inter rang et votre affectation parcellaire. 
+Physiocap est un capteur laser qui géolocalise des mesures de diamètres des sarments d'une vigne. Ces mesures permettent de comparer des potentiels parcellaires entre eux, mais aussi de cartographier la vigueur et l'expression végétative de la vigne. Les actions impactées par ces analyses concernent la taille de la vigne, la fertilisation, les conduites sous le rang ou inter rang et votre affectation parcellaire. 
 
 Le concept a été défini par le CIVC et publié sous licence Common Creative CC-BY-NC-SA. 
 Physiocap est breveté en 2013 par le CIVC.
