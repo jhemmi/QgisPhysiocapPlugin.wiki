@@ -41,7 +41,8 @@ Cette version est testée sur deux plateforme Windows et trois plateformes Linux
 
 ----------------------------------------------------------------------------------
 Évolutions prévues pour la **Version 1.3.2** (janvier 2016)
-* Aucune 
+* Corrections bug mineurs (issue [29](https://github.com/jhemmi/QgisPhysiocapPlugin/issues/29) )
+* Précision dans la doc des mesures Physiocap
 
 Évolutions prévues pour la **Version 1.4** (Février 2016)
 * Composeur de compte rendu pour l'inter et l'intra parcellaire.
