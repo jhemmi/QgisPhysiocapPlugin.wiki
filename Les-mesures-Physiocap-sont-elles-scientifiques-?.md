@@ -1,11 +1,13 @@
 Petite discussion et précisions sur les mesures Physiocap.
 
+De fait les mesures directes de Physiocap sont du rigueur peu connu dans le monde de la viticuture de précision. 
 Le CIVC a défini trois entités qui décrivent les mesures Physiocap : nombre de sarments, diamètre et biomasse.
 Ces noms et entités sont-ils entièrement rigoureux et scientifiques ?
+Quelles sont les unités de ces mesures ? Comment se nomment-t-elles dans les attributs accessibles par l'extension Physiocap. 
 
-* Nombre de sarments au m nommé "NBSARM" est une terminologie rigoureusement juste puisque le capteur comptabilise ses mesures et le logiciel Physiocap les divise par une vitesse d'avancement. C'est le nombre de sarments vu au mètre par le capteur. 
-* Section moyenne nommée "DIAM" est une mesure optique de la section qui peut être considéré comme juste, l'outil propose à l'utilisateur de filtrer les sections aberrantes. Formellement, il s'agit d'une mesure de section et non d'un diamètre. Il a été jugé plus clair de parler de diamètre car l'approximation est faible (la majorité des sarments mesurés sont verticaux ou presque), mais surtout le terme DIAMETRE est excessivement clair pour tous les utilisateurs.
-Avec les informations d'écartements, le nombre de sarments est exprimé par m2 (division par interrang) ou en nombre de sarments par cep (multiplication par l'intercep). LA rigueur est tout a fait correcte. Espérons que les mesures d'écartements le soient.
+* Nombre de sarments au m nommé "NBSARM" est une terminologie rigoureusement juste puisque le capteur comptabilise ses mesures et le logiciel Physiocap les divise par une vitesse d'avancement. C'est le nombre de sarments vu au mètre par le capteur.
+Avec les informations d'écartements, le nombre de sarments devient "NBSARMM2", exprimé nombre de sarments par m2 (division par l'interrang) ou en nombre de sarments par cep "NBSARCEP" (multiplication par l'intercep). La rigueur est tout a fait correcte. Espérons que les mesures d'écartements le soient autant.
+* Section moyenne nommée "DIAM" est une mesure optique de la section qui peut être considéré comme juste, l'outil propose à l'utilisateur de filtrer les sections aberrantes. Formellement, il s'agit d'une mesure de section et non d'un diamètre. Il a été jugé plus clair de parler de diamètre car l'approximation est faible (la majorité des sarments mesurés sont verticaux ou presque), mais surtout le terme diamètre est excessivement clair pour tous les utilisateurs. C'est le métrique le plus discutable mais le plus clair !
 * Biomasse est une entité qui demande une vraie discussion. Tout d'abord précisons que la biomasse est un terme généraliste qui n'est ni parfaitement défini ni parfaitement mesuré  
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
