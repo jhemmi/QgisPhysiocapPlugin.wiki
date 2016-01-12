@@ -32,9 +32,10 @@ Avec l'indication de l'écartement entre rang, la biomasse calculée devient un 
 
 Les notions de hauteur de feuillage mais surtout de densité moyenne des sarments permettent de définir une biomasse en g par m2 nommée **BIOMGM2** (=BIOM par densité et par hauteur) qui intéresserait une entreprise de récupération de bois de taille et qui s'approche de la biomasse en terme "énergie" produite par la vigne dans son expression végétale. 
 _Souhaitons qu'une corrélation **BIOMGM2 et surface foliaire** soit un jour étudiée et publiée._
-_N'imaginons pas qu'une prédiction de rendement pour N+1 ne soit aussi issu de ce métrique._
 
-La notion  d'intercep permet de revenir à la biomasse par pieds en multipliant biom par H, D et Intercep. Ce métrique se nomme **BIOMGCEP** est exprimé en  
+_N'imaginons pas qu'une prédiction de rendement pour N+1 ne soit aussi un jour corrélée à ce métrique._
+
+La notion  d'intercep permet de revenir à la biomasse par pieds en multipliant biom par H, D et Intercep. Ce métrique se nomme **BIOMGCEP** est exprimé en g par cep
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 La densité des bois n'a jamais été utilisé dans la méthodologie de mesures des bois 
 de taille. Variant de 0,8 à 1,2 selon la climatologie récente, il est difficile 
