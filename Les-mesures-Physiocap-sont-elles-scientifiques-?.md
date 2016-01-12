@@ -10,7 +10,7 @@ Avec les informations d'écartements, le nombre de sarments devient "NBSARMM2", 
 * Section moyenne nommée "DIAM" est une mesure optique de la section qui peut être considéré comme juste, l'outil propose à l'utilisateur de filtrer les sections aberrantes. Formellement, il s'agit d'une mesure de section et non d'un diamètre. Il a été jugé plus clair de parler de diamètre car l'approximation est faible (la majorité des sarments mesurés sont verticaux ou presque), mais surtout le terme diamètre est excessivement clair pour tous les utilisateurs. C'est le métrique le plus discutable mais le plus clair !
 * Biomasse est une entité qui demande une vraie discussion. Tout d'abord précisons que la biomasse est un terme généraliste qui n'est ni parfaitement défini ni parfaitement mesuré  
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Wikipédia* distingue une définition écologique "La biomasse est le terme qui, 
 en écologie, désigne la masse totale d'organismes vivants dans un biotope déterminé 
 à un moment donné". Mais c'est dans le domaine de l'énergie (renouvelable) 
@@ -23,7 +23,7 @@ La "biomasse" signifiant alors "la masse totale d'êtres vivants présents sur T
 Dans le monde viti vinicole, on trouve fréquemment la biomasse pour décrire 
 les populations microbienne. Dans un article sur la réduction de dose (****) 
 la biomasse est proposée comme futur indicateur de l'expression végétative à traiter.
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Sans information sur les écartements et la densité des bois, **Physiocap exprime la Biomasse** de la vigne mesurée en mm²/m linéaire nommée BIOM, il s'agit des surfaces des disques de sarment ramenées au mètre (par multiplication du nombre de sarment au mètre).
 
