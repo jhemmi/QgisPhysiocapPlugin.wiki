@@ -15,7 +15,7 @@ en écologie, désigne la masse totale d'organismes vivants dans un biotope dét
 que le terme est le plus utilisé "fraction biodégradable des produits, 
 déchets et résidus provenant de l'agriculture" (**)
 L'étymologie donnerait bio, issu du Grec Ancien "βίος", se prononçant "bios" 
-et signifiant "vie" ([Source](http://pierre.parrillo.over-blog.fr/article-petite-definition-de-la-biomasse-43136349.html);
+et signifiant "vie" (***)
 La "biomasse" signifiant alors "la masse totale d'êtres vivants présents sur Terre.
 
 Dans le monde viti vinicole, on trouve fréquemment la biomasse pour décrire 
@@ -38,3 +38,4 @@ Souhaitons que tous les métriques de la planète soient au moins aussi rigoureu
 Sources :
 * [Wikipédia](https://fr.wikipedia.org/wiki/Biomasse_(%C3%A9cologie))
 ** [source](https://fr.wikipedia.org/wiki/Biomasse_(%C3%A9nergie))
+*** [Source](http://pierre.parrillo.over-blog.fr/article-petite-definition-de-la-biomasse-43136349.html)
