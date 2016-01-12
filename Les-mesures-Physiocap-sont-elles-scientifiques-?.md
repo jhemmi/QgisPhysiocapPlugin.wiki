@@ -20,8 +20,7 @@ La "biomasse" signifiant alors "la masse totale d'êtres vivants présents sur T
 
 Dans le monde viti vinicole, on trouve fréquemment la biomasse pour décrire 
 les populations microbienne. Dans un article sur la réduction de dose 
-([page 20, la biomasse ](http://www.vignevin-sudouest.com/publications/itv-colloque/documents/COLLOQUE_reduction-maitrisee-doses-produits-phytosanitaires.pdf)) est proposée comme indicateur
- de l'expression végétative à traiter.
+(****) la biomasse est proposée comme futur indicateur de l'expression végétative à traiter.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Sans information sur les écartements et la densité des bois, **Physiocap exprime la Biomasse** de la vigne mesurée en mm²/m linéaire, il s'agit donc des surfaces des disque de sarment ramené au mètre (par multiplication du nombre de sarment au mètre).
@@ -37,5 +36,6 @@ Souhaitons que tous les métriques de la planète soient au moins aussi rigoureu
 
 Sources :
 * [Wikipédia](https://fr.wikipedia.org/wiki/Biomasse_(%C3%A9cologie))
-** [source](https://fr.wikipedia.org/wiki/Biomasse_(%C3%A9nergie))
-*** [Source](http://pierre.parrillo.over-blog.fr/article-petite-definition-de-la-biomasse-43136349.html)
+** [Wikipédia](https://fr.wikipedia.org/wiki/Biomasse_(%C3%A9nergie))
+*** [Blog](http://pierre.parrillo.over-blog.fr/article-petite-definition-de-la-biomasse-43136349.html)
+**** [Article IFV page 20 ](http://www.vignevin-sudouest.com/publications/itv-colloque/documents/COLLOQUE_reduction-maitrisee-doses-produits-phytosanitaires.pdf)
