@@ -8,11 +8,13 @@ Ces noms et entités sont-ils entièrement rigoureux et scientifiques ?
 Avec les informations d'écartements, le nombre de sarments est exprimé par m2 (division par interrang) ou en nombre de sarments par cep (multiplication par l'intercep). LA rigueur est tout a fait correcte. Espérons que les mesures d'écartements le soient.
 * Biomasse est une entité qui demande une vraie discussion. Tout d'abord précisons que la biomasse est un terme généraliste qui n'est ni parfaitement défini ni parfaitement mesuré  
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 [Wikipédia](https://fr.wikipedia.org/wiki/Biomasse_(%C3%A9cologie)) distingue une définition écologique "La biomasse est le terme qui, en écologie, désigne la masse totale d'organismes vivants dans un biotope déterminé à un moment donné". Mais c'est dans le domaine de l'énergie (renouvelable) que le terme est le plus utilisé "fraction biodégradable des produits, déchets et résidus provenant de l'agriculture" ([source](https://fr.wikipedia.org/wiki/Biomasse_(%C3%A9nergie)))
 L'étymologie donnerait bio, issu du Grec Ancien "βίος", se prononçant "bios" et signifiant "vie" ([Source](http://pierre.parrillo.over-blog.fr/article-petite-definition-de-la-biomasse-43136349.html);
 La "biomasse" signifiant alors "la masse totale d'êtres vivants présents sur Terre.
 
 Dans le monde viti vinicole, on trouve fréquemment la biomasse pour décrire les populations microbienne. Dans un article sur la réduction de dose ([page 20, la biomasse ](http://www.vignevin-sudouest.com/publications/itv-colloque/documents/COLLOQUE_reduction-maitrisee-doses-produits-phytosanitaires.pdf)) est proposée comme indicateur de l'expression végétative à traiter.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Sans information sur les écartements et la densité des bois, **Physiocap exprime la Biomasse** de la vigne mesurée en mm²/m linéaire, il s'agit donc des surfaces des disque de sarment ramené au mètre (par multiplication du nombre de sarment au mètre).
 
