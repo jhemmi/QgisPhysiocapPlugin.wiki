@@ -9,11 +9,11 @@ Avec les informations d'écartements, le nombre de sarments est exprimé par m2 
 * Biomasse est une entité qui demande une vraie discussion. Tout d'abord précisons que la biomasse est un terme généraliste qui n'est ni parfaitement défini ni parfaitement mesuré  
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Wikipédia distingue une définition écologique "La biomasse est le terme qui, 
+Wikipédia* distingue une définition écologique "La biomasse est le terme qui, 
 en écologie, désigne la masse totale d'organismes vivants dans un biotope déterminé 
 à un moment donné". Mais c'est dans le domaine de l'énergie (renouvelable) 
 que le terme est le plus utilisé "fraction biodégradable des produits, 
-déchets et résidus provenant de l'agriculture" ([source](https://fr.wikipedia.org/wiki/Biomasse_(%C3%A9nergie)))
+déchets et résidus provenant de l'agriculture" (**)
 L'étymologie donnerait bio, issu du Grec Ancien "βίος", se prononçant "bios" 
 et signifiant "vie" ([Source](http://pierre.parrillo.over-blog.fr/article-petite-definition-de-la-biomasse-43136349.html);
 La "biomasse" signifiant alors "la masse totale d'êtres vivants présents sur Terre.
@@ -36,4 +36,5 @@ Souhaitons que tous les métriques de la planète soient au moins aussi rigoureu
 
 
 Sources :
-[Wikipédia](https://fr.wikipedia.org/wiki/Biomasse_(%C3%A9cologie))
+* [Wikipédia](https://fr.wikipedia.org/wiki/Biomasse_(%C3%A9cologie))
+** [source](https://fr.wikipedia.org/wiki/Biomasse_(%C3%A9nergie))
