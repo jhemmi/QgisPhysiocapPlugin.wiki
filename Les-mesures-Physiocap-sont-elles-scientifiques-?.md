@@ -47,7 +47,8 @@ Physiocap uniquement si vous avez réalisé vous-même vos propres mesures.
 
 En conclusion, n'est-il pas rigoureux de rendre aux concepteurs de ces entités **Biomasse** un coup de chapeau ? L’innovation réside dans le moyen de mesure, mais l'"expression végétative" est dorénavant mesurable et tout bien pesé, en un terme fort clair pour l'utilisateur. Souhaitons que tous les métriques de la planète soient au moins aussi rigoureux... et aussi ouvertement décrits.
 
-Sources :
+Sources : 
+
 [1] [Wikipédia Biomasse écologie](https://fr.wikipedia.org/wiki/Biomasse_(%C3%A9cologie))
 
 [2] [Wikipédia Biomasse énergie](https://fr.wikipedia.org/wiki/Biomasse_(%C3%A9nergie))
