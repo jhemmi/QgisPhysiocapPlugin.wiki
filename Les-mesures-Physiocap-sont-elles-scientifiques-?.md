@@ -12,17 +12,17 @@ Avec les informations d'écartements, le nombre de sarments devient **NBSARMM2**
 * Biomasse est une entité qui demande une vraie discussion. Tout d'abord précisons que la biomasse est un terme généraliste qui n'est ni parfaitement défini ni parfaitement mesuré :  
  
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Wikipédia(*) ou le Larousse distinguent une définition écologique "La biomasse est le terme qui, 
+Wikipédia [1] ou le Larousse distinguent une définition écologique "La biomasse est le terme qui, 
 en écologie, désigne la masse totale d'organismes vivants dans un biotope déterminé 
 à un moment donné". Mais c'est dans le domaine de l'énergie (renouvelable) 
 que le terme est le plus utilisé "fraction biodégradable des produits, 
-déchets et résidus provenant de l'agriculture" (**)
+déchets et résidus provenant de l'agriculture" [2]
 L'étymologie donnerait bio, issu du Grec Ancien "βίος", se prononçant "bios" 
-et signifiant "vie" (***)
+et signifiant "vie" [3]
 La "biomasse" signifiant alors "la masse totale d'êtres vivants présents sur Terre.
 
 Dans le monde viti vinicole, on trouve fréquemment la biomasse pour décrire 
-les populations microbiennes. Dans un article sur la réduction de dose (****) 
+les populations microbiennes. Dans un article sur la réduction de dose [4] 
 la biomasse est proposée comme futur indicateur de l'expression végétative à traiter.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -48,12 +48,12 @@ Physiocap uniquement si vous avez réalisé vous-même vos propres mesures.
 En conclusion, n'est-il pas rigoureux de rendre aux concepteurs de ces entités **Biomasse** un coup de chapeau ? L’innovation réside dans le moyen de mesure, mais l'"expression végétative" est dorénavant mesurable et tout bien pesé, en un terme fort clair pour l'utilisateur. Souhaitons que tous les métriques de la planète soient au moins aussi rigoureux... et aussi ouvertement décrits.
 
 Sources :
-* [Wikipédia Biomasse écologie](https://fr.wikipedia.org/wiki/Biomasse_(%C3%A9cologie))
+[1] [Wikipédia Biomasse écologie](https://fr.wikipedia.org/wiki/Biomasse_(%C3%A9cologie))
 
-** [Wikipédia Biomasse énergie](https://fr.wikipedia.org/wiki/Biomasse_(%C3%A9nergie))
+[2] [Wikipédia Biomasse énergie](https://fr.wikipedia.org/wiki/Biomasse_(%C3%A9nergie))
 
-*** [Blog biomasse](http://pierre.parrillo.over-blog.fr/article-petite-definition-de-la-biomasse-43136349.html)
+[3] [Blog biomasse](http://pierre.parrillo.over-blog.fr/article-petite-definition-de-la-biomasse-43136349.html)
 
-**** [Article IFV page 20 ](http://www.vignevin-sudouest.com/publications/itv-colloque/documents/COLLOQUE_reduction-maitrisee-doses-produits-phytosanitaires.pdf)
+[4] [Article IFV page 20 ](http://www.vignevin-sudouest.com/publications/itv-colloque/documents/COLLOQUE_reduction-maitrisee-doses-produits-phytosanitaires.pdf)
 
-*****  [Sources extension Physiocap](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/Physiocap_CIVC.py)
+[5]  [Sources extension Physiocap](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/Physiocap_CIVC.py)
