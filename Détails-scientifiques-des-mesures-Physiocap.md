@@ -5,7 +5,8 @@ Ces noms et entités sont-ils entièrement rigoureux et scientifiques ? Correspo
 * Nombre de sarments au mètre linéaire nommé **NBSARM** est une terminologie rigoureusement juste puisque le capteur comptabilise le nombre de sarments et le logiciel Physiocap divise le résultat obtenu par la distance parcourue. C'est le nombre de sarments vu au mètre par le capteur.
 Avec les informations d'écartements, le nombre de sarments devient **NBSARMM2**, exprimé en nombre de sarments par m² (division par la distance interrang) ou en nombre de sarments par cep **NBSARCEP** (multiplication de NBSARM par la distance intercep). La rigueur est tout à fait correcte. Espérons que les mesures d'écartements le soient autant.
 * Section moyenne en mm nommée **DIAM** est une mesure optique de la section qui peut être considérée comme juste, l'outil propose à l'utilisateur de filtrer les sections aberrantes. Formellement, il s'agit d'une mesure de section et non d'un diamètre. Il a été jugé plus clair de parler de diamètre car l'approximation est faible (la majorité des sarments mesurés sont plutôt verticaux), mais surtout le terme diamètre est excessivement clair pour tous les utilisateurs. C'est un métrique légèrement discutable mais fort clair !
-* Biomasse est une entité qui demande une vraie discussion. Tout d'abord précisons que la biomasse est un terme généraliste qui n'est ni parfaitement défini ni parfaitement mesuré :  
+Dans le cas de sarments couchés, il peut devenir un abus de langage. 
+* L'indice de Biomasse est une entité qui demande une vraie discussion. Tout d'abord précisons que la biomasse est un terme généraliste qui n'est ni parfaitement défini ni parfaitement mesuré :  
  
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Wikipédia [1] ou le Larousse distinguent une définition écologique "La biomasse est le terme qui, 
@@ -33,7 +34,7 @@ La notion  d'intercep permet de revenir à la biomasse par pieds en multipliant 
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 La densité des bois n'a jamais été utilisée dans la méthodologie de mesures des bois 
-de taille. Variant de 0,8 à 1,2 selon, entre autres, la climatologie récente, il est difficile 
+de taille. Variant de 0,8 à 1,2 selon, entre autres, la climatologie récente. Il est difficile 
 d'en connaitre la vraie valeur. Grâce à des mesures de densité, le CIVC a défini pour les 
 bois de la région Champagne une moyenne de 0,90. 
 C'est bien ce métrique indépendant de Physiocap lui-même qui est le principal biais
