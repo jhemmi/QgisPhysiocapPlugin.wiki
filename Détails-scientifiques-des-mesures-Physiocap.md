@@ -1,10 +1,6 @@
 De fait, les mesures directes de Physiocap sont d'une rigueur peu connue dans le monde de la viticulture de précision. Le CIVC a défini trois entités qui décrivent les mesures Physiocap : nombre de sarments, diamètre et biomasse.
 
-Ces noms et entités sont-ils entièrement rigoureux et scientifiques ?
-
-Quelles sont les unités de ces mesures ? 
-
-Comment se nomment-t-elles dans les attributs accessibles dans l'extension Physiocap ? 
+Ces noms et entités sont-ils entièrement rigoureux et scientifiques ? Correspondent-elles à des entités mesurées sur la vigne ? Quelles sont les unités de ces mesures ? Comment se nomment-t-elles dans les attributs accessibles dans l'extension Physiocap ? 
 
 * Nombre de sarments au mètre linéaire nommé **NBSARM** est une terminologie rigoureusement juste puisque le capteur comptabilise le nombre de sarments et le logiciel Physiocap divise le résultat obtenu par la distance parcourue. C'est le nombre de sarments vu au mètre par le capteur.
 Avec les informations d'écartements, le nombre de sarments devient **NBSARMM2**, exprimé en nombre de sarments par m² (division par la distance interrang) ou en nombre de sarments par cep **NBSARCEP** (multiplication de NBSARM par la distance intercep). La rigueur est tout à fait correcte. Espérons que les mesures d'écartements le soient autant.
@@ -45,7 +41,7 @@ C'est bien ce métrique indépendant de Physiocap lui-même qui est le principal
 Physiocap uniquement si vous avez réalisé vous-même vos propres mesures.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-En conclusion, n'est-il pas rigoureux de rendre aux concepteurs de ces entités **Biomasse** un coup de chapeau ? L’innovation réside dans le moyen de mesure, mais l'"expression végétative" est dorénavant mesurable et tout bien pesé, en un terme fort clair pour l'utilisateur. Souhaitons que tous les métriques de la planète soient au moins aussi rigoureux... et aussi ouvertement décrits.
+En conclusion, n'est-il pas rigoureux de rendre aux concepteurs de ces entités **Biomasse** un coup de chapeau ? L’innovation réside dans le moyen de mesure, mais **l'expression végétative** est dorénavant mesurable et tout bien pesé, en un terme fort clair pour l'utilisateur. Souhaitons que tous les métriques de la planète soient au moins aussi rigoureux... et aussi ouvertement décrits.
 
 Sources : 
 
