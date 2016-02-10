@@ -6,7 +6,7 @@ Le plugin nécessite une version 2.4 de Qgis au minimum.
 Une version installée par OSGeo 2.12 a été testée, mais n'est pas décrite dans les plateformes de tests courantes.
 
 La version 1.3.0 testée est "identique" à 1.3.1 (qui ne contient que des améliorations de forme par rapport à 1.3.0)
-
+La version 1.3.2 testée est celle de Github
 *Liste des systèmes d'exploitation de tests du projet
     QGIS                  Processing  SAGA    GDAL      Postgres  Compilation    
     >> Versions du Plugin testées      Points bruts/Interpolable  Date du test
@@ -24,6 +24,7 @@ La version 1.3.0 testée est "identique" à 1.3.1 (qui ne contient que des amél
     2.8.1 (Wien)          2.10.3      2.0.8   1.10.1    9.3.6     jhemmi.eu      
     >> 1.1.x 1.2.x 1.3.0 Intra Gdal           6263 / 4776         12/12/2015
     >> 1.3.0 Intra Gdal WGS84                26771 / 20854        12/12/2015    
+    >> 1.3.2 Github     - Intra Gdal           663 / 446          09/02/2016     
     2.6 (Brighton)                                                -      
     >> 1.0 STOP
 * Fedora 23 - 64 bits     
