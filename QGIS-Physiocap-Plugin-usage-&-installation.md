@@ -1,4 +1,4 @@
-QGIS Physiocap Extension installation & utilisation (version 1.3.1). La 1.3.2 voit deux modifications de noms d'onglet et des changements de messages d'erreurs qui ne sont pas décrits dans ce document.La version de ce document en Anglais n'existe pas.
+QGIS Physiocap Extension installation & utilisation (version 1.3.1). La 1.3.2 voit deux modifications de noms d'onglet et des changements de messages d'erreurs qui ne sont pas décrits dans ce document. La version de ce document en Anglais n'existe pas.
 
 Voici la documentation de l'extension Physiocap pour QGIS qui permet de traiter les données brutes du [capteur Physiocap](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/C'est-quoi-Physiocap-%3F) et de visualiser les résultats filtrés sous QGIS. 
 
