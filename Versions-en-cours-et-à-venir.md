@@ -43,7 +43,8 @@ Cette version est testée sur deux plateforme Windows et trois plateformes Linux
 Évolutions prévues pour la **Version 1.3.2** (janvier 2016)
 * Traduction anglaise
 * Correction de l'ensemble des encodages de chaînes en Python
-* Corrections bug mineurs (issues 25 28 29 30 [voir](https://github.com/jhemmi/QgisPhysiocapPlugin/issues) )
+* Corrections bug mineurs (issues 18 25 30 [voir](https://github.com/jhemmi/QgisPhysiocapPlugin/issues) )
+* Améliorations de bugs 28 29 - création de demande d'améliorations auprès de OSgeo et Qgis
 * Liste des cépages allongés
 * Précision dans le wiki du détail scientifique des mesures Physiocap
 
