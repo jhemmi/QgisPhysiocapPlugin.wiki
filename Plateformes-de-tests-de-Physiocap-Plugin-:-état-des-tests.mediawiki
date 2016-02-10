@@ -1,16 +1,19 @@
 La méthode des tests mais tout d'abord les plateformes de tests (machines et version dans Qgis).
 
-Toutes les installations Qgis sont réalisés en natif. 
-
+Toutes les installations Qgis sont réalisés en natif. Une version installée par OSGeo 2.12 a été testée, mais n'est pas décrite dans les plateformes de tests courantes.
 Le plugin nécessite une version 2.4 de Qgis au minimum.
-Une version installée par OSGeo 2.12 a été testée, mais n'est pas décrite dans les plateformes de tests courantes.
 
 La version 1.3.0 testée est "identique" à 1.3.1 (qui ne contient que des améliorations de forme par rapport à 1.3.0)
-La version 1.3.2 testée est celle de Github
+La version 1.3.2 testée est celle de Github envoyée au dépôt Qgis.
+
 *Liste des systèmes d'exploitation de tests du projet
     QGIS                  Processing  SAGA    GDAL      Postgres  Compilation    
     >> Versions du Plugin testées      Points bruts/Interpolable  Date du test
 * Windows 8 (64 bits)    
+    2.12.3-Lyon (64 bits) 2.12.2      2.1.2   1.11.3    -         -
+    >> 1.3.2 (Français Intra SAGA GPS)       26770 / 20853        xx/02/2016      
+    2.12.1-Lyon (64 bits) 2.12.2      2.1.2   1.11.3    -         -
+    >> 1.3.2 (English Intra SAGA L93)        26770 / 20853        10/02/2016 raw : 3,3mm inter et intra OK     
     2.12.1-Lyon (64 bits) 2.10.99     2.1.2   1.11.3    -         -
     >> 1.3.0 (Intra SAGA L93)                26771 / 20854        14/12/2015  
     2.12-Lyon (64 bits)   2.10.99     2.1.2   1.11.3    -         -
