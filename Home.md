@@ -4,6 +4,6 @@ Voici l'ensemble des documentations sur l'extension Physiocap pour Qgis:
 * [C'est quoi Physiocap](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/C'est-quoi-Physiocap-%3F)
 * [Installation & usage](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/Qgis-Physiocap-Plugin-usage-&-installation)
 * [Versions](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/Versions-en-cours-et-%C3%A0-venir)
-* [Plateforme de tests](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/Plateformes-de-tests-de-Physiocap-Plugin---Etat-des-tests)
+* [Plateforme de tests](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/Plateformes-de-tests-de-Physiocap-Plugin-:-%C3%A9tat-des-tests)
 
 _Pour imprimer ces documents, utiliser l'impression de votre navigateur._
