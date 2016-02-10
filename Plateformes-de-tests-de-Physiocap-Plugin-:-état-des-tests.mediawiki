@@ -8,12 +8,12 @@ La version 1.3.2 testée est celle de Github envoyée au dépôt Qgis.
 
 *Liste des systèmes d'exploitation de tests du projet
     QGIS                  Processing  SAGA    GDAL      Postgres  Compilation    
-    >> Versions du Plugin testées      Points bruts/Interpolable  Date du test
+    >> Versions du Plugin testées      Points bruts/filtré intra  Date du test
 * Windows 8 (64 bits)    
     2.12.3-Lyon (64 bits)  2.12.2     2.1.2   1.11.3    -         jhemmi.eu
-    >> 1.3.2 (Français Intra SAGA WGS84)     26770 / 20853        10/02/2016   PB str et concat 
+    >> 1.3.2 (Français Intra SAGA WGS84)     26770 / 20853 ixxx   10/02/2016   PB str et concat 
                                                                                PB Isolignes dans temp
-   ✝2.12.1-Lyon (64 bits) 2.12.2     2.1.2   1.11.3    -         jhemmi.eu
+   ✝2.12.1-Lyon (64 bits) 2.12.2     2.1.2   1.11.3    -          jhemmi.eu
     >> 1.3.2 (English Intra SAGA L93)        26770 / 20853        10/02/2016   
     ✝2.12.1-Lyon (64 bits) 2.10.99    2.1.2   1.11.3    -         -
     >> 1.3.0 (Intra SAGA L93)                26771 / 20854        14/12/2015  
@@ -23,14 +23,14 @@ La version 1.3.2 testée est celle de Github envoyée au dépôt Qgis.
     >> 1.x 1.2.1 1.2.2 1.3.0 (Intra Saga)     1588 / 2612         14/12/2015    
 * Windows 7 (32 bits)
     2.12.2-Lyon (32 bits) 2.12.2      2.1.2   1.11.3    -         jhemmi.eu
-    >> 1.3.2 (Dépôt Qgis-No histo-Intra Saga)  663 / 446          10/02/2016 OK ϕ apparaît comme un carré     
+    >> 1.3.2 (Dépôt Qgis-No histo-Intra Saga)  663 / 446 i446     10/02/2016 OK ϕ apparaît comme un carré     
     ✝2.6.1-Brighton 32bits 2.10.3     2.0.8   1.11.1    -         -                                                   
     >> 1.x 1.3.0    => Saga version < 2.1.0 force utilisation de GDAL : Interpolation OK
 * Fedora 20 (Heisenbug)    
     2.8.1 (Wien)          2.10.3      2.0.8   1.10.1    9.3.6     jhemmi.eu      
     >> 1.1.x 1.2.x 1.3.0 Intra Gdal           6263 / 4776         12/12/2015
     >> 1.3.0 Intra Gdal WGS84                26771 / 20854        12/12/2015    
-    >> 1.3.2 Github     - Intra Gdal           663 / 446          09/02/2016 OK    
+    >> 1.3.2 Github     - Intra Gdal           663 / 446 i446     09/02/2016 OK    
     ✝2.6 (Brighton)                                                -        
     >> 1.0 OK
 * Fedora 23 - 64 bits     
@@ -52,4 +52,4 @@ Jeux de test sous Qgis
 
 Ils ne sont pas formalisées. Un jeu noté dans ce fichier signifie un passage par les onglets Paramètres, Parcelle Inter et Intra avec vos propres données. 
 
-Le nombre de points bruts et interpolés dans Intra sera noter à partir de 1.3.1.
+Le nombre de points bruts/filtrés (et interpolés dans Intra) est noté à partir de 1.3.1 (à partir de 1.3.2)
