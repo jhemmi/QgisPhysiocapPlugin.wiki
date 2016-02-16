@@ -49,7 +49,7 @@ Cette version est testée sur deux plateforme Windows et trois plateformes Linux
 * Liste des cépages allongés
 * Précision dans le wiki du détail scientifique des mesures Physiocap
 
-Évolutions prévues pour la **Version 1.5** (? Mars 2016)
+Évolutions prévues pour la **Version 1.4** (? Mars 2016)
 * Composeur de compte rendu pour l'inter et l'intra parcellaire.
 
 Évolutions non planifiées
