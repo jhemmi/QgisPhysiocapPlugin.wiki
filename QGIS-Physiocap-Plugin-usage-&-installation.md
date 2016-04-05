@@ -2,7 +2,8 @@ QGIS Physiocap Extension installation & utilisation (version 1.3.1). La 1.3.2 vo
 
 Voici la documentation de l'extension Physiocap pour QGIS qui permet de traiter les données brutes du [capteur Physiocap](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/C'est-quoi-Physiocap-%3F) et de visualiser les résultats filtrés sous QGIS. 
 
-Pour mieux connaitre QGIS, vous pouvez consulter [une petite introduction sur les SIG](http://docs.qgis.org/testing/en/docs/gentle_gis_introduction/index.html) ou [le Manuel Utilisateur de QGIS.](http://docs.qgis.org/2.8/fr/docs/user_manual/)
+Pour mieux connaitre QGIS, vous pouvez consulter [une petite introduction sur les SIG](http://docs.qgis.org/testing/en/docs/gentle_gis_introduction/index.html) ou [le Manuel Utilisateur de QGIS.](http://docs.qgis.org/2.8/fr/docs/user_manual/). 
+_Sous Windows, QGIS est installé de préférence avec un "installation indépendant" plutôt qu'avec la livraison OSGEO. _
 
 _Préambule : si vous manquez de données de test, un petit jeu fictif est disponible dans $HOME/.qgis2/python/plugins/PhysiocapAnalyseur/data (mais n'hésitez pas à acheter un capteur)._
 
