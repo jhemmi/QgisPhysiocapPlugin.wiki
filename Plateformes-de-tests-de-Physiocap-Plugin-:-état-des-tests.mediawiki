@@ -1,15 +1,18 @@
 La méthode des tests mais tout d'abord les plateformes de tests (machines et version dans Qgis).
 
-Toutes les installations Qgis sont réalisés en natif. Une version installée par OSGeo 2.12 a été testée, mais n'est pas décrite dans les plateformes de tests courantes.
+Toutes les installations Qgis sont réalisées en mode "installateur indépendant". Une version installée par OSGeo 2.12 a été testée, mais n'est pas décrite dans les plateformes de tests courantes.
 Le plugin nécessite une version 2.4 de Qgis au minimum.
 
 La version 1.3.0 testée est "identique" à 1.3.1 (qui ne contient que des améliorations de forme par rapport à 1.3.0)
 La version 1.3.2 testée est celle de Github envoyée au dépôt Qgis.
+La version 1.3.3 testée est celle de Github.
 
 *Liste des systèmes d'exploitation de tests du projet
     QGIS                  Processing  SAGA    GDAL      Postgres  Compilation    
     >> Versions du Plugin testées      Points bruts/filtré intra  Date du test
 * Windows 8 (64 bits)    
+    2.14.1-Essen (64 bits) 2.12.2     2.1.2   1.11.3    -         jhemmi.eu
+    >> 1.3.3 (Fr et En Intra SAGA )          1588 / 1612          03/04/2016   OK FR et Corrections EN
     2.12.3-Lyon (64 bits)  2.12.2     2.1.2   1.11.3    -         jhemmi.eu
     >> 1.3.2 (Fr et En Intra SAGA WGS84)     26770 / 20853 i3363  16/02/2016   OK FR et EN
    ✝2.12.1-Lyon (64 bits) 2.12.2     2.1.2   1.11.3    -          jhemmi.eu
