@@ -43,17 +43,21 @@ La version 1.3.3 testée est celle de Github.
     2.8.1 (Wien)          2.10.3      2.2.0   1.11.2    -         jhemmi.eu      
     >> 1.3.1 Dépot Qgis - Intra Gdal           663 / 446          19/12/2015     
     >> 1.3.2 (Zip - Histo - Intra Saga      )  663 / 446 i446     16/02/2016 OK ϕ apparaît comme un carré     
+* Mac OS   
+    2.6 (Brighton)        x.x.x       2.1.2   z.z.z     -         malek     
+    >> 1.3.2 Dépot Qgis - Intra Saga           xx / yy    izzzz   08/04/2016     
 
-Vous voulez proposer une machine de test (un Mac serait Super !) : merci d'envoyer vos versions à  jean@jhemmi.eu
+Vous voulez proposer une machine de test qui n'est pas répertoriée ici : merci d'envoyer vos versions à  jean@jhemmi.eu
 
 
 Jeux de test du code 
 
 "make test" lève les problèmes de codages. Il lance les boutons OK et close sur le jeu de données intégré dans le plugin.
+
 Todo : environnement pour faire un Inter et Intra automatiquement.
 
 Jeux de test sous Qgis 
 
 Ils ne sont pas formalisées. Un jeu noté dans ce fichier signifie un passage par les onglets Paramètres, Parcelle Inter et Intra avec vos propres données. 
 
-Le nombre de points bruts/filtrés (et interpolés dans Intra) est noté à partir de 1.3.1 (à partir de 1.3.2)
+Le nombre de points bruts/filtrés (et interpolés dans Intra) est noté à partir de 1.3.1 (Intra à partir de 1.3.2)
