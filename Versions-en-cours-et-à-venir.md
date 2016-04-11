@@ -49,8 +49,11 @@ Cette version est testée sur deux plateforme Windows et trois plateformes Linux
 * Liste des cépages allongés
 * Précision dans le wiki du détail scientifique des mesures Physiocap
 
-Évolutions prévues pour la **Version 1.3.3** (en cours avril 2016)
+Évolutions prévues pour la **Version 1.3.3** (en cours = fin avril 2016)
 * Corrections de la traduction anglaise
+* Pas de calcul Intra pour SRC = GPS (à confirmer ?)
+* Correction de l'issu 32 (Gestion du cas d'attribut Inter = Null)
+* Mise en place des Tips (issu 33)
 
 Évolutions prévues pour la **Version 1.4** (? 2016)
 * Composeur de compte rendu pour l'inter et l'intra parcellaire.
