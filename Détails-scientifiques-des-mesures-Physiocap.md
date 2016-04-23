@@ -20,10 +20,11 @@ La "biomasse" signifiant alors "la masse totale d'êtres vivants présents sur T
 
 Dans le monde viti vinicole, on trouve fréquemment la biomasse pour décrire 
 les populations microbiennes. Dans un article sur la réduction de dose [4] 
-la biomasse est proposée comme futur indicateur de l'expression végétative à traiter.
+la biomasse est proposée comme futur indicateur de l'expression végétative 
+à traiter.
 
-Dans le futur, il est possible que cet indicateur soit corrélé à une estimation 
-précoce du rendement de l'année N+1.
+Il est impossible que prochainement cet indicateur soit corrélé à une 
+estimation précoce du rendement pour l'année N+1.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Sans information sur les écartements et la densité des bois, Physiocap exprime la Biomasse de la vigne mesurée en mm²/m linéaire nommée **BIOM**, il s'agit des surfaces des disques de sarment ramenées au mètre (somme des sections au mètre linéaire).
