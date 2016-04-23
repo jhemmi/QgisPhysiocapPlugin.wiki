@@ -11,8 +11,8 @@ Dans le cas de sarments couchés, il peut devenir un abus de langage.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Wikipédia [1] ou le Larousse distinguent une définition écologique "La biomasse est 
 le terme qui, en écologie, désigne la masse totale d'organismes vivants dans un
-biotope déterminé à un moment donné". Mais c'est dans le domaine de l'énergie (renouvelable) 
-que le terme est le plus utilisé "fraction biodégradable des produits, 
+biotope déterminé à un moment donné". Mais c'est dans le domaine de l'énergie 
+renouvelable que le terme est le plus utilisé "fraction biodégradable des produits, 
 déchets et résidus provenant de l'agriculture" [2]
 L'étymologie donnerait bio, issu du Grec Ancien "βίος", se prononçant "bios" 
 et signifiant "vie" [3]
@@ -37,11 +37,11 @@ La notion  d'intercep permet de revenir à la biomasse par pieds en multipliant 
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 La densité des bois n'a jamais été utilisée dans la méthodologie de mesures des bois 
-de taille. Variant de 0,8 à 1,2 selon, entre autres, la climatologie récente. Il est difficile 
-d'en connaitre la vraie valeur. Grâce à des mesures de densité, le CIVC a défini pour les 
-bois de la région Champagne une moyenne de 0,90. 
-C'est bien ce métrique indépendant de Physiocap lui-même qui est le principal biais
- de la mesure Biomasse. Notre conseil est de modifier la densité proposée par 
+de taille. Variant de 0,8 à 1,2 selon, entre autres, la climatologie récente. 
+Il est difficile d'en connaitre la vraie valeur. Grâce à des mesures de densité, 
+le CIVC a défini pour les bois de la région Champagne une moyenne de 0,90. 
+C'est bien ce métrique indépendant de Physiocap lui-même qui est le principal 
+biais de la mesure Biomasse. Notre conseil est de modifier la densité proposée par 
 Physiocap uniquement si vous avez réalisé vous-même vos propres mesures.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
