@@ -9,9 +9,9 @@ Dans le cas de sarments couchés, il peut devenir un abus de langage.
 * L'indice de Biomasse est une entité qui demande une vraie discussion. Tout d'abord précisons que la biomasse est un terme généraliste qui n'est ni parfaitement défini ni parfaitement mesuré :  
  
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Wikipédia [1] ou le Larousse distinguent une définition écologique "La biomasse est le terme qui, 
-en écologie, désigne la masse totale d'organismes vivants dans un biotope déterminé 
-à un moment donné". Mais c'est dans le domaine de l'énergie (renouvelable) 
+Wikipédia [1] ou le Larousse distinguent une définition écologique "La biomasse est 
+le terme qui, en écologie, désigne la masse totale d'organismes vivants dans un
+biotope déterminé à un moment donné". Mais c'est dans le domaine de l'énergie (renouvelable) 
 que le terme est le plus utilisé "fraction biodégradable des produits, 
 déchets et résidus provenant de l'agriculture" [2]
 L'étymologie donnerait bio, issu du Grec Ancien "βίος", se prononçant "bios" 
@@ -45,7 +45,11 @@ C'est bien ce métrique indépendant de Physiocap lui-même qui est le principal
 Physiocap uniquement si vous avez réalisé vous-même vos propres mesures.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-En conclusion, n'est-il pas rigoureux de rendre aux concepteurs de ces entités **Biomasse** un coup de chapeau ? L’innovation réside dans le moyen de mesure, mais **l'expression végétative** est dorénavant mesurable et tout bien pesé, en un terme fort clair pour l'utilisateur. Souhaitons que tous les métriques de la planète soient au moins aussi rigoureux... et aussi ouvertement décrits.
+En conclusion, n'est-il pas rigoureux de rendre aux concepteurs de ces entités **Biomasse** 
+un coup de chapeau ? L’innovation réside dans le moyen de mesure, mais **l'expression végétative**
+est dorénavant mesurable et tout bien pesé, en un terme fort clair pour l'utilisateur. 
+Souhaitons que tous les métriques de la planète soient au moins aussi rigoureux... et 
+aussi ouvertement décrits.
 
 Sources : 
 
