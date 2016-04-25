@@ -105,7 +105,7 @@ Le champ de la moyenne Inter parcellaire est le champ de votre contour qui dési
 
 Après le choix du contour et du jeu de mesures, vous lancez le traitement par le bouton "Moyenne Inter Parcellaire". 
 
-![Onglet Parcelles apres](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%20%201.3.1%20Inter%20Parcelles.png)
+![Onglet Parcelles après](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Moyenne%20Inter%20-%20Documentation%20Utilisateur%20-%20V1.4.0.png)
 
 Dans panneaux de couches de QGIS :  
 * dans le groupe du projet Physiocap, il est ajouté un shapefile des points de mesures incluses chaque parcelle. 
