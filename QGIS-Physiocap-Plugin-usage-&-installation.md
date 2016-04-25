@@ -1,4 +1,4 @@
-QGIS Physiocap Extension installation & utilisation (version 1.3.1). La 1.3.2 voit deux modifications de noms d'onglet et des changements de messages d'erreurs qui ne sont pas décrits dans ce document. La version de ce document en Anglais n'existe pas.
+QGIS Physiocap Extension installation & utilisation (version 1.4.0). La version de ce document en Anglais n'existe pas.
 
 Voici la documentation de l'extension Physiocap pour QGIS qui permet de traiter les données brutes du [capteur Physiocap](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/C'est-quoi-Physiocap-%3F) et de visualiser les résultats filtrés sous QGIS. 
 
@@ -32,21 +32,27 @@ Note : l'extension tourne sous QGIS > 2.4. Aucune installation de librairie Pyth
 
 ### Vos repères et outils
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Avec la version 1.4.0, une aide contextuelle (TIPS) est disponible.
+En caractère noir, elle concerne les onglets et les boutons.
+En bleu, il s'agit d'une aide sur un écran de saisie que vous pointez.
+En vert, les "Tips" concernent une zone de saisie. En vert italique, il s'agit d'astuces
+contextuelles.
 A tout moment vous pouvez accéder aux boutons : 
-* "Aide" pour retrouver les liens vers la documentation de l'extension Physiocap.
+* "Aide" pour retrouver les liens vers la documentation de l'extension Physiocap. Ces liens 
+se trouvent aussi dans l'onglet "A propos".
 * "Fermer" pour quitter l'extension 
 * "OK" pour lancer une itération de calculs dans un nouveau projet Physiocap.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-Dans la log QGIS, deux onglets (Physiocap Information - visible au tiers haut dans la copie d'écran de l'onglet Paramètres et Physiocap Erreurs) permettent de suivre le déroulement du traitement et d'éventuelles erreurs). La Log QGIS peut être visualisée en appuyant sur l'icone ! à bas à droite ou par le menu Vues => Panneaux => Journal des messages. 
+Dans les journaux (la log) QGIS, deux onglets (Physiocap Information - visible au tiers haut dans la copie d'écran de l'onglet Paramètres et Physiocap Erreurs) permettent de suivre le déroulement du traitement et d'éventuelles erreurs). La Log QGIS peut être visualisée en appuyant sur l'icone ! à bas à droite ou par le menu Vues => Panneaux => Journal des messages. 
 
 Pour activer Physiocap Analyseur,ouvrir QGIS & activer l'icone Physiocap (en haut à gauche sur la copie d'écran de l'onglet Paramètres). Vous pouvez aussi utiliser le menu Extension et le sous menu Physiocap. Dans le dialogue Physiocap, vous pouvez accéder aux onglets Paramètres, Synthèse, Histogrammes, Inter, A propos.
 
-### Onglet Paramètres
-![Onglet Paramètres](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%201.2%20Parametres.png)
+### Onglet Params
+![Onglet Params](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Cr%C3%A9er%20contour%20-%20Documentation%20Utilisateur%20-%20V1.4.0.png)
 
-Dans l'onglet Paramètres (visible à droite dans la copie d'écran ci dessus), vous pouvez préciser vos paramètres  pour les calculs : 
+Dans l'onglet Params (visible à droite dans la copie d'écran ci dessus), vous pouvez préciser vos paramètres  pour les calculs : 
 - Le Répertoire des données brutes (MIDs bruts issus du capteur).
 - En option, vous pouvez choisir de chercher les MIDs dans les sous répertoires.
 - Le nom de votre projet Physiocap qui sert de répertoire de base pour le stockage des résultats, de préfixe pour les fichiers générées et pour nommer le groupe dans le panneau de couches QGIS. ***Un nom concis et un préfixe "PHY_" est conseillé***.
