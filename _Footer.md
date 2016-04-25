@@ -1,1 +1,1 @@
-jhemmi.eu & CIVC - Avril 2016 - V1.3.2 English - Voir la [licence ](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/LICENSE)
+jhemmi.eu & CIVC - Mai 2016 - V1.3.2 English - Voir la [licence ](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/LICENSE)
