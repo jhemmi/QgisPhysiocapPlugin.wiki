@@ -1,4 +1,5 @@
-QGIS Physiocap Extension installation & utilisation (version 1.4.0). La version de ce document en Anglais n'existe pas.
+QGIS Physiocap Extension installation & utilisation (version 1.4.0). La version de ce document en Anglais n'existe pas. Par contre, l'extension est traduite est anglais depuis 1.3.2 (exception of Tips).  
+_Physiocap QGIS plugin installation & usage (1.4.0) is not translate in English. The plugin except Tips is translate in English._
 
 Voici la documentation de l'extension Physiocap pour QGIS qui permet de traiter les données brutes du [capteur Physiocap](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/C'est-quoi-Physiocap-%3F) et de visualiser les résultats filtrés sous QGIS. 
 
@@ -34,9 +35,10 @@ Note : l'extension tourne sous QGIS > 2.4. Aucune installation de librairie Pyth
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Avec la version 1.4.0, une aide contextuelle (TIPS) est disponible.
 En caractère noir, elle concerne les onglets et les boutons.
-En bleu, il s'agit d'une aide sur un écran de saisie que vous pointez.
+En vert, il s'agit d'une aide sur un écran de saisie que vous pointez.
 En vert, les "Tips" concernent une zone de saisie. En vert italique, il s'agit d'astuces
-contextuelles.
+contextuelles. Enfin, dans les zones des écrans le nécessitant, un bouton Qu'est-ce que c'est" 
+permet d'accéder au détails de cette zone de travail.
 A tout moment vous pouvez accéder aux boutons : 
 * "Aide" pour retrouver les liens vers la documentation de l'extension Physiocap. Ces liens 
 se trouvent aussi dans l'onglet "A propos".
