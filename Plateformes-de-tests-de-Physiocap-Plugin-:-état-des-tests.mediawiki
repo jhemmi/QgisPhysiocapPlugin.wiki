@@ -35,6 +35,7 @@ La version 1.4.0 testée est celle de Github.
     >> 1.3.0 Intra Gdal WGS84                26771 / 20854        12/12/2015    
     >> 1.3.2 Github     - Intra Gdal           663 / 446 i446     09/02/2016 OK    
     >> 1.4.0 (Fr et En Intra Gdal  )           663 / 446 i446     24/04/2016 OK TIPS GPS et toutes unites
+    >> 1.4.0 (dépot dernier TIPS )             663 / 446 i446     01/05/2016 OK TIPS
     ✝2.6 (Brighton)                                                -        
     >> 1.0 OK
 * Fedora 23 - 64 bits     
