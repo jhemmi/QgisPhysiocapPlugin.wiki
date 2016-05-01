@@ -12,8 +12,9 @@ La version 1.4.0 testée est celle de Github.
     >> Versions du Plugin testées      Points bruts/filtré intra  Date du test
 * Windows 8 (64 bits)    
     2.14.1-Essen (64 bits) 2.12.2     2.1.2   1.11.3    -         jhemmi.eu
-    >> 1.3.3 (Fr et En Intra SAGA )          1588 / 1612          03/04/2016   OK FR et Corrections EN
-    >> 1.4.0 (Fr et En Intra SAGA )          1588 / 1612          25/04/2016   OK TIPS
+    >> 1.3.3 (Fr et En Intra SAGA )           1588 / 1612         03/04/2016   OK FR et Corrections EN
+    >> 1.4.0 (Fr et En Intra SAGA )           1588 / 1612         25/04/2016   OK TIPS
+    >> 1.4.0 (dépot dernier TIPS )             663 / 446 i446     01/05/2016   OK TIPS
     2.12.3-Lyon (64 bits)  2.12.2     2.1.2   1.11.3    -         jhemmi.eu
     >> 1.3.2 (Fr et En Intra SAGA WGS84)     26770 / 20853 i3363  16/02/2016   OK FR et EN
    ✝2.12.1-Lyon (64 bits) 2.12.2     2.1.2   1.11.3    -          jhemmi.eu
@@ -42,6 +43,8 @@ La version 1.4.0 testée est celle de Github.
     2.10.1(Pisa)          2.10.99     2.2.2   2.0.1     -         jhemmi.eu      
     >> 1.3.0q Intra Gdal                      6577 / 4810         15/21/2015
     >> 1.3.2 (Fr et En Intra SAGA WGS84)     26770 / 20853 i3363  16/02/2016   OK version Zip
+    2.12.1(Lyon)          2.10.99     2.2.2   2.0.2     -         jhemmi.eu      
+    >> 1.4.0 (dépot dernier TIPS )             663 / 446 i446     01/05/2016 OK TIPS mais fond noir
 * Ubuntu  14.04.3 LTS (Trusty) - 64 bits    
     2.8.1 (Wien)          2.10.3      2.2.0   1.11.2    -         jhemmi.eu      
     >> 1.3.1 Dépot Qgis - Intra Gdal           663 / 446          19/12/2015     
