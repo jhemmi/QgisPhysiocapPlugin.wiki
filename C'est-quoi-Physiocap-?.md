@@ -1,3 +1,5 @@
+Pour une information exhaustive, prenez le temps de lire l'article Physiocap sur le site [Matevi](www.matevi-france.com)
+
 ### L'essentiel
 Physiocap est un capteur laser qui géolocalise des mesures de diamètres et du nombre de sarments d'une vigne. Ces mesures permettent de comparer des potentiels parcellaires entre eux, mais aussi de cartographier la vigueur et l'expression végétative de la vigne. Les actions impactées par ces analyses concernent la taille de la vigne, la fertilisation, les conduites sous le rang ou inter rang et votre affectation parcellaire. 
 
@@ -34,6 +36,3 @@ Une interpolation des points de chaque parcelle dans une image **intra parcellai
 Ces différents résultats (Inter ou Intra) permettent de de réaliser une interprétation agronomique. En réponse à la problématique envisagée, nous conseillons l'appui d'un agronome ou d'un technicien vigne averti pour utiliser les résultat de Physiocap.
 
 Le [manuel d'utilisation](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/QGIS-Physiocap-Plugin-usage-&-installation) détaille par l'exemple et des copies d'écran la simplicité d'utilisation.
-
-### A venir
-Un composeur d'impression sera inclus dans le plugin.
