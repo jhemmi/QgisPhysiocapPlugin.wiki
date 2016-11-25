@@ -1,11 +1,11 @@
-La méthode des tests mais tout d'abord les plateformes de tests (machines et version dans Qgis).
+La méthode des tests mais tout d'abord les plateformes de tests (machines et version dans QGIS).
 
-Toutes les installations Qgis sont réalisées en mode "installateur indépendant". Une version installée par OSGeo 2.12 a été testée, mais n'est pas décrite dans les plateformes de tests courantes.
-Le plugin nécessite une version 2.4 de Qgis au minimum.
+Toutes les installations QGIS sont réalisées en mode "installateur indépendant". Une version installée par OSGeo 2.12 a été testée, mais n'est pas décrite dans les plateformes de tests courantes.
+Le plugin nécessite une version 2.4 de QGIS au minimum.
 
 La version 1.3.0 testée est "identique" à 1.3.1 (qui ne contient que des améliorations de forme par rapport à 1.3.0)
-La version 1.3.2 testée est celle de Github ou celle du dépôt Qgis.
-La version 1.4.0 testée est celle de Github.
+La version 1.3.2 testée est celle de Githubs.
+La version 1.4.0 testée est celle de Github ou celle du dépôt QGIS.
 
 *Liste des systèmes d'exploitation de tests du projet
     QGIS                  Processing  SAGA    GDAL      Postgres  Testeur    
@@ -50,13 +50,15 @@ La version 1.4.0 testée est celle de Github.
     2.12.1(Lyon)          2.10.99     2.2.2   2.0.2     -         jhemmi.eu      
     >> 1.4.0 (dépôt dernier TIPS )             663 / 446 i446     01/05/2016 OK TIPS mais fond noir
 * Ubuntu  14.04.3 LTS (Trusty) - 64 bits    
+    2.8.6 (Wien)           2.6        2.2.0   1.11.3     -         jhemmi.eu
+    >> 1.4.0 (dépot)                          9327 / 5986 i5986   25/11/2016   OK
     2.8.1 (Wien)          2.10.3      2.2.0   1.11.2    -         jhemmi.eu      
     >> 1.3.1 Dépôt Qgis - Intra Gdal           663 / 446          19/12/2015     
     >> 1.3.2 (Zip - Histo - Intra Saga      )  663 / 446 i446     16/02/2016 OK ϕ apparaît comme un carré     
 * Lubuntu  14.04.3 LTS (Trusty) - 64 bits    
     2.14.1(Essen)          2.12.99    2.2.0   2.1.0    -         jhemmi.eu      
     >> 1.4.0 (dépôt dernier TIPS )             663 / 446 i446     14/11/2016 OK Inter 
-Intra KO version processing ou GDAL (voir issue 35)
+Intra KO version processing ou GDAL (voir issue 35 en cours)
 * Mac OS - OSX el capitan version 10.11.2
     2.6.1 (Brighton)      2.10.3      2.1.2   1.2.29    -         Malek     
     >> 1.3.2 Dépôt Qgis - Intra Saga           xx / yy    izzzz   08/04/2016     
