@@ -11,7 +11,7 @@ Les modifications peuvent être par exemple :
 
 ## L'utilisation de l'extension est globalement inchangé
 Après avoir traiter vos données du jour2, voici comment traite les données du jour3
-[Même usage pour filtrer vos données](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/version_1_5/Travail%20sur%20le%20donn%C3%A9es%20du%20troisieme%20jour.png)
+![Même usage pour filtrer vos données](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/version_1_5/Travail%20sur%20le%20donn%C3%A9es%20du%20troisieme%20jour.png)
 
 ## Entrez en mode édition du shapefile jour3/Diametre en mm
 Choisir dans le popup menu "Basculer en mode edition", puis utiliser les options de sélection (par exemple "Sélection des entités avec un polygone"). Dans le menu Editer, choisir "Déplacer l'entité" pour modifier la position des points sélectionnés ou "Supprimer les entités sélectionnées".
