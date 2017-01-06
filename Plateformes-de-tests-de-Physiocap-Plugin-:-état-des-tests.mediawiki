@@ -40,6 +40,7 @@ La version 1.4.0 testée est celle de Github ou celle du dépôt QGIS.
     >> 1.3.0 Intra Gdal WGS84                26771 / 20854        12/12/2015    
     >> 1.3.2 Github     - Intra Gdal           663 / 446 i446     09/02/2016 OK    
     >> 1.4.0 (Fr et En Intra Gdal  )           663 / 446 i446     24/04/2016 OK TIPS GPS et toutes unites
+    >> 1.5.Beta (Consolidation )               663 / 446 i446     05/01/2017 OK 
     >> 1.4.0 (dépôt dernier TIPS )             663 / 446 i446     01/05/2016 OK TIPS
     ✝2.6 (Brighton)                                                -        
     >> 1.0 OK
@@ -55,8 +56,10 @@ La version 1.4.0 testée est celle de Github ou celle du dépôt QGIS.
     2.8.1 (Wien)          2.10.3      2.2.0   1.11.2    -         jhemmi.eu      
     >> 1.3.1 Dépôt Qgis - Intra Gdal           663 / 446          19/12/2015     
     >> 1.3.2 (Zip - Histo - Intra Saga      )  663 / 446 i446     16/02/2016 OK ϕ apparaît comme un carré     
+    2.14.1 (Essen)        2.12.99     Non     2.1.0     9.5.2     jhemmi.eu
+    >> 1.5.Beta (Consolidation )               663 / 446 i446     05/01/2017 OK consolidation avec GDAL 2.1 
 * Lubuntu  14.04.3 LTS (Trusty) - 64 bits    
-    2.14.1(Essen)          2.12.99    2.2.0   2.1.0    -         jhemmi.eu      
+    2.14.1(Essen)          2.12.99    2.2.0   2.1.0    -          jhemmi.eu      
     >> 1.4.0 (dépôt dernier TIPS )             663 / 446 i446     14/11/2016 OK Inter 
 Intra KO version processing ou GDAL (voir issue 35 en cours)
 * Mac OS - OSX el capitan version 10.11.2
