@@ -4,8 +4,9 @@ Toutes les installations QGIS sont réalisées en mode "installateur indépendan
 Le plugin nécessite une version 2.4 de QGIS au minimum.
 
 La version 1.3.0 testée est "identique" à 1.3.1 (qui ne contient que des améliorations de forme par rapport à 1.3.0)
-La version 1.3.2 testée est celle de Githubs.
+La version 1.3.2 testée est celle de Github.
 La version 1.4.0 testée est celle de Github ou celle du dépôt QGIS.
+La version 1.5.beta testée est celle de Github.
 
 *Liste des systèmes d'exploitation de tests du projet
     QGIS                  Processing  SAGA    GDAL      Postgres  Testeur    
