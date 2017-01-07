@@ -13,13 +13,16 @@ La version 1.4.0 testée est celle de Github ou celle du dépôt QGIS.
 * Windows     
     2.14.3 a été testé par CM
 * Windows 8 (64 bits)    
+    2.18.0-LP (64 bits)    2.12.99    2.1.2   2.1.1     -         jhemmi.eu
+    >> 1.5.Beta (github)                       663 / 446  i446    07/01/2017   OK CONSOLIDATION SAGA
     2.14.8-LTR (64 bits)   2.12.99    2.1.2   2.1.1     -         jhemmi.eu
     >> 1.4.0 (dépot)                          9327 / 5986 i5986   25/11/2016   OK cf issue 36 clot
+    >> 1.5.Beta (github)                       663 / 446  i446    07/01/2017   OK CONSOLIDATION SAGA
     2.14.1-Essen (64 bits) 2.12.2     2.1.2   1.11.3    -         jhemmi.eu
     >> 1.3.3 (Fr et En Intra SAGA )           1588 / 1612         03/04/2016   OK FR et Corrections EN
     >> 1.4.0 (Fr et En Intra SAGA )           1588 / 1612         25/04/2016   OK TIPS
     >> 1.4.0 (dépot dernier TIPS )             663 / 446 i446     01/05/2016   OK TIPS
-    2.12.3-Lyon (64 bits)  2.12.2     2.1.2   1.11.3    -         jhemmi.eu
+   ✝2.12.3-Lyon (64 bits)  2.12.2     2.1.2   1.11.3    -         jhemmi.eu
     >> 1.3.2 (Fr et En Intra SAGA WGS84)     26770 / 20853 i3363  16/02/2016   OK FR et EN
    ✝2.12.1-Lyon (64 bits) 2.12.2     2.1.2   1.11.3    -          jhemmi.eu
     >> 1.3.2 (English Intra SAGA L93)        26770 / 20853        10/02/2016   OK 
