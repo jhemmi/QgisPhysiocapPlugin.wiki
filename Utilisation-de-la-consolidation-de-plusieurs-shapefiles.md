@@ -1,4 +1,4 @@
-Voici la description pour utiliser la consolidation de plusieurs shapefiles dans l'**extension Physiocap pour QGIS**. 
+Voici la description pour utiliser la consolidation de plusieurs shapefiles dans l'**extension Physiocap pour QGIS** en version de test (1.5Beta). 
 Il s'agit de permettre : 
 * des modifications de points dans les shapefile "Diamètre mm"
 * de les sauvegarder
