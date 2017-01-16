@@ -6,7 +6,7 @@ Le plugin nécessite une version 2.4 de QGIS au minimum.
 La version 1.3.0 testée est "identique" à 1.3.1 (qui ne contient que des améliorations de forme par rapport à 1.3.0)
 La version 1.3.2 testée est celle de Github.
 La version 1.4.0 testée est celle de Github ou celle du dépôt QGIS.
-La version 1.5.beta testée est celle de Github.
+Les versions 1.5.beta et 1.6.beta testées sont celles de Github.
 
 *Liste des systèmes d'exploitation de tests du projet
     QGIS                  Processing  SAGA    GDAL      Postgres  Testeur    
@@ -23,6 +23,7 @@ La version 1.5.beta testée est celle de Github.
     >> 1.3.3 (Fr et En Intra SAGA )           1588 / 1612         03/04/2016   OK FR et Corrections EN
     >> 1.4.0 (Fr et En Intra SAGA )           1588 / 1612         25/04/2016   OK TIPS
     >> 1.4.0 (dépot dernier TIPS )             663 / 446 i446     01/05/2016   OK TIPS
+    >> 1.6.Beta (github)                       663 / 446  i446    16/01/2017   OK Cible/Affichage/Thematiques
    ✝2.12.3-Lyon (64 bits)  2.12.2     2.1.2   1.11.3    -         jhemmi.eu
     >> 1.3.2 (Fr et En Intra SAGA WGS84)     26770 / 20853 i3363  16/02/2016   OK FR et EN
    ✝2.12.1-Lyon (64 bits) 2.12.2     2.1.2   1.11.3    -          jhemmi.eu
@@ -44,8 +45,9 @@ La version 1.5.beta testée est celle de Github.
     >> 1.3.0 Intra Gdal WGS84                26771 / 20854        12/12/2015    
     >> 1.3.2 Github     - Intra Gdal           663 / 446 i446     09/02/2016 OK    
     >> 1.4.0 (Fr et En Intra Gdal  )           663 / 446 i446     24/04/2016 OK TIPS GPS et toutes unites
-    >> 1.5.Beta (Consolidation )               663 / 446 i446     05/01/2017 OK 
     >> 1.4.0 (dépôt dernier TIPS )             663 / 446 i446     01/05/2016 OK TIPS
+    >> 1.5.Beta (Consolidation )               663 / 446 i446     05/01/2017 OK 
+    >> 1.6.Beta (s)                            663 / 446  i446    16/01/2017   OK Cible/Affichage/Thematiques
     ✝2.6 (Brighton)                                                -        
     >> 1.0 OK
 * Fedora 23 - 64 bits     
@@ -61,8 +63,8 @@ La version 1.5.beta testée est celle de Github.
     >> 1.3.1 Dépôt Qgis - Intra Gdal           663 / 446          19/12/2015     
     >> 1.3.2 (Zip - Histo - Intra Saga      )  663 / 446 i446     16/02/2016 OK ϕ apparaît comme un carré     
     2.14.1 (Essen)        2.12.99     Non     2.1.0     9.5.2     jhemmi.eu
-    >> 1.5.Beta (Consolidation )               663 / 446 i446     05/01/2017 OK consolidation avec GDAL 2.1 
-* Lubuntu  14.04.3 LTS (Trusty) - 64 bits    
+    >> 1.5.Beta (Consolidation)                663 / 446 i446     05/01/2017 OK consolidation avec GDAL 2.1 
+* Lubuntu  14.04.3 LTS (Trusty)  - 64 bits    
     2.14.1(Essen)          2.12.99    2.2.0   2.1.0    -          jhemmi.eu      
     >> 1.4.0 (dépôt dernier TIPS )             663 / 446 i446     14/11/2016 OK Inter 
 Intra KO version processing ou GDAL (voir issue 35 en cours)
