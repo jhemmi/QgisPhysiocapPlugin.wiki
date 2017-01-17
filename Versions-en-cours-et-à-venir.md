@@ -1,4 +1,4 @@
-La dernière version est décrite dans l'encadré gris en bas du document. Elle est déposé dans le dépôt Qgis.
+La dernière version est décrite en bas du document. Sauf en cours de test, elle est déposée dans le dépôt Qgis.
  
 La **Version 1.0** est la version initiale : testé et distribuable. Elle permet de sauvegarder les paramètres utilisateurs. La gestion des cas erreurs est précise.
 
@@ -22,7 +22,6 @@ Modification de forme pour la livraison du plugins dans le dépôt standard Qgis
 
 Pour la **Version 1.3.1 Intra**, intégration du calcul Intra parcellaire par 
 interpolation :
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Points majeurs : 
 - Apparition d'un répertoire "raster" dans l'arbre d'un projet Physiocap
 - Création d'un sous groupe pour les entités Intra parcellaires - Attribut 
@@ -37,9 +36,7 @@ Points mineurs :
 - la couche Vitesse n'est plus affichée que si elle est demandé dans Affichage.
 
 Cette version est testée sur deux plateforme Windows et trois plateformes Linux.
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-----------------------------------------------------------------------------------
 Évolutions de la **Version 1.3.2** (févier 2016)
 * Traduction anglaise
 * Correction de l'ensemble des encodages de chaînes en Python
