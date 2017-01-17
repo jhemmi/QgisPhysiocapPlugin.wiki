@@ -60,7 +60,7 @@ Cette version est testée sur deux plateforme Windows et trois plateformes Linux
 * Consolidation des modifications de shapefiles pour fusion et prise en compe dans Inter et Intra
 * Correction de l'issu 35 (sous linux,avec Gdal > 2.1.0, un algorithme avait changé d'interface).
 
-Évolutions prévues pour la **Version 1.6** (en cours janvier 2017)
+Évolutions prévues pour la **Version 1.6 CONSOLIDATION** (en cours janvier 2017)
 * Consolidation des modifications de shapefiles pour fusion et prise en compte dans Inter et Intra
 * Amélioration des choix dans Affichage
 * Possibilité de nommer ses thématiques
