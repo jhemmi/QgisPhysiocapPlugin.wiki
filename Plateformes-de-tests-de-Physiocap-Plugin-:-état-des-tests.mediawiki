@@ -70,8 +70,7 @@ Cible/Affichage/Thematiques/iso
     >> 1.6.0 Beta (Zip)                        663 / 446 i446     05/01/2017 OK English  
 * Lubuntu  14.04.3 LTS (Trusty)  - 64 bits    
     2.14.1(Essen)          2.12.99    2.2.0   2.1.0    -          jhemmi.eu      
-    >> 1.4.0 (dépôt dernier TIPS )             663 / 446 i446     14/11/2016 OK Inter 
-Intra KO version processing ou GDAL (voir issue 35 en cours)
+    >> 1.4.0 (dépôt dernier TIPS )             663 / 446 i446     14/11/2016 OK Inter Intra KO version processing ou GDAL (voir issue 35 en cours)
 * Mac OS - OSX el capitan version 10.11.2
     2.6.1 (Brighton)      2.10.3      2.1.2   1.2.29    -         Malek     
     >> 1.3.2 Dépôt Qgis - Intra Saga           xx / yy    izzzz   08/04/2016     
