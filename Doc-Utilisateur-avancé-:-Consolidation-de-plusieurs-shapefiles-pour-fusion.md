@@ -2,8 +2,8 @@ Voici la description pour utiliser la consolidation de plusieurs shapefiles dans
 Il s'agit de permettre : 
 * des modifications de points dans les shapefile "Diamètre mm"
 * de les sauvegarder
-* d'en faire un shapefile de consolidation global
-* de réaliser des traitements inter et intra parcellaires sur la donnée modifiée.
+* de les fusionner en un shapefile de consolidation global
+* de réaliser des traitements inter et intra parcellaires sur la donnée fusionnée.
 
 Les modifications peuvent être par exemple : 
 * des déplacements de points en cas de capture GPS médiocre, 
@@ -48,7 +48,7 @@ Déposer la CONSOLIDATION dans le groupe Consolidation
 ![Glissez](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/version_1_5/Glissez%20votre%20shape%20CONSOLIDATION%20dans%20le%20%20groupe%20Consolidation.png)
 
 ## Activer les traitements Inter puis Intra pour la CONSOLIDATION
-Passez dans l'onglet "Parcelles" et avant d'activer "Rafraîchir les données vecteurs", cocher l'option Consolidation.
+Passez dans l'onglet "Parcelles" et avant d'activer "Rafraîchir les données vecteurs", cocher "Uniquement Consolidation". Cette option peut être décochée pour sélectionner de nouveaux les diamètres issus de la filtration. 
 
 ![Choisir CONSOLIDATION](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/version_1_5/Coher%20%22option%20consolidation%22%20et%20Choisir%20CONSOLIDATION.png)
 Choisir le bouton Inter puis Intra.
