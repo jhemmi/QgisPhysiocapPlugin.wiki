@@ -3,6 +3,7 @@
 Voici l'ensemble des documentations sur l'extension Physiocap pour Qgis:
 * [C'est quoi Physiocap](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/C'est-quoi-Physiocap-%3F)
 * [Installation & usage](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/Qgis-Physiocap-Plugin-usage-&-installation)
+* [C'est quoi la Consolidation](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/Doc-Utilisateur-avanc%C3%A9-:-Consolidation-de-plusieurs-shapefiles-pour-fusion)
 * [Versions](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/Versions-en-cours-et-%C3%A0-venir)
 * [Plateforme de tests](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/Plateformes-de-tests-de-Physiocap-Plugin-:-%C3%A9tat-des-tests)
 
