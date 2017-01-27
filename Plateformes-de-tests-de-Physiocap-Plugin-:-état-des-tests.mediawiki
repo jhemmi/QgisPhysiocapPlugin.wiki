@@ -15,8 +15,7 @@ Les versions 1.5.beta et 1.6.beta testées sont celles de Github ou d'un Zip.
     2.14.3 a été testé par CM >> 1.4.0 (dépot)
 * Windows 8 (64 bits)    
     2.18.0-LP (64 bits)    2.12.99    2.1.2   2.1.1     -         jhemmi.eu
-    >> 1.6.Beta (zip)                          663 / 446  i446    17/01/2017   en cours English 
-Cible/Affichage/Thematiques/iso
+    >> 1.6.1.Beta (zip)                        663 / 446  i446    17/01/2017   en cours English Cible/Affichage/Thematiques/iso
     >> 1.5.Beta (github)                       663 / 446  i446    07/01/2017   OK CONSOLIDATION SAGA
     2.14.8-LTR (64 bits)   2.12.99    2.1.2   2.1.1     -         jhemmi.eu
     >> 1.5.Beta (github)                       663 / 446  i446    07/01/2017   OK CONSOLIDATION SAGA
@@ -44,6 +43,7 @@ Cible/Affichage/Thematiques/iso
     >> 1.x 1.3.0    => Saga version < 2.1.0 force utilisation de GDAL : Interpolation OK
 * Fedora 20 (Heisenbug)    
     2.8.1 (Wien)          2.10.3      2.0.8   1.10.1    9.3.6     jhemmi.eu      
+    >> 1.6.2Beta (Consolidation)               663 / 446  i446    16/01/2017 OK Correction thematique et CONSOLIDATION
     >> 1.6.Beta (Consolidation)                663 / 446  i446    16/01/2017 OK Cible/Affichage/Thematiques/Calcul Iso et English
     >> 1.5.Beta (Consolidation )               663 / 446 i446     05/01/2017 OK 
     >> 1.4.0 (dépôt dernier TIPS )             663 / 446 i446     01/05/2016 OK TIPS
