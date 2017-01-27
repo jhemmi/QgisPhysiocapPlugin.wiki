@@ -1,16 +1,23 @@
 Voici la description pour utiliser la consolidation de plusieurs shapefiles dans l'**extension Physiocap pour QGIS** en version de test (1.5Beta). 
 Il s'agit de permettre : 
-* des modifications de points dans les shapefile "Diamètre mm"
+* des modifications de points dans les shapefile "Diamètre mm" (shapefile de données filtrées sans vitese nulle)
 * de les sauvegarder
 * de les fusionner en un shapefile de consolidation global
-* de réaliser des traitements inter et intra parcellaires sur la donnée fusionnée.
+* de réaliser des traitements inter et intra parcellaires sur cette donnée fusionnée.
 
 Les modifications peuvent être par exemple : 
-* des déplacements de points en cas de capture GPS médiocre, 
+* des déplacements de points en cas de capture GPS médiocre (cas de rangs proches qui se superposent) 
 * des remplacements lors d'une nouvelle capture (la précédente s'avérant fausse)
 
-A la fin de la procédure, l'organisation des répertoires sera la suivante
+A la fin de la procédure, l'organisation des répertoires pourra être la suivante
 ![shapefiles](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/version_1_5/Capture%20du%202017-01-05%2014:01:12.png) 
+
+-----------------------------------------------------------------------------------------------------
+Il est plus simple de mettre chaque modification dans un seul et même repertoire en vue de la fusion.
+
+Le seule contrainte pour retrouver ses données dans le mode Consolidation est :  
+**Le shapefile de fusion devra être ouvert dans le projet QGIS et déposé dans un groupe CONSOLIDATION**.
+-----------------------------------------------------------------------------------------------------
 
 L'utilisation de l'extension est globalement inchangée ; l'utilisateur doit savoir réaliser des opérations QGIS Standard (éditer un shapefile, sauver le shapefile modifié dans un répertoire spécifique, fusionner des shapefile créer un groupe, déposer un shapefile dans un groupe)
 
@@ -19,12 +26,12 @@ Après avoir traité et modifié vos données du "jour2", voici comment traiter 
 ![Même usage pour filtrer vos données](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/version_1_5/Travail%20sur%20le%20donn%C3%A9es%20du%20troisieme%20jour.png)
 Rien n'a changé
 
-## Entrer en mode édition du shapefile "jour3/Diamètre en mm"
+## Passer en mode édition du shapefile "jour3/Diamètre en mm"
 Choisir dans le popup menu "Basculer en mode édition", puis utiliser les options de sélection (par exemple "Sélection des entités avec un polygone"). Dans le menu Editer, choisir "Déplacer l'entité" pour modifier la position des points sélectionnés ou "Supprimer les entités sélectionnées".
 
-**_De nombreuses autres possibilités de modification sont offertes par QGIS_**.
+**_De nombreuses autres possibilités (par exemple Ouvrir la table d'attributs pour retrouver une période de temps et la sélectionner pour le déplacer ou la détruire) sont offertes par QGIS_**.
 
-A la fin de vos modifications, vous devez sauver votre travail. Vous allez déposer dans un nouveau shapefile dans un répertoire "Consolidation chaque jour". Ce répertoire doit être créé par vous même dans votre espace projet (au même niveau que chaque "journée" de traitement - dans notre exemple dans ~data/exemple)
+A la fin de vos modifications, vous devez sauver votre travail. Vous allez déposer dans un nouveau shapefile dans un répertoire de votre choix. Ce répertoire doit être créé par vous même dans votre espace projet (au même niveau que chaque "journée" de traitement - dans notre exemple dans ~data/exemple)
 ![Sauver les modifications](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/version_1_5/Editer%20pour%20modifier%20Diametre%20du%20jour%203%20et%20enregistrer%20sous%20la%20selection.png)
 
 ## Fusionner les différents shapefiles modifiés en un seul nommé CONSOLIDATION
@@ -40,11 +47,11 @@ Penser à cocher le type de shapefile "Point"
 ![Choix des répertoires pour la fusion](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/version_1_5/Choix%20des%20repertoires.png)
 Le shapefile CONSOLIDATION de consolidation globale est créé.
 
-## Préparer un groupe Consolidation et déposer la CONSOLIDATION dans ce groupe
-Toujours des actions standard de QGIS, créez un groupe Consolidation (bouton droit dans la zone de gestion des couches)
+## Préparer un groupe CONSOLIDATION et déposer la donnée consolidée et fusionnée (ouvert dans QGIS) dans ce groupe.
+Toujours des actions standard de QGIS, créez un groupe CONSOLIDATION (bouton droit dans la zone de gestion des couches)
 ![créer un groupe](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/version_1_5/Ajouter%20un%20groupe%20et%20nommer%20consolidation.png)
 
-Déposer la CONSOLIDATION dans le groupe Consolidation
+Déposer la donnée consolidée dans ce groupe CONSOLIDATION
 ![Glissez](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/version_1_5/Glissez%20votre%20shape%20CONSOLIDATION%20dans%20le%20%20groupe%20Consolidation.png)
 
 ## Activer les traitements Inter puis Intra pour la CONSOLIDATION
@@ -56,6 +63,5 @@ Choisir le bouton Inter puis Intra.
 ![Intra](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/version_1_5/Intra%20d%C3%A9roule%20aussi%20sur%20la%20consolidation.png)
 
 ## Conclusion
-Voici l'organisation finale des données 
+Voici pour exemple une organisation finale des données 
 ![A la fin](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/version_1_5/Organisation%20des%20donn%C3%A9es.png)
-
