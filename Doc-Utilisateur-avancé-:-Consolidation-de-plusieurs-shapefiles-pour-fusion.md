@@ -12,12 +12,8 @@ Les modifications peuvent être par exemple :
 A la fin de la procédure, l'organisation des répertoires pourra être la suivante
 ![shapefiles](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/version_1_5/Capture%20du%202017-01-05%2014:01:12.png) 
 
------------------------------------------------------------------------------------------------------
-Il est plus simple de mettre chaque modification dans un seul et même repertoire en vue de la fusion.
-
-Le seule contrainte pour retrouver ses données dans le mode Consolidation est :  
-**Le shapefile de fusion devra être ouvert dans le projet QGIS et déposé dans un groupe CONSOLIDATION**.
------------------------------------------------------------------------------------------------------
+> > > Il est plus simple de mettre chaque modification dans un seul et même repertoire en vue de la fusion.
+> > > Le seule contrainte pour retrouver ses données dans le mode Consolidation est que **le shapefile de fusion soit  ouvert dans le projet QGIS et déposé dans un groupe CONSOLIDATION**.
 
 L'utilisation de l'extension est globalement inchangée ; l'utilisateur doit savoir réaliser des opérations QGIS Standard (éditer un shapefile, sauver le shapefile modifié dans un répertoire spécifique, fusionner des shapefile créer un groupe, déposer un shapefile dans un groupe)
 
@@ -65,3 +61,7 @@ Choisir le bouton Inter puis Intra.
 ## Conclusion
 Voici pour exemple une organisation finale des données 
 ![A la fin](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/version_1_5/Organisation%20des%20donn%C3%A9es.png)
+
+***
+
+***
