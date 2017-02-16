@@ -1,5 +1,5 @@
-QGIS Physiocap Extension installation & utilisation (version 1.6.3). La version de ce document en Anglais n'existe pas. Par contre, l'extension est traduite est anglais depuis 1.3.2 (exception of several Tips) et en Italien depuis 1.6.3).  
-_Physiocap QGIS plugin installation & usage (1.6.3) is not translate in English. The plugin except several Tips is translate in English and Italian._
+QGIS Physiocap Extension installation & utilisation (version 1.6.3). La version de ce document en Anglais n'existe pas. Par contre, l'extension est traduite est anglais depuis 1.3.2 (exception of several Tips) et en Italien depuis 1.6.3.  
+_Physiocap QGIS plugin installation & usage (1.6.3) is not translate in English nor in Italian. The plugin except several Tips is translate in English and Italian._
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 L'extension est compatible avec les versions 2.4 à 2.18 de QGIS. Ne pas basculer 
