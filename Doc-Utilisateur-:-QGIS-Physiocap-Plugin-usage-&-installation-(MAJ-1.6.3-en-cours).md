@@ -24,7 +24,7 @@ _Réalisez simplement une mise à jour si une version précédente est déjà in
 Trouvez dans les extensions non installés, celle de Physiocap. Sélectionnez-là et cliquez sur le bouton Installer (en bas à droite).
 ![Extensions non installées](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Physiocap%20Non%20Installe.png)
 
-Dans la fenêtre des extensions installées, vérifiez que la version est bien 1.6.3 (et non 1.3.1 comme sur la copie d'écran.
+Dans la fenêtre des extensions installées, vérifiez que la version est bien 1.6.3 (et non 1.3.1 comme sur la copie d'écran ci dessous).
 ![version](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Plugin%20Physiocap%20Version.png) 
 
 Dans la barre d'outils, l'icone !["Phy"](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/icon.png) permet de lancer Physiocap Analyseur. Dans le menu Extension, le menu Physiocap permet aussi d’accéder à Physiocap Analyseur.
@@ -119,8 +119,10 @@ Après le choix du contour et du jeu de mesures, vous lancez le traitement par l
 Depuis la version 1.6, la case à cocher "Uniquement CONSOLIDATION" permet de 
 retrouver des données consolidées (modifiées car la donnée brute était en 
 erreur). Vous pouvez trouvez toutes les explications de cette notion de 
-consolidation dans ce document spécifique. L'utilisation de la CONSOLIDATION 
-est pour des utilisateurs avancés. Elle nécessite quelques connaissances QGIS.
+consolidation dans [ce document spécifique](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/Doc-Utilisateur-avanc%C3%A9-:-Consolidation-de-plusieurs-shapefiles-pour-fusion). L'utilisation 
+de la CONSOLIDATION est destinée aux utilisateurs avancés. Elle nécessite 
+quelques connaissances QGIS et surtout d'être sûr de la pertinaence des corrections
+de données brutes.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 ![Onglet Parcelles après](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Moyenne%20Inter%20-%20Documentation%20Utilisateur%20-%20V1.4.0.png)
