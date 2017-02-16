@@ -16,7 +16,7 @@ Dans la suite de ce document les versions précisées concernent les version de 
 
 ## Installation de l'extension (plugin) 
 
-Depuis la version 1.3.1, l'extension s'installe depuis le dépôt standard de QGIS (version >= 2.4).
+L'extension s'installe depuis le dépôt standard de QGIS (version >= 2.4).
 L'[outils d'installation des extensions](http://docs.qgis.org/2.14/fr/docs/user_manual/plugins/plugins.html) est accessible depuis le menu Extension, sous menu "Installer/Gérer les extensions"
 
 _Réalisez simplement une mise à jour si une version précédente est déjà installée._
@@ -32,15 +32,15 @@ Dans la barre d'outils, l'icone !["Phy"](https://github.com/jhemmi/QgisPhysiocap
 Si vous n'avez jamais installé aucune extension sous QGIS, ouvrir le menu Extension, puis "Installer/Gérer les extensions" (onglet "Paramètres") et vérifiez que vous pointer vers le dépôt standard de QGIS.
 ![dépôt standard de QGIS.](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Ecran%20Parametres%20Extensions.png)
 
-Depuis la version 1.3.1, il est nécessaire d'installer le plugin Processing (qui est installé par défaut avec QGIS). Si vous avez un menu "Traitement", Processing est installé. Sinon installez ou cochez le plugin Processing (même démarche que pour le plugin Physiocap).
+Il est nécessaire d'installer le plugin Processing (qui est installé par défaut avec QGIS). Si vous avez un menu "Traitement", Processing est installé. Sinon installez ou cochez le plugin Processing (même démarche que pour le plugin Physiocap).
  
-Note : l'extension tourne sous QGIS > 2.4. Aucune installation de librairie Python n'est requise. Celles présentent dans QGIS 2 sont suffisantes (ogr, csv, numpy, mapplotlib, shutil, qgis, saga et pyQT4). 
+Note : Aucune installation de librairie Python n'est requise. Celles présentent dans QGIS 2 sont suffisantes (ogr, csv, numpy, mapplotlib, shutil, qgis, saga et pyQT4). 
 
 ## Utilisation
 
 ### Vos repères et outils
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Depuis la version 1.4.0, une aide contextuelle (TIPS) est disponible.
+Une aide contextuelle (TIPS) est disponible.
 En caractère noir, elle concerne les onglets et les boutons.
 En vert, il s'agit d'une aide sur un écran de saisie que vous pointez.
 En vert, les "TIPS" concernent une zone de saisie. En vert italique, il s'agit 
@@ -49,7 +49,7 @@ un bouton "Qu'est-ce que c'est" détaille cette partie de l'écran.
 A tout moment vous pouvez accéder aux boutons : 
 * "Aide" pour retrouver les liens vers la documentation de l'extension Physiocap. Ces liens 
 se trouvent aussi dans l'onglet "A propos".
-* "Fermer" pour quitter l'extension 
+* "Fermer" pour quitter l'extension.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Dans les journaux (la log) QGIS, deux onglets (Physiocap Information - visible au tiers haut dans la copie d'écran de l'onglet Paramètres et Physiocap Erreurs) permettent de suivre le déroulement du traitement et d'éventuelles erreurs). La Log QGIS peut être visualisée en appuyant sur l'icone !["Log"](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Icone_log.png) à bas à droite ou par le menu Vues => Panneaux => Journal des messages. 
