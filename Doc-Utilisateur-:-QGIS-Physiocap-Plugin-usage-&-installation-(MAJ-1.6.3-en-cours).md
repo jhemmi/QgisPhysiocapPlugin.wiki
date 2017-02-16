@@ -100,13 +100,21 @@ Dans l'onglet Histogrammes, vous devez demander la création des histogrammes av
 Dans l'onglet Parcelles, vous devez rafraîchir la liste avant de demander le calcul des moyennes Inter parcellaire ou Intra Parcellaire à partir d'un contour des parcelles qui vous intéressent et d'un jeu de mesures à comparer.
 ***Le shapefile de Contour doit être ouvert dans QGIS - Menu Couche => Ajouter un vecteur et donnez le nom de votre shapefile de contour***. Choisissez un contour avec la même projection que celle demandée lors des traitements initiaux.
 Vous pouvez efficacement, vous appuyer sur le couche Vitesse pour dessiner vos contours. Une photo aérienne (accessible par l'extension "OpenLayers Plugin") est le meilleur support pour être précis au rang.
-![Onglet Parcelle avant](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%20%201.3.1%20Rafraichir%20Parcelles.png)
+![Onglet Parcelle avant](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Rafraichir%20les%20parcelles.png)
 
 Le bouton "Rafraîchir la liste des vecteurs" permet de lister les polygones de contours disponibles dans votre projet QGIS mais aussi le jeu de mesures à comparer (shapefiles de points) qui serviront de  base au calcul des moyennes. Le jeu de données de point est identifié par le nom du projet Physiocap.
 
 Le champ de la moyenne Inter parcellaire est le champ de votre contour qui désigne le mieux vos données et que vous désirerez voir avec vos moyennes. Il sera affichable dans vos thématiques ou compte rendu dans l'attribut NOM_PHY.
 
 Après le choix du contour et du jeu de mesures, vous lancez le traitement par le bouton "Moyenne Inter Parcellaire". 
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Depuis la version 1.6, la case à cocher "Uniquement CONSOLIDATION" permet de 
+retrouver des données consolidées (modifiées car la donnée brute était en 
+erreur). Vous pouvez trouvez toutes les explications de cette notion de 
+consolidation dans ce document spécifique. L'utilisation de la CONSOLIDATION 
+est pour des utilisateurs avancés. Elle nécessite quelques connaissances QGIS.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 ![Onglet Parcelles après](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Moyenne%20Inter%20-%20Documentation%20Utilisateur%20-%20V1.4.0.png)
 
