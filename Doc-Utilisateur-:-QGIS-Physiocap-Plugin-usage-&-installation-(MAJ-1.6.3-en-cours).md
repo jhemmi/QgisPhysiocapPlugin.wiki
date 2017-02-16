@@ -2,9 +2,10 @@ QGIS Physiocap Extension installation & utilisation (version 1.6.3). La version 
 _Physiocap QGIS plugin installation & usage (1.6.3) is not translate in English nor in Italian. The plugin (except several Tips) is translate in English and in Italian._
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-L'extension est compatible avec les versions 2.4 à 2.18 de QGIS. Nous conseillons
-l'utilisation de QGIS 2.14 LTR.
-Ne pas basculer vers QGIS 3 si vous voulez utiliser l'extension Physiocap pour QGIS.
+L'extension est compatible avec les versions 2.4 à 2.18 de QGIS. Nous 
+conseillons l'utilisation de QGIS 2.14 LTR.
+Ne pas basculer vers QGIS 3 si vous voulez utiliser l'extension Physiocap
+pour QGIS.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Voici la documentation de l'extension Physiocap pour QGIS qui permet de traiter les données brutes du [capteur Physiocap](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/C'est-quoi-Physiocap-%3F) et de visualiser les résultats filtrés sous QGIS. 
