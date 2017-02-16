@@ -65,7 +65,7 @@ Dans l'onglet Params (visible à droite dans la copie d'écran ci dessus), vous 
 - Le Répertoire des données brutes (MIDs bruts issus du capteur).
 - En option, vous pouvez choisir de chercher les MIDs dans les sous répertoires.
 - Le Répertoire des données cibles (fichier et sous répertoires créés par l'extension (par défaut, ce repertoire est le même que celui des données brutes)
-- Le nom de votre projet Physiocap (c'est une session de calcul) qui sert de répertoire de base pour le stockage des résultats, de préfixe pour les fichiers générées et pour nommer le groupe dans le panneau de couches QGIS. ***Un nom concis et un préfixe "PHY_" est conseillé***.
+- Le nom de votre projet Physiocap _(un projet Physiocap est une session de calcul qui est décrit par un paramétrage de filtration)_ qui sert de répertoire de base pour le stockage des résultats, de préfixe pour les fichiers générées et pour nommer le groupe dans le panneau de couches QGIS. ***Un nom concis et un préfixe "PHY_" est conseillé***.
 - Choisir votre projection en L93 ou en GPS. Tous les shapefiles générés sont nommés en finissant par "_PROJECTION.shp" (par exemple _L93.shp).
 - Les cartes de points et polygones sont générées au format shapefile uniquement.
 - Les filtres permettant de nettoyer les données brutes. Utilisez les TIPS pour préciser chaque champ.
@@ -182,8 +182,8 @@ Vos choix d'affichages seront activés lors du prochain calcul.
 
 ![Onglet Affichage](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Choix%20affichages.png)
 
-
-_**Le "projet QGIS" n'est pas sauvé, mais vous pouvez le faire vous même (à vous de gérer la conservation des répertoires de calcul et des shapefile utilisés).**_
+##  Organiser votre projet QGIS
+Le "projet QGIS" n'est pas sauvé, mais vous pouvez le faire vous même (à vous de gérer la conservation des répertoires de calcul et des shapefile utilisés). Nous conseillons de déposer votre projet sur répertoire cible de votre projet Physiocap.
 
 ##  Vos retours et votre contribution
 L'extension Physiocap pour QGIS est open source. Il est important de faire vos retours de tests ou propositions d'améliorations directement [sur les issues sur GitHub](https://github.com/jhemmi/QgisPhysiocapPlugin/issues). N'oubliez pas de [contribuer (coordonnées pour un virement à jhemmi.eu)](https://sites.google.com/a/jhemmi.eu/objectifs/tarifs) si l'extension vous est utile. Vous pourrez ainsi apparaître dans l'onglet "A propos".
