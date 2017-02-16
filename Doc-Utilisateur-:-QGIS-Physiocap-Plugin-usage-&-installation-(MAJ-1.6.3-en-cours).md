@@ -45,7 +45,7 @@ se trouvent aussi dans l'onglet "A propos".
 * "Fermer" pour quitter l'extension 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Dans les journaux (la log) QGIS, deux onglets (Physiocap Information - visible au tiers haut dans la copie d'écran de l'onglet Paramètres et Physiocap Erreurs) permettent de suivre le déroulement du traitement et d'éventuelles erreurs). La Log QGIS peut être visualisée en appuyant sur l'icone !["Log"](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/DOC_USER/Icone_log.png) à bas à droite ou par le menu Vues => Panneaux => Journal des messages. 
+Dans les journaux (la log) QGIS, deux onglets (Physiocap Information - visible au tiers haut dans la copie d'écran de l'onglet Paramètres et Physiocap Erreurs) permettent de suivre le déroulement du traitement et d'éventuelles erreurs). La Log QGIS peut être visualisée en appuyant sur l'icone !["Log"](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Icone_log.png) à bas à droite ou par le menu Vues => Panneaux => Journal des messages. 
 
 Pour activer Physiocap Analyseur,ouvrir QGIS & activer l'icone Physiocap (en haut à gauche sur la copie d'écran de l'onglet Paramètres). Vous pouvez aussi utiliser le menu Extension et le sous menu Physiocap. Dans le dialogue Physiocap, vous pouvez accéder aux onglets Params, Synthèse, Histos, Parcelles, Affichage, A propos.
 
@@ -71,9 +71,9 @@ _La barre d'avancement indique 100 % à la fin des traitements._
 ### Organisation des fichiers
 Cette description n'est pas à connaitre, car vous retrouvez l'ensemble de ces données directement dans les onglets. Durant l'exécution, l'extension crée le répertoire "Nom projet Physiocap" (en cas d'existence du répertoire, il est créé un répertoire Nom projet Physiocap (puis Nom projet Physiocap(1), le plus haut chiffre est la dernière itération de calcul).
 Dans cette racine, l'extension crée les répertoires et les fichiers suivants (même organisation et nommage que l'outil PHYSIOCAP_V8 du CIVC):
-![Arbre de données](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Organisation%20des%20fichiers%20de%20chaque%20projet%20Physiocap.png)
+![Arbre de données](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Organisation%20cible.png)
 
-A la racine, vous trouvez le fichier de synthèse du traitement : nom-projet-physiocap_resulat.txt (en bleu dans la copie d'écran ci dessus).
+A la racine des données créées, vous trouvez le fichier de synthèse du traitement : nom-projet-physiocap_resulat.txt (en bleu dans la copie d'écran ci dessus).
 - "fichier_sources" contient la copie des données sources brutes (fichiers MID) et une version en csv "nom-projet-physiocap_RAW.cvs" qui contient les mesures brutes (copie de tous les MIDs).
 - "fichier_textes" contient deux cvs "nom-projet-physiocap_OUT.cvs" données filtrées et moyennées et "nom-projet-physiocap_OUT0.cvs" données sans filtre (les vitesses nulles sont conservées). Les autres cvs sont utiles pour le calcul des histogrammes ("nbsarm*" et "diam*" tous les nombres de sarments et les diamètres bruts et filtrés). "Erreur.cvs" contient la trace des erreurs que vous pouvez aussi retrouver dans la log Physiocap Erreur.
 - "histogrammes" contient les fichiers image des histogrammes des sarments, des diamètres bruts et des diamètres filtrés.
