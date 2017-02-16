@@ -1,21 +1,21 @@
-Voici la description pour utiliser la consolidation de plusieurs shapefiles dans l'**extension Physiocap pour QGIS** en version de test (1.5Beta). 
-Il s'agit de permettre : 
+Voici la description de la notion de consolidation de plusieurs shapefiles dans l'**extension Physiocap pour QGIS**. 
+Il s'agit de permettre : s
 * des modifications de points dans les shapefiles "Diamètre mm" (shapefile de données filtrées sans vitese nulle)
-* de les "sauvegarder sous"
+* d'enregistrer ces modifications par le menu "Sauvegarder sous"
 * de les fusionner en un shapefile de consolidation global
-* de réaliser des traitements Inter et Intra parcellaires sur cette donnée fusionnée.
+* de réaliser des traitements Inter et Intra parcellaires sur cette nouvelle donnée consolidée et fusionnée.
 
 Les modifications peuvent être par exemple : 
 * des déplacements de points en cas de capture GPS médiocre (cas de rangs proches qui se superposent) 
-* des remplacements de points lors d'une nouvelle capture (la précédente s'avérant fausse)
+* des remplacements de points lors d'une nouvelle capture (la précédente s'étant avérer fausse ou insuffisante)
 
-> > > à la différence de l'extension Physiocap, ce module de Consolidation suppose des utilisateurs qui comprennent leurs actions sous QGIS.
+> > > à la différence de l'extension Physiocap, ce module de Consolidation suppose des utilisateurs qui maîtrisent leurs actions sous QGIS.
 
 A la fin de la procédure, l'organisation des répertoires pourra être la suivante
-![shapefiles](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/version_1_5/Capture%20du%202017-01-05%2014:01:12.png) 
+![shapefiles](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Repertoire%20final.png) 
 
 > > > Il est plus simple de mettre chaque modification dans un seul et même repertoire en vue de la fusion.
-> > > Le seule contrainte pour retrouver ses données dans le mode Consolidation est que **le shapefile de fusion soit  ouvert dans le projet QGIS et déposé dans un groupe CONSOLIDATION**.
+> > > Le seule contrainte pour retrouver ses données dans le mode Consolidation est que **le shapefile de fusion soit ouvert dans le projet QGIS et déposé dans un groupe CONSOLIDATION**.
 
 L'utilisation de l'extension est globalement inchangée ; l'utilisateur doit savoir réaliser des opérations QGIS Standard (éditer un shapefile, sauver le shapefile modifié dans un répertoire spécifique, fusionner des shapefile créer un groupe, déposer un shapefile dans un groupe)
 
