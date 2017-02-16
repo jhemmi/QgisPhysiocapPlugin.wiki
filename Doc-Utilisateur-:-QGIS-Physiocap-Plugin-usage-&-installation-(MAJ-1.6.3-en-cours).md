@@ -76,7 +76,7 @@ La sauvegarde des derniers paramètres saisies est effectuée à chaque exécuti
 _La barre d'avancement indique 100 % à la fin des traitements._
 
 ### Organisation des fichiers
-Cette description n'est pas à connaitre, car vous retrouvez l'ensemble de ces données directement dans les onglets. Durant l'exécution, l'extension crée le répertoire "Nom projet Physiocap" (en cas d'existence du répertoire, il est créé un répertoire Nom projet Physiocap (puis Nom projet Physiocap(1), le plus haut chiffre est la dernière itération de calcul).
+Cette description n'est pas à connaitre, car vous retrouvez l'ensemble de ces données directement dans QGIS. Durant l'exécution, l'extension crée le répertoire "Nom projet Physiocap" (en cas d'existence du répertoire, il est créé un répertoire Nom projet Physiocap (puis Nom projet Physiocap(1), le plus haut chiffre est la dernière itération de calcul).
 Dans cette racine, l'extension crée les répertoires et les fichiers suivants (même organisation et nommage que l'outil PHYSIOCAP_V8 du CIVC):
 ![Arbre de données](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Organisation%20cible.png)
 
@@ -86,9 +86,9 @@ A la racine des données créées, vous trouvez le fichier de synthèse du trait
 - "histogrammes" contient les fichiers image des histogrammes des sarments, des diamètres bruts et des diamètres filtrés.
 - "shapefile" contient les deux fichiers shapefiles résultants du filtrage des données brutes (avec ou sans 0).
 Ce répertoire contient un sous répertoire INTER_PARCELLAIRE qui contient les shapefile de moyennes et de points de chaque parcelle.
-- depuis 1.3.1, un répertoire "IntraParcelles" contient les rasters et le shapefile d'isoligne de chaque parcelle.
+- un répertoire "IntraParcelles" contient les rasters et le shapefile d'isoligne de chaque parcelle.
 
-_Dans le cas, où vous choisissez un répertoire cible spécifique, toutes les données décrites ci dessus se trouve dans ce répertoire cible. Seul les MID d'origine ne sont pas dans cle répertoire cible._
+_Dans le cas, où vous choisissez un répertoire cible spécifique, toutes les données décrites ci dessus se trouve dans ce répertoire cible._
 
 **Dans panneaux de couches de QGIS, les shapefiles créés sont dans un groupe qui porte le nom du projet Physiocap**. L'organisation est semblable à celle des fichiers.
 
@@ -113,19 +113,19 @@ Le bouton "Rafraîchir la liste des vecteurs" permet de lister les polygones de 
 
 Le champ de la moyenne Inter parcellaire est le champ de votre contour qui désigne le mieux vos données et que vous désirerez voir avec vos moyennes. Il sera affichable dans vos thématiques ou compte rendu dans l'attribut NOM_PHY.
 
-Après le choix du contour et du jeu de mesures, vous lancez le traitement par le bouton "Moyenne Inter Parcellaire". 
-
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Depuis la version 1.6, la case à cocher "Uniquement CONSOLIDATION" permet de 
 retrouver des données consolidées (modifiées car la donnée brute était en 
 erreur). Vous pouvez trouvez toutes les explications de cette notion de 
 consolidation dans [ce document spécifique](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/Doc-Utilisateur-avanc%C3%A9-:-Consolidation-de-plusieurs-shapefiles-pour-fusion). L'utilisation 
 de la CONSOLIDATION est destinée aux utilisateurs avancés. Elle nécessite 
-quelques connaissances QGIS et surtout d'être sûr de la pertinaence des corrections
-de données brutes.
+quelques connaissances QGIS et surtout d'être sûr de la pertinence des 
+corrections sur les données brutes.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-![Onglet Parcelles après](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Moyenne%20Inter%20-%20Documentation%20Utilisateur%20-%20V1.4.0.png)
+Après le choix du contour et du jeu de mesures, vous lancez le traitement par le bouton "Moyenne Inter Parcellaire". 
+
+![Onglet Parcelles après](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Moyenne%20Inter.png)
 
 Dans panneaux de couches de QGIS :  
 * dans le groupe du projet Physiocap, il est ajouté un shapefile des points de mesures incluses chaque parcelle. 
@@ -144,40 +144,45 @@ Pour le rayon des mesures que vous voulez interpoler : plus vos captures sont pr
 La taille du pixel règle le grain de l'image interpolée. 1 mètre en Lambert 93 est l'optimum.
 
 Le paramétrage des isolignes tient compte des min et max de vos données. Choisissez un nombre d'isolignes (4 ou 5 est le bon compromis). L'extension calcule la distance optimale entre les interlignes.
-
+Depuis la version 1.6.3, vous pouvez choisir aussi que ce soit l'écartement entre isolignes qui determine la distance entre les isolignes. 
 _Vous pouvez préciser les min et max proposés pour "centrer" vos isolignes sur votre cœur de données._
 
-![Onglet Parcelle après Intra Diamètre](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%20%201.3.1%20Intra%20Parcelles.png)
+![Onglet Parcelle après Intra Diamètre](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Intra%20Parcelles.png)
 
 Pour voir les différences Intra parcellaire, vous pouvez ouvrir les "Propriétés" du raster (bouton droit sur l'entités dans le Panneau des Couches). "Charger" les min et max de cette image (bouton en bas à droite de la copie d'écran). Choisissez "Discret" dans le choix "interpolation des couleurs" (en haut à gauche). Conservez le mode "Intervalles égaux" et 4 ou 5 classes (en haut à droite). Rafraîchir l'affichage par le bouton "Classer" puis "Appliquer". L'affichage deviendra optimal pour comprendre les différences dans cette parcelle.
 
-![Proprité raster](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%20%201.3.1%20Rafraichir%20Thematiques.png)
+![Propriétés raster](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Rafraichir%20Thematiques.png)
 
 _Pour comparer plusieurs intra parcellaire entre elles, utilisez la même démarche pour un intra global de l'ensemble de vos parcelles et appliquez cette nouvelle propriété aux raster de chaque parcelle._ 
 
 Réitérez votre interpolation pour les sarments ou la biomasse (choisir le champ à interpoler).
 Dans le panneaux des couches affichez l'ensemble de vos calcul Intra Parcelaire regroupé par thèmes.
 
-![Pour les sarments](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%20%201.3.1%20Intra%20Parcelles%20Sarments.png)
+![Pour les sarments](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Intra%20Parcelles%20Sarments.png)
 
-Dans chaque cas les isolignes sont calculées. Ces shapefiles sont dans le groupe PROJET_CHAMP_INTRA.
+Dans chaque cas, les isolignes spécifiques sont calculées. Ces shapefiles sont dans le groupe PROJET_CHAMP_INTRA.
 
 ### Onglet Affichages
-Cet onglet vous permet de choisir les couches à afficher en fin des traitements. Il est organisé pour les 3 cas suivants :
+Cet onglet vous permet de choisir les couches à afficher en fin des traitements. Il est organisé pour les 4 cas suivants :
 * calculs initiaux et filtrage 
-* résultats Inter parcellaire
+* résultats des moyennes Inter parcellaire
+* détail pour chaque parcelle
 * images Intra parcellaire
 
-Vos choix seront activés lors du prochain calcul.
+Dans cet onglet et à droite de chaque affichage, vous trouvez le noms des thématiques (styles et libellés) utilisés par l'extension pour décorer vos couches.  
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Depuis la version 1.6, si vous choisissez de prendre en main vos propres 
+thématiques, le nom des thématiques devient modifiable. Attention, ce 
+changement est destiné aux utilisateurs avancés de QGIS.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-![Onglet Affichage](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%20%201.3.1%20Choix%20Affichage.png)
+Vos choix d'affichages seront activés lors du prochain calcul.
 
-A droite de chaque affichage, vous trouvez le nom de thématique utilisé par l'extension Physiocap.
+![Onglet Affichage](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Choix%20affichages.png)
 
-_En bas de l'onglet, vous pouvez choisir de prendre la main sur ces thématiques. Vous n'utilisez alors pas les thématiques de l'extension, mais leurs copies dans votre propre répertoire. Vous pourrez ainsi les affiner et les utilisez par la suite._
 
-Le "projet QGIS" n'est pas sauvé, mais vous pouvez le faire vous même (à vous de gérer la conservation des répertoires de calcul et des shapefile utilisés).
+_**Le "projet QGIS" n'est pas sauvé, mais vous pouvez le faire vous même (à vous de gérer la conservation des répertoires de calcul et des shapefile utilisés).**_
 
 ##  Vos retours et votre contribution
-L'extension Physiocap pour QGIS est open source. Il est important de faire vos retours de tests ou proposition d'améliorations directement [sur les issues sur GitHub](https://github.com/jhemmi/QgisPhysiocapPlugin/issues). N'oubliez pas de [contribuer](https://plus.payname.fr/jhemmi?type=9xwqt) si l'extension vous est utile. Vous pourrez ainsi apparaître dans l'onglet "A propos".
+L'extension Physiocap pour QGIS est open source. Il est important de faire vos retours de tests ou propositions d'améliorations directement [sur les issues sur GitHub](https://github.com/jhemmi/QgisPhysiocapPlugin/issues). N'oubliez pas de [contribuer (coordonnées pour un virement à jhemmi.eu)](https://sites.google.com/a/jhemmi.eu/objectifs/tarifs) si l'extension vous est utile. Vous pourrez ainsi apparaître dans l'onglet "A propos".
 Enfin vous pouvez "liker" [l'extension Physiocap dans QGIS.](http://plugins.qgis.org/plugins/PhysiocapAnalyseur/)
