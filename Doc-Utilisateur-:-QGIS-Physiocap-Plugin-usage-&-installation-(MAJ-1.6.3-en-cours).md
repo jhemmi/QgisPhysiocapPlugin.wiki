@@ -17,7 +17,7 @@ _Réalisez simplement une mise à jour si une version précédente est déjà in
 Trouvez dans les extensions non installés, celle de Physiocap. Sélectionnez-là et cliquez sur le bouton Installer (en bas à droite).
 ![Extensions non installées](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Physiocap%20Non%20Installe.png)
 
-Dans la fenêtre des extensions installées, vérifiez que la version est bien 1.6.3
+Dans la fenêtre des extensions installées, vérifiez que la version est bien 1.6.3 (et non 1.3.1 comme sur la copie d'écran.
 ![version](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Plugin%20Physiocap%20Version.png) 
 
 Dans la barre d'outils, l'icone !["Phy"](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/icon.png) permet de lancer Physiocap Analyseur. Dans le menu Extension, le menu Physiocap permet aussi d’accéder à Physiocap Analyseur.
@@ -36,9 +36,9 @@ Note : l'extension tourne sous QGIS > 2.4. Aucune installation de librairie Pyth
 Depuis la version 1.4.0, une aide contextuelle (TIPS) est disponible.
 En caractère noir, elle concerne les onglets et les boutons.
 En vert, il s'agit d'une aide sur un écran de saisie que vous pointez.
-En vert, les "Tips" concernent une zone de saisie. En vert italique, il s'agit d'astuces
-contextuelles. Enfin, dans les zones des écrans le nécessitant, un bouton Qu'est-ce que c'est" 
-permet d'accéder au détails de cette zone de travail.
+En vert, les "TIPS" concernent une zone de saisie. En vert italique, il s'agit 
+d'astuces contextuelles. Enfin, dans les zones des écrans le nécessitant, 
+un bouton "Qu'est-ce que c'est" détaille cette partie de l'écran.
 A tout moment vous pouvez accéder aux boutons : 
 * "Aide" pour retrouver les liens vers la documentation de l'extension Physiocap. Ces liens 
 se trouvent aussi dans l'onglet "A propos".
