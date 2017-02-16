@@ -90,7 +90,7 @@ A la racine des données créées, vous trouvez le fichier de synthèse du trait
 Ce répertoire contient un sous répertoire INTER_PARCELLAIRE qui contient les shapefile de moyennes et de points de chaque parcelle.
 - un répertoire "IntraParcelles" contient les rasters et le shapefile d'isoligne de chaque parcelle.
 
-_Dans le cas, où vous choisissez un répertoire cible spécifique, toutes les données décrites ci dessus se trouve dans ce répertoire cible._
+_Dans le cas où vous choisissez un répertoire cible spécifique, toutes les données décrites ci dessus se trouvent dans ce répertoire cible._
 
 **Dans panneaux de couches de QGIS, les shapefiles créés sont dans un groupe qui porte le nom du projet Physiocap**. L'organisation est semblable à celle des fichiers.
 
