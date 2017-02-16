@@ -9,28 +9,26 @@ Les modifications peuvent être par exemple :
 * des déplacements de points en cas de capture GPS médiocre (cas de rangs proches qui se superposent) 
 * des remplacements de points lors d'une nouvelle capture (la précédente s'étant avérer fausse ou insuffisante)
 
-> > > à la différence de l'extension Physiocap, ce module de Consolidation suppose des utilisateurs qui maîtrisent leurs actions sous QGIS.
 
-A la fin de la procédure, l'organisation des répertoires pourra être la suivante
-![shapefiles](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Repertoire%20final.png) 
+> > Il est plus simple de mettre chaque modification dans un seul et même repertoire en vue de la fusion.
+> > Le seule contrainte pour retrouver ses données dans le mode Consolidation est que **le shapefile de fusion soit ouvert dans le projet QGIS et déposé dans un groupe CONSOLIDATION**.
 
-> > > Il est plus simple de mettre chaque modification dans un seul et même repertoire en vue de la fusion.
-> > > Le seule contrainte pour retrouver ses données dans le mode Consolidation est que **le shapefile de fusion soit ouvert dans le projet QGIS et déposé dans un groupe CONSOLIDATION**.
+A la différence de l'extension Physiocap, ce module de Consolidation suppose des utilisateurs qui maîtrisent leurs actions sous QGIS. L'utilisation de l'extension est globalement inchangée ; l'utilisateur doit savoir réaliser des opérations QGIS Standard (éditer un shapefile, sauver le shapefile modifié dans un répertoire spécifique, fusionner des shapefile créer un groupe, déposer un shapefile dans un groupe)
 
-L'utilisation de l'extension est globalement inchangée ; l'utilisateur doit savoir réaliser des opérations QGIS Standard (éditer un shapefile, sauver le shapefile modifié dans un répertoire spécifique, fusionner des shapefile créer un groupe, déposer un shapefile dans un groupe)
+## Filtrer les données capturées pour les deux JOUR_1 et JOUR_2 
+Aucun changement dans l'utilisation du module de fitration, voici les données brutes des deux journées :+1: 
+![Même usage pour filtrer vos données](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Fin%20Filtration.png)
 
-## Filtrer les données pour le jour3
-Après avoir traité et modifié vos données du "jour2", voici comment traiter les données du jour3
-![Même usage pour filtrer vos données](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/version_1_5/Travail%20sur%20le%20donn%C3%A9es%20du%20troisieme%20jour.png)
-Rien n'a changé
-
-## Passer en mode édition du shapefile "jour3/Diamètre en mm"
-Choisir dans le popup menu "Basculer en mode édition", puis utiliser les options de sélection (par exemple "Sélection des entités avec un polygone"). Dans le menu Editer, choisir "Déplacer l'entité" pour modifier la position des points sélectionnés ou "Supprimer les entités sélectionnées".
+## Passer en mode édition du shapefile "JOUR_1/Diamètre en mm"
+Choisir dans le popup menu "Basculer en mode édition", puis utiliser les options de sélection (par exemple "Sélection des entités avec un polygone"). 
+![Selection poly](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Selection%20Ploygone.png)
+Dans le menu Editer, choisir "Déplacer l'entité" pour modifier la position des points sélectionnés ou dans notre exemple "Supprimer les entités sélectionnées".
+![Supprimer selection](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Supprimer %20selection.png)
 
 **_De nombreuses autres possibilités (par exemple Ouvrir la table d'attributs pour retrouver une période de temps et la sélectionner pour le déplacer ou la détruire) sont offertes par QGIS_**.
 
-A la fin de vos modifications, vous devez sauver votre travail. Vous allez déposer dans un nouveau shapefile dans un répertoire de votre choix. Ce répertoire doit être créé par vous même dans votre espace projet (au même niveau que chaque "journée" de traitement - dans notre exemple dans ~data/exemple)
-![Sauver les modifications](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/version_1_5/Editer%20pour%20modifier%20Diametre%20du%20jour%203%20et%20enregistrer%20sous%20la%20selection.png)
+A la fin de vos modifications, vous devez sauver votre travail. Vous allez déposer dans un nouveau shapefile dans un répertoire de votre choix. Ce répertoire doit être créé par vous même dans votre espace projet (au même niveau que chaque "journée" de traitement - dans notre exemple dans "~data/cible/POUR FUSION")
+![Sauver les modifications](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Enregistrer%20sous%20pour%20fusion.png)
 
 ## Fusionner les différents shapefiles modifiés en un seul nommé CONSOLIDATION
 Il s'agit d'un traitement standard de QGIS qui additionne les données de tous les shapefile d'un répertoire dans un nouveau shapefile. 
