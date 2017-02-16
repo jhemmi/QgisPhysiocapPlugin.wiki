@@ -47,7 +47,7 @@ se trouvent aussi dans l'onglet "A propos".
 
 Dans les journaux (la log) QGIS, deux onglets (Physiocap Information - visible au tiers haut dans la copie d'écran de l'onglet Paramètres et Physiocap Erreurs) permettent de suivre le déroulement du traitement et d'éventuelles erreurs). La Log QGIS peut être visualisée en appuyant sur l'icone !["Log"](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/DOC_USER/Icone_log.png) à bas à droite ou par le menu Vues => Panneaux => Journal des messages. 
 
-Pour activer Physiocap Analyseur,ouvrir QGIS & activer l'icone Physiocap (en haut à gauche sur la copie d'écran de l'onglet Paramètres). Vous pouvez aussi utiliser le menu Extension et le sous menu Physiocap. Dans le dialogue Physiocap, vous pouvez accéder aux onglets Paramètres, Synthèse, Histogrammes, Inter, A propos.
+Pour activer Physiocap Analyseur,ouvrir QGIS & activer l'icone Physiocap (en haut à gauche sur la copie d'écran de l'onglet Paramètres). Vous pouvez aussi utiliser le menu Extension et le sous menu Physiocap. Dans le dialogue Physiocap, vous pouvez accéder aux onglets Params, Synthèse, Histos, Parcelles, Affichage, A propos.
 
 ### Onglet Params
 ![Onglet Params](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Filtrer%20les%20donn%C3%A9es.png)
@@ -94,10 +94,10 @@ La synthèse commence par une liste des MIDs pris en compte. Cette liste peut vo
 
 ### Onglet Histogrammes
 Dans l'onglet Histogrammes, vous devez demander la création des histogrammes avant de lancer le traitement. Les derniers histogrammes sont affichés.
-![Onglet Histogrammes](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%201.2%20Histogrammes.png)
+![Onglet Histogrammes](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Histogrammes.png)
 
 ### Onglet Parcelles (partie Inter)
-Dans l'onglet Parcelles, vous devez rafraîchir la liste avant de demander le calcul des moyennes inter parcellaire ou Intra Parcellaire à partir d'un contour des parcelles qui vous intéressent et d'un jeu de mesures à comparer.
+Dans l'onglet Parcelles, vous devez rafraîchir la liste avant de demander le calcul des moyennes Inter parcellaire ou Intra Parcellaire à partir d'un contour des parcelles qui vous intéressent et d'un jeu de mesures à comparer.
 ***Le shapefile de Contour doit être ouvert dans QGIS - Menu Couche => Ajouter un vecteur et donnez le nom de votre shapefile de contour***. Choisissez un contour avec la même projection que celle demandée lors des traitements initiaux.
 Vous pouvez efficacement, vous appuyer sur le couche Vitesse pour dessiner vos contours. Une photo aérienne (accessible par l'extension "OpenLayers Plugin") est le meilleur support pour être précis au rang.
 ![Onglet Parcelle avant](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%20%201.3.1%20Rafraichir%20Parcelles.png)
