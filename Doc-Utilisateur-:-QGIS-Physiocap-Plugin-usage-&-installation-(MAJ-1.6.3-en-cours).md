@@ -50,15 +50,16 @@ Dans les journaux (la log) QGIS, deux onglets (Physiocap Information - visible a
 Pour activer Physiocap Analyseur,ouvrir QGIS & activer l'icone Physiocap (en haut à gauche sur la copie d'écran de l'onglet Paramètres). Vous pouvez aussi utiliser le menu Extension et le sous menu Physiocap. Dans le dialogue Physiocap, vous pouvez accéder aux onglets Paramètres, Synthèse, Histogrammes, Inter, A propos.
 
 ### Onglet Params
-![Onglet Params](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Cr%C3%A9er%20contour%20-%20Documentation%20Utilisateur%20-%20V1.4.0.png)
+![Onglet Params](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Filtrer%20les%20donn%C3%A9es.png)
 
 Dans l'onglet Params (visible à droite dans la copie d'écran ci dessus), vous pouvez préciser vos paramètres  pour les calculs : 
 - Le Répertoire des données brutes (MIDs bruts issus du capteur).
 - En option, vous pouvez choisir de chercher les MIDs dans les sous répertoires.
-- Le nom de votre projet Physiocap qui sert de répertoire de base pour le stockage des résultats, de préfixe pour les fichiers générées et pour nommer le groupe dans le panneau de couches QGIS. ***Un nom concis et un préfixe "PHY_" est conseillé***.
+- Le Répertoire des données cibles (fichier et sous répertoires créés par l'extension (par défaut, ce repertoire est le même que celui des données brutes)
+- Le nom de votre projet Physiocap (c'est une session de calcul) qui sert de répertoire de base pour le stockage des résultats, de préfixe pour les fichiers générées et pour nommer le groupe dans le panneau de couches QGIS. ***Un nom concis et un préfixe "PHY_" est conseillé***.
 - Choisir votre projection en L93 ou en GPS. Tous les shapefiles générés sont nommés en finissant par "_PROJECTION.shp" (par exemple _L93.shp).
 - Les cartes de points et polygones sont générées au format shapefile uniquement.
-- Les filtres permettant de nettoyer les données brutes.
+- Les filtres permettant de nettoyer les données brutes. Utilisez les TIPS pour préciser chaque champ.
 - Calculs détaillés : précisez si les informations du vignoble doivent être prises en compte pour un calcul détaillé (ce choix est optionnel).
 
 La sauvegarde des derniers paramètres saisies est effectuée à chaque exécution du calcul.
@@ -70,7 +71,7 @@ _La barre d'avancement indique 100 % à la fin des traitements._
 ### Organisation des fichiers
 Cette description n'est pas à connaitre, car vous retrouvez l'ensemble de ces données directement dans les onglets. Durant l'exécution, l'extension crée le répertoire "Nom projet Physiocap" (en cas d'existence du répertoire, il est créé un répertoire Nom projet Physiocap (puis Nom projet Physiocap(1), le plus haut chiffre est la dernière itération de calcul).
 Dans cette racine, l'extension crée les répertoires et les fichiers suivants (même organisation et nommage que l'outil PHYSIOCAP_V8 du CIVC):
-![Arbre de données](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Organisation%20des%20fichiers%20de%20chaque%20projet%20Physiocap.png)
+![Arbre de données](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Organisation%20des%20fichiers%20de%20chaque%20projet%20Physiocap.png)
 
 A la racine, vous trouvez le fichier de synthèse du traitement : nom-projet-physiocap_resulat.txt (en bleu dans la copie d'écran ci dessus).
 - "fichier_sources" contient la copie des données sources brutes (fichiers MID) et une version en csv "nom-projet-physiocap_RAW.cvs" qui contient les mesures brutes (copie de tous les MIDs).
@@ -80,14 +81,16 @@ A la racine, vous trouvez le fichier de synthèse du traitement : nom-projet-phy
 Ce répertoire contient un sous répertoire INTER_PARCELLAIRE qui contient les shapefile de moyennes et de points de chaque parcelle.
 - depuis 1.3.1, un répertoire "IntraParcelles" contient les rasters et le shapefile d'isoligne de chaque parcelle.
 
+_Dans le cas, où vous choisissez un répertoire cible spécifique, toutes les données décrites ci dessus se trouve dans ce répertoire cible. Seul les MID d'origine ne sont pas dans cle répertoire cible._
+
 **Dans panneaux de couches de QGIS, les shapefiles créés sont dans un groupe qui porte le nom du projet Physiocap**. L'organisation est semblable à celle des fichiers.
 
-Trois thématiques sont ouvertes dans QGIS et sont mises en forme avec les styles qui se trouvent dans $HOME/.qgis2/python/plugins/physiocap_analyseur/modeleQgis. Le détails des thématiques utilisées est décrit dans l'onglet Affichage.
+Trois thématiques sont ouvertes dans QGIS et sont mises en forme avec les styles qui se trouvent dans $HOME/.qgis2/python/plugins/physiocap_analyseur/modeleQgis. Le détail des thématiques utilisées est décrit dans l'onglet Affichage.
 
 ### Onglet Synthèse
 Dans l'onglet Synthèse, vous pouvez consulter le "résultat" du dernier traitement effectué.
-![Onglet Synthèse](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%201.2%20Synthese.png)
-La synthèse commence par une liste des MIDs pris en compte. Cette liste peut vous permettre d'identifier des doublons car pourhttps://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Version%20%201.3.1%20Choix%20Affichage.png chaque MID, il est présenté date et heure de début et fin de capture, moyenne de vitesse et sarment. Lorsque ces informations sont identiques, il s'agit de MID en doublons.
+![Onglet Synthèse](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Synthese.png)
+La synthèse commence par une liste des MIDs pris en compte. Cette liste peut vous permettre d'identifier des doublons car pour chaque MID, il est présenté date et heure de début et fin de capture, moyenne de vitesse et sarment. Lorsque ces informations sont identiques, il s'agit de MID en doublons.
 
 ### Onglet Histogrammes
 Dans l'onglet Histogrammes, vous devez demander la création des histogrammes avant de lancer le traitement. Les derniers histogrammes sont affichés.
