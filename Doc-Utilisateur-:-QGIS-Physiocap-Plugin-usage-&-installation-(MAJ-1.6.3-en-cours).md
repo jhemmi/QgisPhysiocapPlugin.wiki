@@ -1,5 +1,5 @@
-QGIS Physiocap Extension installation & utilisation (version 1.6.3). La version de ce document en Anglais n'existe pas. Par contre, l'extension est traduite est anglais depuis 1.3.2 (exception of several Tips).  
-_Physiocap QGIS plugin installation & usage (1.6.3) is not translate in English. The plugin except several Tips is translate in English._
+QGIS Physiocap Extension installation & utilisation (version 1.6.3). La version de ce document en Anglais n'existe pas. Par contre, l'extension est traduite est anglais depuis 1.3.2 (exception of several Tips) et en Italien depuis 1.6.3).  
+_Physiocap QGIS plugin installation & usage (1.6.3) is not translate in English. The plugin except several Tips is translate in English and Italian._
 
 Voici la documentation de l'extension Physiocap pour QGIS qui permet de traiter les données brutes du [capteur Physiocap](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/C'est-quoi-Physiocap-%3F) et de visualiser les résultats filtrés sous QGIS. 
 
@@ -12,12 +12,12 @@ _Préambule : si vous manquez de données de test, un petit jeu fictif est dispo
 Depuis la version 1.3.1, l'extension s'installe depuis le dépôt standard de QGIS (version >= 2.4).
 L'[outils d'installation des extensions](http://docs.qgis.org/2.14/fr/docs/user_manual/plugins/plugins.html) est accessible depuis le menu Extension, sous menu "Installer/Gérer les extensions"
 
-_Réalisez simplement une mise à jour si la version 1.2.1 est déjà installée._
+_Réalisez simplement une mise à jour si une version précédente est déjà installée._
 
 Trouvez dans les extensions non installés, celle de Physiocap. Sélectionnez-là et cliquez sur le bouton Installer (en bas à droite).
 ![Extensions non installées](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Physiocap%20Non%20Installe.png)
 
-Dans la fenêtre des extensions installées, vérifiez que la version est bien 1.3.1
+Dans la fenêtre des extensions installées, vérifiez que la version est bien 1.6.3
 ![version](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Plugin%20Physiocap%20Version.png) 
 
 Dans la barre d'outils, l'icone !["Phy"](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/icon.png) permet de lancer Physiocap Analyseur. Dans le menu Extension, le menu Physiocap permet aussi d’accéder à Physiocap Analyseur.
