@@ -15,17 +15,17 @@ L'[outils d'installation des extensions](http://docs.qgis.org/2.14/fr/docs/user_
 _Réalisez simplement une mise à jour si une version précédente est déjà installée._
 
 Trouvez dans les extensions non installés, celle de Physiocap. Sélectionnez-là et cliquez sur le bouton Installer (en bas à droite).
-![Extensions non installées](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Physiocap%20Non%20Installe.png)
+![Extensions non installées](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Physiocap%20Non%20Installe.png)
 
 Dans la fenêtre des extensions installées, vérifiez que la version est bien 1.6.3
-![version](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Plugin%20Physiocap%20Version.png) 
+![version](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Plugin%20Physiocap%20Version.png) 
 
 Dans la barre d'outils, l'icone !["Phy"](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/icon.png) permet de lancer Physiocap Analyseur. Dans le menu Extension, le menu Physiocap permet aussi d’accéder à Physiocap Analyseur.
 
 Si vous n'avez jamais installé aucune extension sous QGIS, ouvrir le menu Extension, puis "Installer/Gérer les extensions" (onglet "Paramètres") et vérifiez que vous pointer vers le dépôt standard de QGIS.
-![dépôt standard de QGIS.](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/Ecran%20Parametres%20Extensions.png)
+![dépôt standard de QGIS.](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Ecran%20Parametres%20Extensions.png)
 
-Avec 1.3.1, il est nécessaire d'installer le plugin Processing (qui est installé par défaut avec QGIS). Si vous avez un menu "Traitement", Processing est installé. Sinon installez ou cochez le plugin Processing (même démarche que pour le plugin Physiocap).
+Depuis la version 1.3.1, il est nécessaire d'installer le plugin Processing (qui est installé par défaut avec QGIS). Si vous avez un menu "Traitement", Processing est installé. Sinon installez ou cochez le plugin Processing (même démarche que pour le plugin Physiocap).
  
 Note : l'extension tourne sous QGIS > 2.4. Aucune installation de librairie Python n'est requise. Celles présentent dans QGIS 2 sont suffisantes (ogr, csv, numpy, mapplotlib, shutil, qgis, saga et pyQT4). 
 
@@ -33,7 +33,7 @@ Note : l'extension tourne sous QGIS > 2.4. Aucune installation de librairie Pyth
 
 ### Vos repères et outils
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Avec la version 1.4.0, une aide contextuelle (TIPS) est disponible.
+Depuis la version 1.4.0, une aide contextuelle (TIPS) est disponible.
 En caractère noir, elle concerne les onglets et les boutons.
 En vert, il s'agit d'une aide sur un écran de saisie que vous pointez.
 En vert, les "Tips" concernent une zone de saisie. En vert italique, il s'agit d'astuces
@@ -43,9 +43,7 @@ A tout moment vous pouvez accéder aux boutons :
 * "Aide" pour retrouver les liens vers la documentation de l'extension Physiocap. Ces liens 
 se trouvent aussi dans l'onglet "A propos".
 * "Fermer" pour quitter l'extension 
-* "OK" pour lancer une itération de calculs dans un nouveau projet Physiocap.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
 
 Dans les journaux (la log) QGIS, deux onglets (Physiocap Information - visible au tiers haut dans la copie d'écran de l'onglet Paramètres et Physiocap Erreurs) permettent de suivre le déroulement du traitement et d'éventuelles erreurs). La Log QGIS peut être visualisée en appuyant sur l'icone ! à bas à droite ou par le menu Vues => Panneaux => Journal des messages. 
 
