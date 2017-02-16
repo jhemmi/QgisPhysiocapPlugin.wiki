@@ -125,15 +125,15 @@ quelques connaissances QGIS et surtout d'être sûr de la pertinence des
 corrections sur les données brutes.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Après le choix du contour et du jeu de mesures, vous lancez le traitement par le bouton "Moyenne Inter Parcellaire". 
+Après le choix du contour et du jeu de mesures, vous lancez le traitement par le bouton "Moyennes Inter Parcellaire". 
 
 ![Onglet Parcelles après](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Moyenne%20Inter.png)
 
 Dans panneaux de couches de QGIS :  
 * dans le groupe du projet Physiocap, il est ajouté un shapefile des points de mesures incluses chaque parcelle. 
-* en haut du panneaux de couche, un shapefile PROJET_PHYSIOCAP_MOYENNE_INTER_nom_contour permet de visualiser les moyennes spécifiques de chaque parcelle.
+* en haut du panneaux de couche, un shapefile PROJET_PHYSIOCAP_MOYENNE_INTER_nom_contour permet de montrer les étiquettes des moyennes spécifiques de chaque parcelle.
 
-Dans l'onglet Parcelles de l'extension Physiocap, le bouton Intra est devenu accessible.
+Dans l'onglet Parcelles de l'extension Physiocap, le bouton "Images Intra Parcellaire" est devenu accessible.
 
 ### Onglet Parcelles (partie Intra)
 Dans l'onglet Parcelles et seulement après le calcul de "Moyenne Inter Parcellaire", la zone Intra parcellaire devient accessible. 
