@@ -45,7 +45,7 @@ A la fin de vos modifications, vous devez sauver votre travail. Vous allez dépo
 ![Sauver les modifications](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Enregistre%20sous%20pour%20fusion.png)
 
 ## Passer en mode édition du shapefile "JOUR_2/Diamètre en mm"
-Choisir dans le popup menu "Basculer en mode édition", rechercher les heures des captures convenables à conserver (pour notre exemple).
+Choisir dans le popup menu "Basculer en mode édition", rechercher les heures des captures convenables à conserver. Pour cet exemple, nous ouvrons les Propriétés et définissons une étiquette qui montre l'heure de chaque point.
 
 ![Afficher les heures](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Afficher%20les%20heures.png)
 
