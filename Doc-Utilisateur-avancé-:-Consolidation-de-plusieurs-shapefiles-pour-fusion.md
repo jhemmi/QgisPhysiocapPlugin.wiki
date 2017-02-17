@@ -41,7 +41,8 @@ Dans le menu Editer, on aurait pu choisir de "Déplacer l'entité" pour modifier
 ![Supprimer selection](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Supprimer%20selection.png)
 
 A la fin de vos modifications, vous devez sauver votre travail. Vous allez déposer dans un nouveau shapefile dans un répertoire de votre choix. Ce répertoire doit être créé par vous même dans votre espace projet (au même niveau que chaque "journée" de traitement - dans notre exemple dans "~data/cible/POUR FUSION")
-![Sauver les modifications](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Enregistrer%20sous%20pour%20fusion.png)
+
+![Sauver les modifications](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Enregistre%20sous%20pour%20fusion.png)
 
 ## Passer en mode édition du shapefile "JOUR_2/Diamètre en mm"
 Choisir dans le popup menu "Basculer en mode édition", rechercher les heures des captures convenables.
