@@ -45,17 +45,18 @@ A la fin de vos modifications, vous devez sauver votre travail. Vous allez dépo
 ![Sauver les modifications](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Enregistre%20sous%20pour%20fusion.png)
 
 ## Passer en mode édition du shapefile "JOUR_2/Diamètre en mm"
-Choisir dans le popup menu "Basculer en mode édition", rechercher les heures des captures convenables.
+Choisir dans le popup menu "Basculer en mode édition", rechercher les heures des captures convenables à conserver (pour notre exemple).
+
 ![Afficher les heures](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Afficher%20les%20heures.png)
 
 Sélectionner dans la table d'attributs ces horaires.
 ![Selection des heures](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Selectionner%20les%20heures.png)
 
-Penser à sauver les éléments sélectionnés
+Penser à sauver les éléments sélectionnés que l'on veut conserver.
 ![Sauver la sélection](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Enregistrer%20sous%20selection%20pour%20fusion.png)
 
 ## Fusionner les différents shapefiles modifiés en un seul nommé CONSOLIDATION
-Il s'agit d'un traitement standard de QGIS qui additionne les données de tous les shapefile d'un répertoire dans un nouveau shapefile. 
+Il s'agit d'un traitement standard de QGIS qui additionne les données de **tous les shapefile d'un répertoire** dans un nouveau shapefile. 
 
 **_Les shapefiles de chaque jour doivent contenir les mêmes attributs, c'est à dire qu'ils ont été créés avec le même paramétrage de l'extension._**
 
