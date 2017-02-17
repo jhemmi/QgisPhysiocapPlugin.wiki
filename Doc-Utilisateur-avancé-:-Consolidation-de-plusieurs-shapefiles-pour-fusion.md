@@ -25,16 +25,20 @@ groupe, déposer un shapefile dans ce groupe)
 
 
 ## Filtrer les données capturées pour les deux JOUR_1 et JOUR_2 
-Aucun changement dans l'utilisation du module de fitration, voici les données brutes des deux journées : 
+Aucun changement dans l'utilisation du module de filtration, voici les données brutes des deux journées.
+Dans notre exemple, nous allons travailler sur le JOUR_1 puis sur le JOUR_2, mais de nombreuses autres séquence de modifications sont possibles.
+ 
+## Passer en mode édition du shapefile "JOUR_1/Diamètre en mm"
+Choisir dans le popup menu "Basculer en mode édition"
+
 ![Même usage pour filtrer vos données](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Fin%20Filtration.png)
 
-## Passer en mode édition du shapefile "JOUR_1/Diamètre en mm"
-Choisir dans le popup menu "Basculer en mode édition", puis utiliser les options de sélection (par exemple "Sélection des entités avec un polygone"). 
-![Selection poly](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Selection%20Polygone.png)
-Dans le menu Editer, choisir "Déplacer l'entité" pour modifier la position des points sélectionnés ou dans notre exemple "Supprimer les entités sélectionnées".
-![Supprimer selection](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Supprimer%20selection.png)
+Puis utiliser les options de sélection (par exemple "Sélection des entités avec un polygone").
 
-**_De nombreuses autres possibilités (par exemple Ouvrir la table d'attributs pour retrouver une période de temps et la sélectionner pour le déplacer ou la détruire) sont offertes par QGIS_**.
+![Selection poly](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Selection%20Polygone.png)
+Dans le menu Editer, on aurait pu choisir de "Déplacer l'entité" pour modifier la position des points sélectionnés ou comme dans notre exemple "Supprimer les entités sélectionnées" après avoir éditer la table d'attributs.
+
+![Supprimer selection](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Supprimer%20selection.png)
 
 A la fin de vos modifications, vous devez sauver votre travail. Vous allez déposer dans un nouveau shapefile dans un répertoire de votre choix. Ce répertoire doit être créé par vous même dans votre espace projet (au même niveau que chaque "journée" de traitement - dans notre exemple dans "~data/cible/POUR FUSION")
 ![Sauver les modifications](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Enregistrer%20sous%20pour%20fusion.png)
