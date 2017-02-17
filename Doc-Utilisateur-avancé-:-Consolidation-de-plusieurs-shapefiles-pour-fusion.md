@@ -56,21 +56,22 @@ Penser à sauver les éléments sélectionnés (les horaires que l'on veut conse
 ![Sauver la sélection](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Enregistrer%20sous%20selection%20pour%20fusion.png)
 
 ## Fusionner les différents shapefiles modifiés en un seul nommé CONSOLIDATION
-Il s'agit d'un traitement standard de QGIS qui additionne les données de **tous les shapefile d'un répertoire** dans un nouveau shapefile. 
+Il s'agit d'un traitement standard de QGIS qui additionne les données de **tous les shapefiles d'un répertoire** dans un nouveau shapefile. 
 
 **_Les shapefiles de chaque jour doivent contenir les mêmes attributs, c'est à dire qu'ils ont été créés avec le même paramétrage de l'extension._**
 
-![Fusionner](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Menu%20Fusionner.png)
+![Fusionner](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Menu%20fusionner.png)
 Vous avez réaliser et valider toutes vos modifications au jour le jour.
-Préciser le répertoire "Consolidation chaque jour" et le nom du shapefile en sortie "Consolidation/CONSOLIDATION". Ce répertoire "Consolidation" doit être créé par vous même dans votre espace projet.
+
+![Choix des répertoires pour la fusion](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Choix%20fusion.png)
 
 Penser à cocher le type de shapefile "Point"
-![Choix des répertoires pour la fusion](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Choix%20fusion.png)
-Le shapefile CONSOLIDATION de consolidation globale est créé.
+Préciser le répertoire "Cible/POUR FUSION" et le nom du shapefile en sortie "Cible/CONSOLIDATION/CONSOLIDE_DEUX_JOURS". Ce répertoire "CONSOLIDATION" doit être créé par vous même dans votre espace projet.
+Le shapefile CONSOLIDE_DEUX_JOURS de consolidation globale est créé.
 
 ## Préparer un groupe CONSOLIDATION et déposer la donnée consolidée et fusionnée (ouvert dans QGIS) dans ce groupe.
-Toujours des actions standard de QGIS, créez un groupe (bouton droit dans la zone de gestion des couches) puis nommez le CONSOLIDATION
-![créer un groupe](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/version_1_5/Ajouter%20groupe.png)
+Toujours des actions standards de QGIS, créez un groupe (bouton droit dans la zone de gestion des couches) puis nommez le CONSOLIDATION
+![créer un groupe](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Ajouter%20groupe.png)
 
 Déposer la donnée consolidée dans ce groupe CONSOLIDATION
 ![Glissez](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Glissez%20votre%20shape.png)
