@@ -25,14 +25,14 @@ groupe, déposer un shapefile dans ce groupe)
 
 
 ## Filtrer les données capturées pour les deux JOUR_1 et JOUR_2 
-Aucun changement dans l'utilisation du module de fitration, voici les données brutes des deux journées :+1: 
+Aucun changement dans l'utilisation du module de fitration, voici les données brutes des deux journées : 
 ![Même usage pour filtrer vos données](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Fin%20Filtration.png)
 
 ## Passer en mode édition du shapefile "JOUR_1/Diamètre en mm"
 Choisir dans le popup menu "Basculer en mode édition", puis utiliser les options de sélection (par exemple "Sélection des entités avec un polygone"). 
-![Selection poly](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Selection%20Ploygone.png)
+![Selection poly](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Selection%20Polygone.png)
 Dans le menu Editer, choisir "Déplacer l'entité" pour modifier la position des points sélectionnés ou dans notre exemple "Supprimer les entités sélectionnées".
-![Supprimer selection](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Supprimer %20selection.png)
+![Supprimer selection](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Supprimer%20selection.png)
 
 **_De nombreuses autres possibilités (par exemple Ouvrir la table d'attributs pour retrouver une période de temps et la sélectionner pour le déplacer ou la détruire) sont offertes par QGIS_**.
 
