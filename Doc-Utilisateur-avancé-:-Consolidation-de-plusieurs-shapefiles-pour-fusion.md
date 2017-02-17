@@ -74,7 +74,7 @@ Toujours des actions standards de QGIS, créez un groupe (bouton droit dans la z
 ![créer un groupe](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Ajouter%20groupe.png)
 
 Déposer la donnée consolidée dans ce groupe CONSOLIDATION
-![Glissez](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Glissez%20votre%20shape.png)
+![Glissez](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Glisser%20votre%20shape.png)
 
 ## Activer les traitements Inter puis Intra pour la CONSOLIDATION
 Passez dans l'onglet "Parcelles" et avant d'activer "Rafraîchir les données vecteurs", cocher "Uniquement Consolidation". Cette option peut être décochée pour sélectionner de nouveaux les diamètres issus de la filtration initiale. 
@@ -85,9 +85,6 @@ Choisir le bouton Inter puis Intra.
 ![Intra](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Intra%20sur%20consolidation.png)
 
 ## Conclusion
-Voici pour exemple une organisation finale des données 
+Voici pour exemple, l'organisation finale des données 
+
 ![A la fin](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Organisation%20repertoire.png)
-
-***
-
-***
