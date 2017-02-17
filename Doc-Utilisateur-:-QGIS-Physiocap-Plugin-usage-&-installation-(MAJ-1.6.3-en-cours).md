@@ -186,5 +186,5 @@ Vos choix d'affichages seront activés lors du prochain calcul.
 Le "projet QGIS" n'est pas sauvé, mais vous pouvez le faire vous même (à vous de gérer la conservation des répertoires de calcul et des shapefile utilisés). Nous conseillons de déposer votre projet sur répertoire cible de votre projet Physiocap.
 
 ##  Vos retours et votre contribution
-L'extension Physiocap pour QGIS est open source. Il est important de faire vos retours de tests ou propositions d'améliorations directement [sur les issues sur GitHub](https://github.com/jhemmi/QgisPhysiocapPlugin/issues). N'oubliez pas de [contribuer (coordonnées pour un virement à jhemmi.eu)](https://sites.google.com/a/jhemmi.eu/objectifs/tarifs) si l'extension vous est utile. Vous pourrez ainsi apparaître dans l'onglet "A propos".
+L'extension Physiocap pour QGIS est Open Source. Il est important de faire vos retours de tests ou propositions d'améliorations directement [sur les issues sur GitHub](https://github.com/jhemmi/QgisPhysiocapPlugin/issues). N'oubliez pas de [contribuer (coordonnées pour un virement à jhemmi.eu)](https://sites.google.com/a/jhemmi.eu/objectifs/tarifs) si l'extension vous est utile. Vous pourrez ainsi apparaître dans l'onglet "A propos".
 Enfin vous pouvez "liker" [l'extension Physiocap dans QGIS.](http://plugins.qgis.org/plugins/PhysiocapAnalyseur/)
