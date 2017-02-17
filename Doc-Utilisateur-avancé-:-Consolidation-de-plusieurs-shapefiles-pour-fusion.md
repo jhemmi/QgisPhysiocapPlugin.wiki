@@ -49,10 +49,10 @@ Choisir dans le popup menu "Basculer en mode édition", rechercher les heures de
 
 ![Afficher les heures](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Afficher%20les%20heures.png)
 
-Sélectionner dans la table d'attributs ces horaires.
+Sélectionner dans la table d'attributs la séquence des horaires qui conviennent.
 ![Selection des heures](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Selectionner%20les%20heures.png)
 
-Penser à sauver les éléments sélectionnés que l'on veut conserver.
+Penser à sauver les éléments sélectionnés (les horaires que l'on veut conserver).
 ![Sauver la sélection](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/CONSOLIDATION/Enregistrer%20sous%20selection%20pour%20fusion.png)
 
 ## Fusionner les différents shapefiles modifiés en un seul nommé CONSOLIDATION
