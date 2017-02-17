@@ -2,18 +2,27 @@ Voici la description de la notion de consolidation de plusieurs shapefiles dans 
 Il s'agit de permettre :
 * des modifications de points dans les shapefiles "Diamètre mm" (shapefile de données filtrées sans vitese nulle)
 * d'enregistrer ces modifications par le menu "Sauvegarder sous"
-* de les fusionner en un shapefile de consolidation global
+* de fusionner toutes ces données modifiées en un shapefile de consolidation global
 * de réaliser des traitements Inter et Intra parcellaires sur cette nouvelle donnée consolidée et fusionnée.
 
 Les modifications peuvent être par exemple : 
 * des déplacements de points en cas de capture GPS médiocre (cas de rangs proches qui se superposent) 
 * des remplacements de points lors d'une nouvelle capture (la précédente s'étant avérer fausse ou insuffisante)
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Pour simplifier la fusion, il est nécessaire de déposer chaque modification
+dans un seul et même repertoire. Pour retrouver ses données dans le mode 
+Consolidation il faut que le shapefile de fusion soit ouvert dans le 
+projet QGIS et déposé dans un groupe CONSOLIDATION.
 
-> > Il est plus simple de mettre chaque modification dans un seul et même repertoire en vue de la fusion.
-> > Le seule contrainte pour retrouver ses données dans le mode Consolidation est que **le shapefile de fusion soit ouvert dans le projet QGIS et déposé dans un groupe CONSOLIDATION**.
+A la différence de l'extension Physiocap, ce module de Consolidation suppose
+des utilisateurs qui maîtrisent leurs actions sous QGIS. L'utilisation de 
+l'extension est globalement inchangée ; l'utilisateur doit savoir réaliser 
+des opérations QGIS Standard (éditer un shapefile, sauver le shapefile 
+modifié dans un répertoire spécifique, fusionner des shapefiles, créer un 
+groupe, déposer un shapefile dans ce groupe)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-A la différence de l'extension Physiocap, ce module de Consolidation suppose des utilisateurs qui maîtrisent leurs actions sous QGIS. L'utilisation de l'extension est globalement inchangée ; l'utilisateur doit savoir réaliser des opérations QGIS Standard (éditer un shapefile, sauver le shapefile modifié dans un répertoire spécifique, fusionner des shapefile créer un groupe, déposer un shapefile dans un groupe)
 
 ## Filtrer les données capturées pour les deux JOUR_1 et JOUR_2 
 Aucun changement dans l'utilisation du module de fitration, voici les données brutes des deux journées :+1: 
