@@ -1,6 +1,6 @@
 Voici la description de la notion de consolidation de plusieurs shapefiles dans l'**extension Physiocap pour QGIS**. 
 Il s'agit de permettre :
-* des modifications de points dans les shapefiles "Diamètre mm" (shapefile de données filtrées sans vitese nulle)
+* des modifications de points dans les shapefiles "Diamètre mm" (shapefile de données filtrées) mais aussi de travailler sur le détail des données filtrées et des points sans mesure.
 * d'enregistrer ces modifications par le menu "Sauvegarder sous"
 * de fusionner toutes ces données modifiées en un shapefile de consolidation global
 * de réaliser des traitements Inter et Intra parcellaires sur cette nouvelle donnée consolidée et fusionnée.
