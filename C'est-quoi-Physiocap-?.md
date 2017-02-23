@@ -1,4 +1,4 @@
-Pour une information exhaustive, prenez le temps de lire l'article Physiocap sur le site [Matevi](http://www.matevi-france.com)
+Pour une information exhaustive, prenez le temps de lire l'article Physiocap sur le site [Matevi](http://www.matevi-france.com/uploads/tx_matevibase/Physiocap_outil_de_mesure_de_la_biomasse_des_bois_de_vigne-IFV_Matevi_2016.pdf)
 
 ### L'essentiel
 Physiocap est un capteur laser qui géolocalise des mesures de diamètres et du nombre de sarments d'une vigne. Ces mesures permettent de comparer des potentiels parcellaires entre eux, mais aussi de cartographier la vigueur et l'expression végétative de la vigne. Les actions impactées par ces analyses concernent la taille de la vigne, la fertilisation, les conduites sous le rang ou inter rang et votre affectation parcellaire. 
