@@ -1,8 +1,9 @@
 Voici la description de la notion de consolidation de plusieurs shapefiles dans l'**extension Physiocap pour QGIS**. 
-Il s'agit d'ouvrir l'extensions à des shapefiles traités par l'utilisateurs pour permettre :
-* d'importer des shapefiles de points issus de Physiocap V8
-* des shapefiles contenant des modifications de l'utilisateur : ces modifications peuvent concerner des points dans les shapefiles "Diamètre mm" (shapefile de données filtrées) mais aussi permettre de travailler sur les données filtrées **et** des points sans mesure.
-* des compilations de shapefiles créées par l'utilisateur au fil de ces traitements de données brutes.
+Il s'agit d'ouvrir l'extension à des shapefiles de données choisis par l'utilisateurs pour le traitement Inter puis Intra. Différents cas sont ouverts avec la notion de conslidation :
+* importer des shapefiles de points issus de Physiocap V8
+* utiliser des shapefiles contenant des modifications de l'utilisateur : ces modifications peuvent concerner des points dans les shapefiles "Diamètre mm" (shapefile de données filtrées). 
+* accéder au shapefile (avec 0), c'est à dire avec les données filtrées **et** des points sans mesure.
+* créer des compilations de shapefiles au fil des traitements de données brutes.
 
 Ce document décrit comment l'utilisateur peut préparer ces modifications :
 * en choisissant la donnée de base à modifier
@@ -15,7 +16,7 @@ Les modifications peuvent être par exemple :
 * des remplacements de points lors d'une nouvelle capture (la précédente s'étant avérer fausse ou insuffisante)
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Pour simplifier la fusion, il est nécessaire de déposer chaque modification
+Note : Pour simplifier la fusion, il est nécessaire de déposer chaque modification
 dans un seul et même repertoire. Pour retrouver ses données dans le mode 
 Consolidation il faut que le shapefile de fusion soit ouvert dans le 
 projet QGIS et déposé dans un groupe CONSOLIDATION.
