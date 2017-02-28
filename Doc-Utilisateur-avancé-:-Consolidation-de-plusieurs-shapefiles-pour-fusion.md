@@ -14,6 +14,7 @@ Ce document décrit comment l'utilisateur peut préparer ces modifications :
 Les modifications peuvent être par exemple : 
 * des déplacements de points en cas de capture GPS médiocre (cas de rangs proches qui se superposent) 
 * des remplacements de points lors d'une nouvelle capture (la précédente s'étant avérer fausse ou insuffisante)
+De nombreux cas de modifications sont possibles. Ils ne peuvent être décrits tous dans ce document qui doit être compris comme un tutorial.
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Note : Pour simplifier la fusion, il est nécessaire de déposer chaque modification
