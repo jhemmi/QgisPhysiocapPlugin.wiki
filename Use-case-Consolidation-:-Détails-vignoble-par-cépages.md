@@ -23,9 +23,24 @@ Par contre les 3 couches de contours et surtout les paramètres vignobles sont d
 Depuis la version 1.6.3, nous utilisons le même process de filtrage sur tous nos millésimes. Chaque jour sans capture de données en 2017 sert à traiter les données 2016 ou 2015. Le répertoire Cible est pour nous l'évolution majeur de l'extension en 1.6.3. En effet, chaque machine crée des fichiers par cépages mais nous les rapprochons dans un répertoire partagé : 
 DATA_PHY_FILTRES/MILLESIME/CEPAGE/HAUTEUR
 
+## Inter Parcellaire
+Ce traitement peut être réalisé plusieurs fois mais il traite les données de tous un millesime/cépage . La fusion des fichiers de points par cépages permet de faire un seul traitement.
+Le principe de dépose du fichier fusionner dans un groupe de CONSOLIDATION est utilisé avant chaque traitement INTER.
+Nous cherchons à réaliser un traitement INTER du millésimes 2016 ou 2015 au fur et à mesure de la disponibilité machine.  
+
 ## Rattrapage des données 2015
 Pour permettre des interpolations 2015 comparables, nous avons testé la re-création de données 2015 dans les espaces manquants. Le principe est de combler les trous de 2015 avec la donnée 2016 si elle existe ou 2017 si elle n'existe pas. L'étude est en cours et utilise les possibilités de consolidation de l'extension.
 
-## Comparaison des captures 2016 et 2017
-Les parcelles capturés en 2016 et 2017 sont comparés puisque notre processus au vignoble s’assure de passer dans les mêmes rang en inter annuel.
-Une chaîne de superposition des parcelles 2016 et 2017 nous permet de vérifier si le signal GPS est déplacé dans un des deux millésime. Nous avons observé que souvent le même déplacement de l'ensemble des points permet d'améliorer la superposition des mesures des deux millésimes. 
+## Comparaison de la qualités des captures 2016 et 2017
+Les parcelles capturés en 2016 et 2017 sont comparés puisque notre processus au vignoble s’assure de passer dans les mêmes rangs en inter annuel.
+Une chaîne de superposition des parcelles 2016 et 2017 nous permet de vérifier si le signal GPS est "mal" placé dans un des deux millésime. Nous avons observé que souvent le même déplacement de l'ensemble des points permet d'améliorer la superposition des mesures des deux millésimes. Le traitement de shift est réalisé en masse pour les captures GPS d'un même capteur par demi journée.
+Ce travail est réalisé dans un projet QGIS spécifique avec des thématiques qui permettent de visualiser efficacement les écarts et les superpositions. Les modifications sont traités par lot dans un repertoire 
+DATA_PHY_FILTRES_MODIFIES/MILLESIME/CEPAGE/HAUTEUR
+Toutes les données non modifiées sont dupliquées dans cet espace. Chaque modification écrase le fichier initial.
+La chaîne INTER est à rejouer.
+
+## Intra Parcellaire
+Ce traitement peut être réaliser par cépages en mélangeant les millésimes. Depuis notre travail d'amélioration des données en temps quasi réel, les INTER de chaque millesimes sont superposables. 
+Pour cela nous avons utiliser un nommage de projet Physiocap qui identifie le millesime. L'extension crée des fichier de points qui conservent la notion de millesime.
+
+Du fait du temps de traitement plutôt long, nous exécutons ce calcul la nuit.  
