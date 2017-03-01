@@ -115,15 +115,13 @@ Le bouton "Rafraîchir la liste des vecteurs" permet de lister les polygones de 
 
 Le champ de la moyenne Inter parcellaire est le champ de votre contour qui désigne le mieux vos données et que vous désirerez voir avec vos moyennes. Il sera affichable dans vos thématiques ou compte rendu dans l'attribut NOM_PHY.
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Depuis la version 1.6, la case à cocher "Uniquement CONSOLIDATION" permet de 
-retrouver des données consolidées (modifiées car la donnée brute était en 
-erreur). Vous pouvez trouvez toutes les explications de cette notion de 
-consolidation dans [ce document spécifique](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/Doc-Utilisateur-avanc%C3%A9-:-Consolidation-de-plusieurs-shapefiles-pour-un-traitement-Inter-et-Intra-des-donn%C3%A9es-fusionn%C3%A9es). L'utilisation 
-de la CONSOLIDATION est destinée aux utilisateurs avancés. Elle nécessite
-quelques connaissances QGIS et surtout d'être sûr de la pertinence des 
-corrections sur les données brutes.
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+`Depuis la version 1.6, la case à cocher "Uniquement CONSOLIDATION" permet de `
+`retrouver des données consolidées (modifiées car la donnée brute était en `
+`erreur). Vous pouvez trouvez toutes les explications de cette notion de `
+`consolidation dans [ce document spécifique](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/Doc-Utilisateur-avanc%C3%A9-:-Consolidation-de-plusieurs-shapefiles-pour-un-traitement-Inter-et-Intra-des-donn%C3%A9es-fusionn%C3%A9es). L'utilisation `
+`de la CONSOLIDATION est destinée aux utilisateurs avancés. Elle nécessite`
+`quelques connaissances QGIS et surtout d'être sûr de la pertinence des `
+`corrections sur les données brutes.`
 
 Après le choix du contour et du jeu de mesures, vous lancez le traitement par le bouton "Moyennes Inter Parcellaire". 
 
