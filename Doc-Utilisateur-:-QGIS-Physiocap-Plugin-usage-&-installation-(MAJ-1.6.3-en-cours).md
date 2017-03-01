@@ -118,7 +118,7 @@ Le champ de la moyenne Inter parcellaire est le champ de votre contour qui dési
 _Depuis la version 1.6, la case à cocher "Uniquement CONSOLIDATION" permet de _
 _retrouver des données consolidées (modifiées car la donnée brute était en _
 _erreur). Vous pouvez trouvez toutes les explications de cette notion de _
-_consolidation dans [ce document spécifique](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/Doc-Utilisateur-avanc%C3%A9-:-Consolidation-de-plusieurs-shapefiles-pour-fusion). L'utilisation _
+_consolidation dans [ce document spécifique](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/Doc-Utilisateur-avanc%C3%A9-:-Consolidation-de-plusieurs-shapefiles-pour-un-traitement-Inter-et-Intra-des-donn%C3%A9es-fusionn%C3%A9es). L'utilisation _
 _de la CONSOLIDATION est destinée aux utilisateurs avancés. Elle nécessite _
 _quelques connaissances QGIS et surtout d'être sûr de la pertinence des _
 _corrections sur les données brutes._
