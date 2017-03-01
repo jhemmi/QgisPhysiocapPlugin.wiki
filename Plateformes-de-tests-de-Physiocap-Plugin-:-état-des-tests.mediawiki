@@ -15,12 +15,15 @@ Les versions 1.5.beta et 1.6.beta testées sont celles de Github ou d'un Zip.
     2.14.3 a été testé par CM >> 1.4.0 (dépot)
 * Windows 8 (64 bits)    
     2.18.0-LP (64 bits)    2.12.99    2.1.2   2.1.1     -         jhemmi.eu
+    >> 1.6.3 (zip)                             663 / 446  i446    01/03/2017   OK EN et IT et CONSOLIDATION
     >> 1.6.1.Beta (zip)                        663 / 446  i446    17/01/2017   en cours English Cible/Affichage/Thematiques/iso
     >> 1.5.Beta (github)                       663 / 446  i446    07/01/2017   OK CONSOLIDATION SAGA
     2.14.8-LTR (64 bits)   2.12.99    2.1.2   2.1.1     -         jhemmi.eu
     >> 1.5.Beta (github)                       663 / 446  i446    07/01/2017   OK CONSOLIDATION SAGA
     >> 1.4.0 (dépot)                          9327 / 5986 i5986   25/11/2016   OK cf issue 36 clot
+* Windows 87 SP1 (64 bits)    
     2.14.1-Essen (64 bits) 2.12.2     2.1.2   1.11.3    -         jhemmi.eu
+    >> 1.6.3 (zip)                             663 / 446  i446    28/02/2017   OK EN et IT et CONSOLIDATION
     >> 1.6.Beta (github)                       663 / 446  i446    17/01/2017   OK Calcul iso
     >> 1.6.Beta (github)                       663 / 446  i446    16/01/2017   OK Cible/Affichage/Thematiques
     >> 1.4.0 (dépot dernier TIPS )             663 / 446 i446     01/05/2016   OK TIPS
@@ -43,6 +46,7 @@ Les versions 1.5.beta et 1.6.beta testées sont celles de Github ou d'un Zip.
     >> 1.x 1.3.0    => Saga version < 2.1.0 force utilisation de GDAL : Interpolation OK
 * Fedora 20 (Heisenbug)    
     2.8.1 (Wien)          2.10.3      2.0.8   1.10.1    9.3.6     jhemmi.eu      
+    >> 1.6.3 (zip)                             663 / 446  i446    28/02/2017   OK EN et IT et CONSOLIDATION
     >> 1.6.2Beta (Consolidation)               663 / 446  i446    16/01/2017 OK Correction thematique et CONSOLIDATION
     >> 1.6.Beta (Consolidation)                663 / 446  i446    16/01/2017 OK Cible/Affichage/Thematiques/Calcul Iso et English
     >> 1.5.Beta (Consolidation )               663 / 446 i446     05/01/2017 OK 
@@ -54,6 +58,8 @@ Les versions 1.5.beta et 1.6.beta testées sont celles de Github ou d'un Zip.
     ✝2.6 (Brighton)                                                -        
     >> 1.0 OK
 * Fedora 23 - 64 bits     
+    2.14.3(Essen)         2.10.99     2.2.2   2.0.2     -         jhemmi.eu      
+    >> 1.6.3 (zip)                             663 / 446  i446    01/03/2017   OK IT correction BUG Gdal et CONSOLIDATION
     2.10.1(Pisa)          2.10.99     2.2.2   2.0.1     -         jhemmi.eu      
     >> 1.3.2 (Fr et En Intra SAGA WGS84)     26770 / 20853 i3363  16/02/2016   OK version Zip
     >> 1.3.0q Intra Gdal                      6577 / 4810         15/21/2015
@@ -70,6 +76,7 @@ Les versions 1.5.beta et 1.6.beta testées sont celles de Github ou d'un Zip.
     >> 1.6.0 Beta (Zip)                        663 / 446 i446     05/01/2017 OK English  
 * Lubuntu  14.04.3 LTS (Trusty)  - 64 bits    
     2.14.1(Essen)          2.12.99    2.2.0   2.1.0    -          jhemmi.eu      
+    >> 1.6.3 (zip)                             663 / 446  i446    01/03/2017   OK CONSOLIDATION
     >> 1.4.0 (dépôt dernier TIPS )             663 / 446 i446     14/11/2016 OK Inter Intra KO version processing ou GDAL (voir issue 35 en cours)
 * Mac OS - OSX el capitan version 10.11.2
     2.6.1 (Brighton)      2.10.3      2.1.2   1.2.29    -         Malek     
