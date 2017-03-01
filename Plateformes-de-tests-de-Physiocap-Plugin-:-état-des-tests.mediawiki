@@ -58,7 +58,7 @@ Les versions 1.5.beta et 1.6.beta testées sont celles de Github ou d'un Zip.
     ✝2.6 (Brighton)                                                -        
     >> 1.0 OK
 * Fedora 23 - 64 bits     
-    2.14.3(Essen)         2.10.99     2.2.2   2.0.2     -         jhemmi.eu      
+    2.14.3(Essen)         2.12.99     2.2.2   2.0.2     -         jhemmi.eu      
     >> 1.6.3 (zip)                             663 / 446  i446    01/03/2017   OK IT correction BUG Gdal et CONSOLIDATION
     2.10.1(Pisa)          2.10.99     2.2.2   2.0.1     -         jhemmi.eu      
     >> 1.3.2 (Fr et En Intra SAGA WGS84)     26770 / 20853 i3363  16/02/2016   OK version Zip
