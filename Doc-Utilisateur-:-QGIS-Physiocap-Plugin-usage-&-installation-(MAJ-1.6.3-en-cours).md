@@ -123,7 +123,7 @@ consolidation dans [ce document spécifique](https://github.com/jhemmi/QgisPhysi
 de la CONSOLIDATION est destinée aux utilisateurs avancés. Elle nécessite
 quelques connaissances QGIS et surtout d'être sûr de la pertinence des 
 corrections sur les données brutes.
-
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Après le choix du contour et du jeu de mesures, vous lancez le traitement par le bouton "Moyennes Inter Parcellaire". 
 
