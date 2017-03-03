@@ -1,5 +1,5 @@
 Voici la description de la notion de consolidation de plusieurs shapefiles dans l'**extension Physiocap pour QGIS**. 
-Il s'agit d'ouvrir l'extension à des shapefiles de données choisis par l'utilisateurs pour le traitement Inter puis Intra. Différents cas sont ouverts avec la notion de conslidation :
+Il s'agit d'ouvrir l'extension à des shapefiles de données choisis par l'utilisateurs pour le traitement Inter puis Intra. Différents cas sont ouverts avec la notion de consolidation :
 * importer des shapefiles de points issus de Physiocap V8
 * utiliser des shapefiles contenant des modifications de l'utilisateur : ces modifications peuvent concerner des points dans les shapefiles "Diamètre mm" (shapefile de données filtrées). 
 * accéder au shapefile (avec 0), c'est à dire avec les données filtrées **et** des points sans mesure.
