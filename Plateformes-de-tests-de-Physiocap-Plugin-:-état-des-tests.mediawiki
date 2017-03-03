@@ -21,7 +21,7 @@ Les versions 1.5.beta et 1.6.beta testées sont celles de Github ou d'un Zip.
     2.14.8-LTR (64 bits)   2.12.99    2.1.2   2.1.1     -         jhemmi.eu
     >> 1.5.Beta (github)                       663 / 446  i446    07/01/2017   OK CONSOLIDATION SAGA
     >> 1.4.0 (dépot)                          9327 / 5986 i5986   25/11/2016   OK cf issue 36 clot
-* Windows 87 SP1 (64 bits)    
+* Windows 7 SP1 (64 bits)    
     2.14.1-Essen (64 bits) 2.12.2     2.1.2   1.11.3    -         jhemmi.eu
     >> 1.6.3 (zip)                             663 / 446  i446    28/02/2017   OK EN et IT et CONSOLIDATION
     >> 1.6.Beta (github)                       663 / 446  i446    17/01/2017   OK Calcul iso
