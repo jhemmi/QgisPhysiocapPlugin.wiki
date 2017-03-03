@@ -2,7 +2,7 @@ Voici la description de la notion de consolidation de plusieurs shapefiles dans 
 Il s'agit d'ouvrir l'extension à des shapefiles de données choisis par l'utilisateurs pour le traitement Inter puis Intra. Différents cas sont ouverts avec la notion de consolidation :
 * importer des shapefiles de points issus de Physiocap V8
 * utiliser des shapefiles contenant des modifications de l'utilisateur : ces modifications peuvent concerner des points dans les shapefiles "Diamètre mm" (shapefile de données filtrées). 
-* accéder au shapefile (avec 0), c'est à dire avec les données filtrées **et** des points sans mesure.
+* accéder au shapefile (avec 0), c'est à dire avec les données filtrées **mais aussi** des points sans mesure.
 * créer des compilations de shapefiles au fil des traitements de données brutes.
 
 Ce document décrit comment l'utilisateur peut préparer ces modifications :
@@ -13,9 +13,9 @@ Ce document décrit comment l'utilisateur peut préparer ces modifications :
 
 Les modifications peuvent être par exemple : 
 * des déplacements de points en cas de capture GPS médiocre (cas de rangs proches qui se superposent) 
-* des remplacements de points lors d'une nouvelle capture (la précédente s'étant avérer fausse ou insuffisante)
+* des remplacements de points lors d'une nouvelle capture (la précédente s'étant avérée fausse ou insuffisante)
 
-_De nombreux cas de modifications sont possibles. Ils ne peuvent être décrits tous dans ce document qui doit être compris comme un exemple parmi d'autres usages._
+_De nombreux cas de modifications sont possibles. Ils ne peuvent être décrits tous dans ce document qui doit être compris comme un exemple d'usage._
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Note : Pour simplifier la fusion, il est nécessaire de déposer chaque modification
