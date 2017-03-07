@@ -1,4 +1,4 @@
-La dernière version est décrite en haut du document. Sauf le version Beta qui sont en cours de test , elle est déposée dans le dépôt Qgis.
+La dernière version est décrite en haut du document. Sauf le version Beta qui sont en cours de test , elle est déposée dans le dépôt standard de QGIS.
 
 Évolutions de la **Version 1.7.1 Beta CONSOLIDATION** (fin mars 2017)
 * Corrections italiennes
@@ -9,14 +9,14 @@ La dernière version est décrite en haut du document. Sauf le version Beta qui 
 * Possibilité de lire des shapefiles issu de Physiocap V8 (cf issu 38)
 * Modification du nommage dans le panneau des couches (MOY et INTER apparaissent) 
 * Amélioration des choix dans Affichage : Possibilité de nommer ses thématiques et nouveau mode de calcul du nombre d'isolignes à partir de l'écart entre lignes
-* Traduction Italienne
+* Traduction Italienne en relecture
 
 ______________________________________________________________________________________
 Cette version 1.7 est testée sur deux plateformes Windows et trois plateformes Linux.
 ______________________________________________________________________________________
  
-Évolutions de la **Version 1.5 Beta** (janvier 2017)
-* Consolidation des modifications de shapefiles pour fusion et prise en compe dans Inter et Intra
+Évolutions de la **Version 1.5 Beta jusqu' 1.6.3** (janvier-février 2017)
+* Consolidation des modifications de shapefiles pour fusion et prise en compte dans Inter et Intra
 * Correction de l'issu 35 (sous linux,avec Gdal > 2.0.2, un algorithme avait changé d'interface).
 
 Évolutions de la **Version 1.4.0 TIPS** (avril 2016)
@@ -50,7 +50,7 @@ Points mineurs :
 - la couche Vitesse n'est plus affichée que si elle est demandé dans Affichage.
 
 Pour la **Version 1.2.3 Inter**, une couche "moyennes d'une seule parcelle" n'est plus affiché.
-Modification de forme pour la livraison du plugins dans le dépôt standard Qgis.
+Modification de forme pour la livraison du plugins dans le dépôt standard QGIS.
 
 Pour la **Version 1.2.0 puis 1.2.2** (mi novembre), voici l'évolution majeure :
 - Comparaison Inter parcellaire : extractions à partir d'un contour de parcelles des valeurs moyennes : sarment/m2, diamètre et biomasse. On extrait aussi les points de mesures contenus dans chaque parcelle.
