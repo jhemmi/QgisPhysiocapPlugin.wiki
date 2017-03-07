@@ -88,7 +88,7 @@ A la racine des données créées, vous trouvez le fichier de synthèse du trait
 - "histogrammes" contient les fichiers image des histogrammes des sarments, des diamètres bruts et des diamètres filtrés.
 - "shapefile" contient les deux fichiers shapefiles résultants du filtrage des données brutes (avec ou sans 0).
 Ce répertoire contient un sous répertoire INTER_PARCELLAIRE qui contient les shapefile de moyennes et de points de chaque parcelle.
-- un répertoire "IntraParcelles" contient les rasters et le shapefile d'isoligne de chaque parcelle.
+- un répertoire "INTRA_PARCELLAIRE" contient les rasters et le shapefile d'isoligne de chaque parcelle.
 
 _Dans le cas où vous choisissez un répertoire cible spécifique, toutes les données décrites ci dessus se trouvent dans ce répertoire cible._
 
