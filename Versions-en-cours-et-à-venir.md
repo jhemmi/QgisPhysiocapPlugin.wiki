@@ -10,7 +10,7 @@ La dernière version est décrite en haut du document. Sauf le version Beta qui 
 * Traduction Italienne
 
 ______________________________________________________________________________________
-Cette version est testée sur deux plateformes Windows et trois plateformes Linux.
+Cette version 1.7 est testée sur deux plateformes Windows et trois plateformes Linux.
 ______________________________________________________________________________________
  
 Évolutions de la **Version 1.5 Beta** (janvier 2017)
