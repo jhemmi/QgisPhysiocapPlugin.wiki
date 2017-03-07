@@ -1,5 +1,8 @@
 La dernière version est décrite en haut du document. Sauf le version Beta qui sont en cours de test , elle est déposée dans le dépôt Qgis.
 
+Évolutions de la **Version 1.7.1 Beta CONSOLIDATION** (fin mars 2017)
+* Corrections italiennes
+
 Évolutions de la **Version 1.7 CONSOLIDATION** (mars 2017)
 * Choix d'un répertoire cible pour les données produites par l'extension (différent du répertoire des données brutes - MID)
 * Consolidation de shapefiles modifiés puis fusionnés dans QGIS, pour une prise en compte dans Inter et Intra
