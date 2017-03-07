@@ -138,7 +138,7 @@ Pour le rayon des mesures que vous voulez interpoler : plus vos captures sont pr
 La taille du pixel règle le grain de l'image interpolée. 1 mètre en Lambert 93 est l'optimum.
 
 Le paramétrage des isolignes tient compte des min et max de vos données. Choisissez un nombre d'isolignes (4 ou 5 est le bon compromis). L'extension calcule la distance optimale entre les interlignes.
-Depuis la version 1.6.3, vous pouvez choisir aussi que ce soit l'écartement entre isolignes qui determine la distance entre les isolignes. 
+Depuis la version 1.7, vous pouvez choisir aussi que ce soit l'écartement entre isolignes qui détermine la nombre des isolignes. 
 _Vous pouvez préciser les min et max proposés pour "centrer" vos isolignes sur votre cœur de données._
 
 ![Onglet Parcelle après Intra Diamètre](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/help/DOC_USER/Intra%20Parcelles.png)
