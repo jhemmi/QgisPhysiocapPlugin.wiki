@@ -6,7 +6,7 @@ La dernière version est décrite en haut du document. Sauf le version Beta qui 
 Évolutions de la **Version 1.7 CONSOLIDATION** (mars 2017)
 * Choix d'un répertoire cible pour les données produites par l'extension (différent du répertoire des données brutes - MID)
 * Consolidation de shapefiles modifiés puis fusionnés dans QGIS, pour une prise en compte dans Inter et Intra
-* Possibilité de lire des shapefile issu de Physiocap V8 (cf issu 38)
+* Possibilité de lire des shapefiles issu de Physiocap V8 (cf issu 38)
 * Modification du nommage dans le panneau des couches (MOY et INTER apparaissent) 
 * Amélioration des choix dans Affichage : Possibilité de nommer ses thématiques et nouveau mode de calcul du nombre d'isolignes à partir de l'écart entre lignes
 * Traduction Italienne
