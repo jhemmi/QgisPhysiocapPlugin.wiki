@@ -7,12 +7,12 @@ La version 1.3.0 testée est "identique" à 1.3.1 (qui ne contient que des amél
 La version 1.3.2 testée est celle de Github.
 La version 1.4.0 testée est celle de Github ou celle du dépôt QGIS.
 Les versions 1.5.beta et 1.6.beta testées sont celles de Github ou d'un Zip.
+La version 1.7 est un zip ou celle du dépôt QGIS.
 
 *Liste des systèmes d'exploitation de tests du projet
     QGIS                  Processing  SAGA    GDAL      Postgres  Testeur    
     >> Versions du Plugin testées      Points bruts/filtré intra  Date du test
-* Windows     
-    2.14.3 a été testé par CM >> 1.4.0 (dépot)
+
 * Windows 8 (64 bits)    
     2.18.0-LP (64 bits)    2.12.99    2.1.2   2.1.1     -         jhemmi.eu
     >> 1.6.3 (zip)                             663 / 446  i446    01/03/2017   OK EN et IT et CONSOLIDATION
@@ -37,7 +37,7 @@ Les versions 1.5.beta et 1.6.beta testées sont celles de Github ou d'un Zip.
     >> 1.3.0 (Intra SAGA L93)                26771 / 20854        14/12/2015  
    ✝2.12-Lyon (64 bits)   2.10.99    2.1.2   1.11.3    -          -
     >> 1.1.8 1.2.x 1.3.0 (Intra SAGA L93)    26771 / 20854        14/12/2015  
-    2.10.1-Pisa (64 bits) 2.10.99     2.1.2   1.11.2                                          -              
+   ✝2.10.1-Pisa (64 bits) 2.10.99     2.1.2   1.11.2                                          -              
     >> 1.x 1.2.1 1.2.2 1.3.0 (Intra Saga)     1588 / 2612         14/12/2015    
 * Windows 7 (32 bits)
     2.12.2-Lyon (32 bits) 2.12.2      2.1.2   1.11.3    -         jhemmi.eu eeepc
@@ -60,20 +60,20 @@ Les versions 1.5.beta et 1.6.beta testées sont celles de Github ou d'un Zip.
 * Fedora 23 - 64 bits     
     2.14.3(Essen)         2.12.99     2.2.2   2.0.2     -         jhemmi.eu      
     >> 1.6.3 (zip)                             663 / 446  i446    01/03/2017   OK IT correction BUG Gdal et CONSOLIDATION
+    2.12.1(Lyon)          2.10.99     2.2.2   2.0.2     -         jhemmi.eu      
+    >> 1.4.0 (dépôt dernier TIPS )             663 / 446 i446     01/05/2016 OK TIPS mais fond noir
     2.10.1(Pisa)          2.10.99     2.2.2   2.0.1     -         jhemmi.eu      
     >> 1.3.2 (Fr et En Intra SAGA WGS84)     26770 / 20853 i3363  16/02/2016   OK version Zip
     >> 1.3.0q Intra Gdal                      6577 / 4810         15/21/2015
-    2.12.1(Lyon)          2.10.99     2.2.2   2.0.2     -         jhemmi.eu      
-    >> 1.4.0 (dépôt dernier TIPS )             663 / 446 i446     01/05/2016 OK TIPS mais fond noir
 * Ubuntu  14.04.3 LTS (Trusty) - 64 bits    
+    2.14.1 (Essen)        2.12.99     Non     2.1.0     9.5.2     jhemmi.eu
+    >> 1.6.0 Beta (Zip)                        663 / 446 i446     05/01/2017 OK English  
+    >> 1.5.Beta (Consolidation)                663 / 446 i446     05/01/2017 OK consolidation avec GDAL 2.1 
     2.8.6 (Wien)           2.6        2.2.0   1.11.3     -         jhemmi.eu
     >> 1.4.0 (dépot)                          9327 / 5986 i5986   25/11/2016   OK
     2.8.1 (Wien)          2.10.3      2.2.0   1.11.2    -         jhemmi.eu      
-    >> 1.3.1 Dépôt Qgis - Intra Gdal           663 / 446          19/12/2015     
     >> 1.3.2 (Zip - Histo - Intra Saga      )  663 / 446 i446     16/02/2016 OK ϕ apparaît comme un carré     
-    2.14.1 (Essen)        2.12.99     Non     2.1.0     9.5.2     jhemmi.eu
-    >> 1.5.Beta (Consolidation)                663 / 446 i446     05/01/2017 OK consolidation avec GDAL 2.1 
-    >> 1.6.0 Beta (Zip)                        663 / 446 i446     05/01/2017 OK English  
+    >> 1.3.1 Dépôt Qgis - Intra Gdal           663 / 446          19/12/2015     
 * Lubuntu  14.04.3 LTS (Trusty)  - 64 bits    
     2.14.1(Essen)          2.12.99    2.2.0   2.1.0    -          jhemmi.eu      
     >> 1.6.3 (zip)                             663 / 446  i446    01/03/2017   OK CONSOLIDATION
@@ -82,7 +82,7 @@ Les versions 1.5.beta et 1.6.beta testées sont celles de Github ou d'un Zip.
     2.6.1 (Brighton)      2.10.3      2.1.2   1.2.29    -         Malek     
     >> 1.3.2 Dépôt Qgis - Intra Saga           xx / yy    izzzz   08/04/2016     
 
-Vous voulez proposer une machine de test qui n'est pas répertoriée ici : merci d'envoyer vos versions à  jean@jhemmi.eu
+Vous pouvez décrire une machine de test qui n'est pas répertoriée ici : merci d'envoyer vos versions à  jean@jhemmi.eu
 
 
 Jeux de test du code 
