@@ -65,7 +65,7 @@ Dans l'onglet Params (visible à droite dans la copie d'écran ci dessus), vous 
 
 La sauvegarde des derniers paramètres saisies est effectuée à chaque exécution du calcul.
 
-**_Pour activer les calculs, cliquez sur le bouton Filtrer les données brutes_**
+**_Pour activer les calculs, cliquez sur le bouton OK_**
 
 _La barre d'avancement indique 100 % à la fin des traitements._
 
