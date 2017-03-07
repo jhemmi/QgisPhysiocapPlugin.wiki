@@ -9,9 +9,9 @@ La dernière version est décrite en haut du document. Sauf le version Beta qui 
 * Choix d'un répertoire cible pour les données produites par l'extension (différent du répertoire des données brutes)
 * Traduction Italienne
 
--------------------------------------------------------------------------------------
+______________________________________________________________________________________
 Cette version est testée sur deux plateformes Windows et trois plateformes Linux.
--------------------------------------------------------------------------------------
+______________________________________________________________________________________
  
 Évolutions de la **Version 1.5 Beta** (janvier 2017)
 * Consolidation des modifications de shapefiles pour fusion et prise en compe dans Inter et Intra
