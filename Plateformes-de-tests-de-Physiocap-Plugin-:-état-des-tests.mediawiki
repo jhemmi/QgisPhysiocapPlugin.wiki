@@ -23,7 +23,7 @@ La version 1.7 est un zip ou celle du dépôt QGIS depuis le 13 mars.
     >> 1.4.0 (dépot)                          9327 / 5986 i5986   25/11/2016   OK cf issue 36 clot
 * Windows 7 SP1 (64 bits)    
     2.14.1-Essen (64 bits) 2.12.2     2.1.2   1.11.3    -         jhemmi.eu
-    >> 1.7.0 (Dépot Qgis)                      663 / 446  i446    07/03/2017 OK sauf histo
+    >> 1.7.0 (Dépot Qgis)                      663 / 446  i446    13/03/2017 OK sauf histo
     >> 1.7.0 (zip)                             663 / 446  i446    07/03/2017 OK
     >> 1.6.3 (zip)                             663 / 446  i446    28/02/2017   OK EN et IT et CONSOLIDATION
     >> 1.6.Beta (github)                       663 / 446  i446    17/01/2017   OK Calcul iso
