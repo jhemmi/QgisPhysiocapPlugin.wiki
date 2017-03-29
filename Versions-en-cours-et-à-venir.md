@@ -1,6 +1,7 @@
-La dernière version est décrite en haut du document. Sauf le version Beta qui sont en cours de test , elle est déposée dans le dépôt standard de QGIS.
+La dernière version est décrite en haut du document. Sauf pour les versions Beta qui sont en cours de test , elle est déposée dans le dépôt standard de QGIS.
 
-Évolutions de la **Version 1.7.1 Beta CONSOLIDATION** (fin mars 2017)
+Évolutions de la **Version 1.8.0 Beta ECARTS** (fin mars 2017)
+* Ajout du nombre et des écart type dans les moyennes d'INTER
 * Corrections italiennes
 
 Évolutions de la **Version 1.7 CONSOLIDATION** (mars 2017)
