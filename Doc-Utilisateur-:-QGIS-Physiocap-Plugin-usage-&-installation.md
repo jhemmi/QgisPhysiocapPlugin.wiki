@@ -14,7 +14,7 @@ Pour mieux connaitre QGIS, vous pouvez consulter [une petite introduction sur le
 
 _Préambule : si vous manquez de données de test, un petit jeu fictif est disponible dans $HOME/.qgis2/python/plugins/PhysiocapAnalyseur/data (mais n'hésitez pas à acheter un capteur)._
 
-Dans la suite de ce document les versions précisées concernent les version de l'extension.
+Dans la suite de ce document les versions précisées concernent celles de l'extension.
 
 ## Comprendre l'extension en moins d'une minute
 
