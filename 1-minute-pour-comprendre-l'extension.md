@@ -7,5 +7,6 @@ Trois phases pour utiliser l'extension :
 Retrouvez tous les choix d'affichages dans l'onglet "Affichage" et la possibilité de contribuer dans le menu "A propos".
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Même si vous êtes pressé, revenez dans notre Wiki pour consulter l'ensemble des documentations. 
+Même si vous êtes pressé, revenez dans notre Wiki pour consulter l'ensemble 
+des documentations. 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
