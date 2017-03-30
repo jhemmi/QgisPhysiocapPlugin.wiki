@@ -7,3 +7,5 @@ Trois phases pour utiliser l'extension :
 * Toujours dans l'onglet "Parcelles", vous enchaînez des interpolations de données pour créer des images intra parcellaire avec le bouton "Image Intra parcellaire".
 
 Retrouvez tous les choix d'affichages dans l'onglet "Affichage" et la possibilité de contribuer dans le menu "A propos".
+
+Même si vous êtes pressé, revenez dans notre Wiki pour consulter l'ensemble des documentations. 
