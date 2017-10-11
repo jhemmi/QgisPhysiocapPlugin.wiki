@@ -1,3 +1,3 @@
-jhemmi.eu & CIVC - Stable 13 Mars 2017 - V1.7.0 CONSOLIDATION - Voir la [licence ](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/LICENSE)
+jhemmi.eu & CIVC - Stable 10 OCtobre 2017 - V1.8.3 ECARTS - Voir la [licence ](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/LICENSE)
 
-Attention Version 1.8.2 Ecart en cours de dépot sous QGIS
+Version 1.8.3 Ecart est celle du dépot sous QGIS
