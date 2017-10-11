@@ -1,7 +1,7 @@
 La dernière version est décrite en haut du document. Sauf pour les versions Beta qui sont en cours de test , elle est déposée dans le dépôt standard de QGIS.
 
-Évolutions de la **Version 1.8.2 ECART** (fin mars 2017)
-* Ajout du nombre et des écart type mais aussi des médianes lors du calcul des moyennes d'INTER
+Évolutions de la **Version 1.8.3 ECART** (octobre 2017)
+* Ajout du nombre et des écart type mais aussi des médianes lors du calcul des moyennes INTER
 * Traduction italienne
 * Écartements hémisphère Sud compatibles
 
