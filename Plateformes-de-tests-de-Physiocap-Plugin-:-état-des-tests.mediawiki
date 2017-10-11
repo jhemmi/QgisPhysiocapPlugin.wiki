@@ -1,7 +1,7 @@
 La méthode des tests mais tout d'abord les plateformes de tests (machines et version dans QGIS).
 
 Toutes les installations QGIS sont réalisées en mode "installateur indépendant". Une version installée par OSGeo 2.12 a été testée, mais n'est pas décrite dans les plateformes de tests courantes.
-Le plugin nécessite une version 2.4 de QGIS au minimum.
+Le plugin nécessite une version 2.4 de QGIS au minimum et 2.18 au maximum. Attention ce plugin n'est pas porté sous QGIS 3.
 
 La version 1.3.0 testée est "identique" à 1.3.1 (qui ne contient que des améliorations de forme par rapport à 1.3.0)
 La version 1.3.2 testée est celle de Github.
