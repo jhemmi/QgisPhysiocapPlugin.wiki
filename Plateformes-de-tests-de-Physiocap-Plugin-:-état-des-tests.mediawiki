@@ -76,7 +76,7 @@ La version 1.8.3 est un zip ou celle du dépôt QGIS depuis le 11 octobre.
     >> 1.3.0q Intra Gdal                      6577 / 4810         15/21/2015
 * Ubuntu  14.04.3 LTS (Xenial) - 64 bits    
     2.14.1 (Essen)        2.12.99     Non     2.1.0     9.5.2     jhemmi.eu
-    >> 1.8.3 (Dépot)                           663 / 446  i446    10/10/2017 OK inter et intra
+    >> 1.8.3 (Dépôt)                           663 / 446  i446    10/10/2017 OK mediane et Ecart, inter et intra
     >> 1.7.0 (zip)                             663 / 446  i446    07/03/2017 OK
     >> 1.6.3 (zip)                             663 / 446  i446    01/03/2017 OK CONSOLIDATION
     >> 1.6.0 Beta (Zip)                        663 / 446 i446     05/01/2017 OK English  
