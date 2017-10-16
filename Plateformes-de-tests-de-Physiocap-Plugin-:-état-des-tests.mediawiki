@@ -23,10 +23,12 @@ La version 1.8.3 est un zip ou celle du dépôt QGIS depuis le 11 octobre.
     >> 1.5.Beta (github)                       663 / 446  i446    07/01/2017   OK CONSOLIDATION SAGA
     2.14.8-LTR (64 bits)   2.12.99    2.1.2   2.1.1     -         jhemmi.eu
     >> 1.5.Beta (github)                       663 / 446  i446    07/01/2017   OK CONSOLIDATION SAGA
-    >> 1.4.0 (dépot)                          9327 / 5986 i5986   25/11/2016   OK cf issue 36 clot
-* Windows 7 SP1 (64 bits)    
+    >> 1.4.0 (dépot QGIS)                     9327 / 5986 i5986   25/11/2016   OK cf issue 36 clot
+* Windows 7 SP1 (64 bits)
+    2.18.13-Palmas (64 bits) 2.12.99  2.1.2   2.1.1     -         jhemmi.eu
+    >> 1.8.3 (Dépôt QGIS)                      663 / 446  i446    16/10/2017 en cours
     2.14.1-Essen (64 bits) 2.12.2     2.1.2   1.11.3    -         jhemmi.eu
-    >> 1.7.0 (Dépot Qgis)                      663 / 446  i446    13/03/2017 OK sauf histo
+    >> 1.7.0 (Dépôt QGIS)                      663 / 446  i446    13/03/2017 OK sauf histo
     >> 1.7.0 (zip)                             663 / 446  i446    07/03/2017 OK
     >> 1.6.3 (zip)                             663 / 446  i446    28/02/2017   OK EN et IT et CONSOLIDATION
     >> 1.6.Beta (github)                       663 / 446  i446    17/01/2017   OK Calcul iso
@@ -43,12 +45,15 @@ La version 1.8.3 est un zip ou celle du dépôt QGIS depuis le 11 octobre.
    ✝2.12-Lyon (64 bits)   2.10.99    2.1.2   1.11.3    -          -
     >> 1.1.8 1.2.x 1.3.0 (Intra SAGA L93)    26771 / 20854        14/12/2015  
    ✝2.10.1-Pisa (64 bits) 2.10.99     2.1.2   1.11.2                                          -              
-    >> 1.x 1.2.1 1.2.2 1.3.0 (Intra Saga)     1588 / 2612         14/12/2015    
-* Windows 7 (32 bits)
-    2.12.2-Lyon (32 bits) 2.12.2      2.1.2   1.11.3    -         jhemmi.eu eeepc
-    >> 1.3.2 (Dépôt Qgis-No histo-Intra Saga)  663 / 446 i446     10/02/2016 OK ϕ apparaît comme un carré     
+    >> 1.x 1.2.1 1.2.2 1.3.0 (Intra Saga)     1588 / 2612         14/12/2015  
+   ✝2.6.1-Brighton (64 bits) 2.10.3   2.0.8   1.11.1    -                                                            
+    >> 1.8.3    => Saga version < 2.1.0 force utilisation de GDAL 16/10/2017 : Inter OK
+    >> 1.3.0    => Saga version < 2.1.0 force utilisation de GDAL : Interpolation OK 
+* Windows 7 (32 bits) - eeepc
+    2.12.2-Lyon (32 bits) 2.12.2      2.1.2   1.11.3    -         jhemmi.eu
+    >> 1.3.2 (Dépôt QGIS-No histo-Intra Saga)  663 / 446 i446     10/02/2016 OK ϕ apparaît comme un carré     
     ✝2.6.1-Brighton 32bits 2.10.3     2.0.8   1.11.1    -         -                                                   
-    >> 1.x 1.3.0    => Saga version < 2.1.0 force utilisation de GDAL : Interpolation OK
+    >> 1.3.0    => Saga version < 2.1.0 force utilisation de GDAL : Inter OK
 * Fedora 20 (Heisenbug)    
     2.8.1 (Wien)          2.10.3      2.0.8   1.10.1    9.3.6     jhemmi.eu      
     >> 1.8.2 (source)                          663 / 446  i446    16/08/2017 OK INTER et INTRA et écartements
@@ -76,16 +81,16 @@ La version 1.8.3 est un zip ou celle du dépôt QGIS depuis le 11 octobre.
     >> 1.3.0q Intra Gdal                      6577 / 4810         15/21/2015
 * Ubuntu  14.04.3 LTS (Xenial) - 64 bits    
     2.14.1 (Essen)        2.12.99     Non     2.1.0     9.5.2     jhemmi.eu
-    >> 1.8.3 (Dépôt)                           663 / 446  i446    10/10/2017 OK mediane et Ecart, inter et intra
+    >> 1.8.3 (Dépôt QGIS)                      663 / 446  i446    10/10/2017 OK mediane et Ecart, inter et intra
     >> 1.7.0 (zip)                             663 / 446  i446    07/03/2017 OK
     >> 1.6.3 (zip)                             663 / 446  i446    01/03/2017 OK CONSOLIDATION
     >> 1.6.0 Beta (Zip)                        663 / 446 i446     05/01/2017 OK English  
     >> 1.5.Beta (Consolidation)                663 / 446 i446     05/01/2017 OK consolidation avec GDAL 2.1 
     2.8.6 (Wien)           2.6        2.2.0   1.11.3     -         jhemmi.eu
-    >> 1.4.0 (dépot)                          9327 / 5986 i5986   25/11/2016 OK
+    >> 1.4.0 (Dépôt QGIS)                     9327 / 5986 i5986   25/11/2016 OK
     2.8.1 (Wien)          2.10.3      2.2.0   1.11.2    -         jhemmi.eu      
-    >> 1.3.2 (Zip - Histo - Intra Saga      )  663 / 446 i446     16/02/2016 OK ϕ apparaît comme un carré     
-    >> 1.3.1 Dépôt Qgis - Intra Gdal           663 / 446          19/12/2015     
+    >> 1.3.2 (Zip - Histo - Intra Saga)        663 / 446 i446     16/02/2016 OK ϕ apparaît comme un carré     
+    >> 1.3.1 (Dépôt QGIS - Intra Gdal)         663 / 446          19/12/2015     
 * Lubuntu  14.04.3 LTS (Trusty)  - 64 bits    
     2.14.1(Essen)          2.12.99    2.2.0   2.1.0    -          jhemmi.eu      
     >> 1.7.0 (zip)                             663 / 446  i446    07/03/2017 OK
