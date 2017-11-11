@@ -25,8 +25,8 @@ La version 1.8.3 est un zip ou celle du dépôt QGIS depuis le 11 octobre.
     >> 1.5.Beta (github)                       663 / 446  i446    07/01/2017   OK CONSOLIDATION SAGA
     >> 1.4.0 (dépot QGIS)                     9327 / 5986 i5986   25/11/2016   OK cf issue 36 clot
 * Windows 7 SP1 (64 bits)
-    2.18.13-Palmas (64 bits) 2.12.99  2.1.2   2.1.1     -         jhemmi.eu
-    >> 1.8.3 (Dépôt QGIS)                      663 / 446  i446    16/10/2017 en cours
+    2.18.14-Palmas (64 bits) 2.12.99  2.3.2   2.1.1     -         jhemmi.eu
+    >> 1.8.3 (Dépôt QGIS)                      663 / 446  i446    16/10/2017 OK Intra bascule avec GDAL (saga version non supportée)
     2.14.1-Essen (64 bits) 2.12.2     2.1.2   1.11.3    -         jhemmi.eu
     >> 1.7.0 (Dépôt QGIS)                      663 / 446  i446    13/03/2017 OK sauf histo
     >> 1.7.0 (zip)                             663 / 446  i446    07/03/2017 OK
