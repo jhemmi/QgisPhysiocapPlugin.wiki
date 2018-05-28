@@ -26,7 +26,7 @@ Le capteur peut fonctionner avec d'autres outils, par exemple lors du pré-taill
 
 Le capteur a été industrialisé par Ereca et s'appuie sur son robuste boitier Tiny.
 
-### Quelques détails sur l'extension Physiocap dans sa version 1.3.1
+### Quelques détails sur l'extension Physiocap 
 L'extension Physiocap est dédié au métier "Agronomie de la vigne".
 
 Elle permet de faire l'analyse des données brutes sous QGIS. Les paramètres précisent les seuils du filtre de données. Les résultats de chaque itération de calcul sont présentés sous forme de shapefiles thématisées. Une synthèse et des histogrammes permettent de valider la traitement des données brutes.
@@ -35,4 +35,5 @@ A partir de votre contour de parcelles de vigne, des **moyennes inter parcellair
 Une interpolation des points de chaque parcelle dans une image **intra parcellaire** permet de détailler les différences à l'intérieur de la parcelle.
 Ces différents résultats (Inter ou Intra) permettent de de réaliser une interprétation agronomique. En réponse à la problématique envisagée, nous conseillons l'appui d'un agronome ou d'un technicien vigne averti pour utiliser les résultat de Physiocap.
 
+Avec l'arrivée de QGIS 3, l'extension [Physiocap3](https://github.com/jhemmi/Physiocap3) a évolué en apportant de nouvelles analyses et métriques pour valider la qualité des captures.
 Le [manuel d'utilisation](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/Doc-Utilisateur-:-QGIS-Physiocap-Plugin-usage-&-installation-1.4.0) détaille par l'exemple et des copies d'écran la simplicité d'utilisation.
