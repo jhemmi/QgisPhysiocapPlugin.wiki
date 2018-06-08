@@ -63,3 +63,5 @@ Sources :
 [4] [Article IFV page 20 ](http://www.vignevin-sudouest.com/publications/itv-colloque/documents/COLLOQUE_reduction-maitrisee-doses-produits-phytosanitaires.pdf)
 
 [5]  [Sources extension Physiocap](https://github.com/jhemmi/QgisPhysiocapPlugin/blob/master/Physiocap_CIVC.py)
+
+[6] [Article Matevi](https://www.matevi-france.com/uploads/tx_matevibase/Physiocap_outil_de_mesure_de_la_biomasse_des_bois_de_vigne-IFV_Matevi_2016.pdf)
