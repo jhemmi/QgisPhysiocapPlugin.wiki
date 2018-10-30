@@ -23,8 +23,6 @@ les populations microbiennes. Dans un article sur la réduction de dose [4]
 la biomasse est proposée comme futur indicateur de l'expression végétative 
 à traiter.
 
-Il est impossible que prochainement cet indicateur soit corrélé à une 
-estimation précoce du rendement pour l'année N+1.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Sans information sur les écartements et la densité des bois, Physiocap exprime la Biomasse de la vigne mesurée en mm²/m linéaire nommée **BIOM**, il s'agit des surfaces des disques de sarment ramenées au mètre (somme des sections au mètre linéaire).
@@ -37,13 +35,16 @@ _Souhaitons qu'une corrélation **BIOMGM2 et surface foliaire** soit un jour ét
 La notion  d'intercep permet de revenir à la biomasse par pieds en multipliant biom par H, D et Intercep. Ce métrique se nomme **BIOMGCEP**. Il est exprimé en g par cep.
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-La densité des bois n'a jamais été utilisée dans la méthodologie de mesures des bois 
-de taille. Variant de 0,8 à 1,2 selon, entre autres, la climatologie récente. 
-Il est difficile d'en connaitre la vraie valeur. Grâce à des mesures de densité, 
-le CIVC a défini pour les bois de la région Champagne une moyenne de 0,90. 
-C'est bien ce métrique indépendant de Physiocap lui-même qui est le principal 
-biais de la mesure Biomasse. Notre conseil est de modifier la densité proposée par 
-Physiocap uniquement si vous avez réalisé vous-même vos propres mesures.
+La densité des bois n'a jamais été utilisée dans la méthodologie de pesés des bois 
+de taille. Variant de 0,8 à 1,2 [6] selon la climatologie récente, il est difficile
+d'en connaître la vraie valeur. 
+Suite à des mesures de densité, le CIVC a défini pour les bois de la région 
+Champagne une moyenne de 0,90. Ce travail est à réaliser par région et cépage 
+avant d'extrapoler les surfaces de bois en masse.
+C'est bien ce métrique de densité indépendant de Physiocap lui-même qui est le 
+principal biais de la mesure Biomasse. 
+Notre conseil est de modifier la densité proposée par Physiocap uniquement 
+si vous avez réalisé vous-même vos propres mesures.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 En conclusion, n'est-il pas rigoureux de rendre aux concepteurs de ces entités **Biomasse** 
