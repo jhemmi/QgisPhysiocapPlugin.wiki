@@ -1,4 +1,4 @@
-De fait, les mesures directes de Physiocap sont d'une rigueur peu connue dans le monde de la viticulture de précision. Le CIVC a défini trois entités qui décrivent les mesures Physiocap : nombre de sarments, diamètre et biomasse.
+Dans le monde de la viticulture de précision, les métriques sont le plus souvent indirectes car elles nécessitent une traduction. Aussi, les mesures directes de Physiocap sont d'une rigueur rare en viticulture de précision. Le CIVC a défini trois entités qui décrivent les mesures Physiocap : nombre de sarments, diamètre et biomasse.
 
 Ces noms et entités sont-ils entièrement rigoureux et scientifiques ? Correspondent-elles à des entités mesurées sur la vigne ? Quelles sont les unités de ces mesures ? Comment se nomment-t-elles dans les attributs accessibles dans l'extension Physiocap ? 
 
@@ -16,9 +16,9 @@ renouvelable que le terme est le plus utilisé "fraction biodégradable des prod
 déchets et résidus provenant de l'agriculture" [2]
 L'étymologie donnerait bio, issu du Grec Ancien "βίος", se prononçant "bios" 
 et signifiant "vie" [3]
-La "biomasse" signifiant alors "la masse totale d'êtres vivants présents sur Terre.
+La "biomasse" signifiant alors "la masse totale d'êtres vivants présents sur Terre".
 
-Dans le monde viti vinicole, on trouve fréquemment la biomasse pour décrire 
+Dans le monde viticole, on trouve fréquemment la biomasse pour décrire 
 les populations microbiennes. Dans un article sur la réduction de dose [4] 
 la biomasse est proposée comme futur indicateur de l'expression végétative 
 à traiter.
